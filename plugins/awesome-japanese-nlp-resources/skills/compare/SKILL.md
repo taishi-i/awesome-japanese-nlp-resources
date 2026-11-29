@@ -2,8 +2,11 @@
 name: compare
 description: "Compare several Japanese NLP libraries, models, or datasets for a keyword (a specific tool name, or a function/task like '形態素解析') across a handful of criteria chosen for that comparison, rendered as a ○/△/✕ table. Use when the user wants a side-by-side comparison of multiple Japanese NLP tools/libraries/datasets, not just the single best one. Trigger phrases include 'X と Y と Z を比較して', '形態素解析ライブラリを比較', 'MeCab と Sudachi どっちがいい', 'どのツールを使うべき', 'compare japanese tokenizers', 'mecab vs sudachi vs janome', 'which embedding model should I use', '日本語NERライブラリの比較表', 'pros and cons of japanese OCR tools'. For a single ranked list use search; for alternatives to one specific tool (or contribution candidates) without a multi-axis table, use discover."
 argument-hint: [tool-name | topic]
+license: CC0-1.0
 allowed-tools: Bash WebSearch WebFetch
 ---
+
+# Compare Japanese NLP Resources
 
 Compare Japanese NLP resources for the user's query across a few criteria, as a table.
 
@@ -62,7 +65,7 @@ Do **not** proceed if the query is empty. Unlike `discover`, this skill has no e
 ```bash
 PLUGIN_ROOT="${CLAUDE_PLUGIN_ROOT}"  # Codex: replace with the plugin root, two levels above this SKILL.md
 RESOURCES_PATH="$PLUGIN_ROOT/data/resources.json"
-[ -f "$RESOURCES_PATH" ] || RESOURCES_PATH="$(find "${CODEX_HOME:-$HOME/.codex}/plugins" "${HOME}/.claude/plugins" -type f -name resources.json 2>/dev/null | grep "awesome-japanese-nlp-resources/" | head -1)"
+[ -f "$RESOURCES_PATH" ] || echo "resources.json not found: set PLUGIN_ROOT to the plugin root (two levels above this SKILL.md)"
 echo "RESOURCES_PATH=$RESOURCES_PATH"
 ```
 

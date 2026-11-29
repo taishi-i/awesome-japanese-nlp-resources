@@ -2,8 +2,11 @@
 name: discover
 description: "Given a Japanese NLP GitHub repo/model/dataset (URL / owner/repo / tool name) OR a topic, find what's already in awesome-japanese-nlp-resources and discover related resources NOT yet listed (contribution candidates). Mines the bundled dataset, then expands via web research across GitHub and Hugging Face. Use when the user names a SPECIFIC repository, model, or tool and wants alternatives/equivalents, OR wants to discover Japanese NLP resources for a topic that are NOT yet in the list, OR wants to prepare a contribution. Trigger phrases include 'mecabに似たツール', 'fugashiの代替', 'alternatives to fugashi', 'repos like manga-ocr', 'what else is like sudachi', 'リストに無い新しい日本語NLP', 'awesome-japanese-nlpに追加できそうな', '最近公開された日本語NLPツール', 'find unlisted Japanese NLP repos', 'new Japanese models on Hugging Face', 'contribute a new resource'. For a simple lookup of what already exists, use the search skill instead."
 argument-hint: [github-url | huggingface-url | owner/repo | tool-name | topic]
+license: CC0-1.0
 allowed-tools: Bash WebSearch WebFetch
 ---
+
+# Discover Japanese NLP Resources
 
 Discover Japanese NLP resources related to the user's query — both what's already in awesome-japanese-nlp-resources and what's not yet listed.
 
@@ -63,12 +66,12 @@ Keep the full query for the language-detection rule in Step 9.
 
 ### Step 2 — Locate the data files
 
-The data ships with the plugin at `data/resources.json` under the plugin root (see "Claude Code and Codex" above). Resolve its absolute path, falling back to a scoped search only if the install is unusual:
+The data ships with the plugin at `data/resources.json` under the plugin root (see "Claude Code and Codex" above). Resolve its absolute path:
 
 ```bash
 PLUGIN_ROOT="${CLAUDE_PLUGIN_ROOT}"  # Codex: replace with the plugin root, two levels above this SKILL.md
 RESOURCES_PATH="$PLUGIN_ROOT/data/resources.json"
-[ -f "$RESOURCES_PATH" ] || RESOURCES_PATH="$(find "${CODEX_HOME:-$HOME/.codex}/plugins" "${HOME}/.claude/plugins" -type f -name resources.json 2>/dev/null | grep "awesome-japanese-nlp-resources/" | head -1)"
+[ -f "$RESOURCES_PATH" ] || echo "resources.json not found: set PLUGIN_ROOT to the plugin root (two levels above this SKILL.md)"
 echo "RESOURCES_PATH=$RESOURCES_PATH"
 ```
 

@@ -2,8 +2,11 @@
 name: search
 description: "Search all Japanese NLP resources (libraries, models, datasets, tutorials, dictionaries, Hugging Face). Accepts keywords or natural language questions in any language. Use whenever the user asks which Japanese NLP resource to use, or wants to find one: tokenizers / morphological analyzers, BERT or LLM models, embeddings, NER, text classification, datasets / corpora, dictionaries, tutorials, or Hugging Face models. Trigger phrases include '日本語の形態素解析ライブラリ', 'おすすめの日本語tokenizer', '日本語BERTモデル', '日本語の感情分析データセット', '日本語LLM 一覧', 'which Japanese embedding model', 'Japanese NER library'."
 argument-hint: [query]
+license: CC0-1.0
 allowed-tools: Bash
 ---
+
+# Search Japanese NLP Resources
 
 Search the awesome-japanese-nlp-resources database for the user's query.
 
@@ -89,12 +92,12 @@ The data descriptions are in **English**, so always convert the query intent to 
 
 ### Step 2 — Locate the data file
 
-The data file ships with the plugin at `data/resources.json` under the plugin root (see "Claude Code and Codex" above). Resolve its absolute path, falling back to a scoped search only if the install is unusual:
+The data file ships with the plugin at `data/resources.json` under the plugin root (see "Claude Code and Codex" above). Resolve its absolute path:
 
 ```bash
 PLUGIN_ROOT="${CLAUDE_PLUGIN_ROOT}"  # Codex: replace with the plugin root, two levels above this SKILL.md
 RESOURCES_PATH="$PLUGIN_ROOT/data/resources.json"
-[ -f "$RESOURCES_PATH" ] || RESOURCES_PATH="$(find "${CODEX_HOME:-$HOME/.codex}/plugins" "${HOME}/.claude/plugins" -type f -name resources.json 2>/dev/null | grep "awesome-japanese-nlp-resources/" | head -1)"
+[ -f "$RESOURCES_PATH" ] || echo "resources.json not found: set PLUGIN_ROOT to the plugin root (two levels above this SKILL.md)"
 echo "RESOURCES_PATH=$RESOURCES_PATH"
 ```
 
@@ -104,7 +107,7 @@ The plugin also ships `data/multilingual_resources.json` (same item format) list
 
 ### Step 3 — Search and score with Python
 
-**Do not read the data file directly** (no Read tool, `cat`, `head`, or similar) — it is about 730 KB and would flood the context. Instead, run the scoring in a single shell command using Python.
+**Do not read the data file directly** (no Read tool, `cat`, `head`, or similar) — it is about 800 KB, too large to load into the conversation. Instead, run the scoring in a single shell command using Python.
 
 Each item in the JSON array has:
 - `u`: GitHub or Hugging Face URL

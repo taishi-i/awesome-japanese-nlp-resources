@@ -2,8 +2,11 @@
 name: research
 description: "Analyze current trends and challenges in Japanese NLP for a topic. Surveys the existing awesome-japanese-nlp-resources dataset and augments it with up-to-the-minute web research to produce a combined trend + issue report. Use only when the user explicitly wants a trend/landscape report, a challenges/limitations report, or a general research overview of a Japanese NLP topic (this combines the bundled dataset with live web research). Trigger phrases include '日本語LLMの最新トレンド', '〜の動向をまとめて', '最近の日本語NLPの流れ', '日本語LLMの課題', '〜の問題点・限界', '未解決の論点', 'trend report on Japanese embeddings', 'latest Japanese speech models', 'challenges in Japanese NER', 'limitations of Japanese embeddings'. For a simple lookup use the search skill; this one runs web research."
 argument-hint: [topic]
+license: CC0-1.0
 allowed-tools: Bash WebSearch WebFetch
 ---
+
+# Research Japanese NLP Trends
 
 Research Japanese NLP trends and challenges for the user's topic by combining the bundled dataset with the latest web information.
 
@@ -57,12 +60,12 @@ Translate the topic intent to English keywords for the local dataset survey. **A
 
 ### Step 2 — Locate the data file
 
-The data file ships with the plugin at `data/resources.json` under the plugin root (see "Claude Code and Codex" above). Resolve its absolute path, falling back to a scoped search only if the install is unusual:
+The data file ships with the plugin at `data/resources.json` under the plugin root (see "Claude Code and Codex" above). Resolve its absolute path:
 
 ```bash
 PLUGIN_ROOT="${CLAUDE_PLUGIN_ROOT}"  # Codex: replace with the plugin root, two levels above this SKILL.md
 RESOURCES_PATH="$PLUGIN_ROOT/data/resources.json"
-[ -f "$RESOURCES_PATH" ] || RESOURCES_PATH="$(find "${CODEX_HOME:-$HOME/.codex}/plugins" "${HOME}/.claude/plugins" -type f -name resources.json 2>/dev/null | grep "awesome-japanese-nlp-resources/" | head -1)"
+[ -f "$RESOURCES_PATH" ] || echo "resources.json not found: set PLUGIN_ROOT to the plugin root (two levels above this SKILL.md)"
 echo "RESOURCES_PATH=$RESOURCES_PATH"
 ```
 
@@ -72,7 +75,7 @@ The plugin also ships `data/multilingual_resources.json` (same item format) list
 
 ### Step 3 — Survey the existing dataset (inline Python)
 
-**Do not read the data file directly** (no Read tool, `cat`, or `head`) — it is about 730 KB. Run the scoring in a single shell command using Python.
+**Do not read the data file directly** (no Read tool, `cat`, or `head`) — it is about 800 KB. Run the scoring in a single shell command using Python.
 
 ```python
 python3 << 'EOF'
