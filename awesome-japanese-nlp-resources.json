@@ -1794,12 +1794,12 @@
                 "sub_category": null,
                 "repository_name": "AIO2_DPR_baseline",
                 "user_name": "cl-tohoku",
-                "description": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/",
+                "description": "https://sites.google.com/view/project-aio/home",
                 "multilingual_descriptions": {
-                    "en": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/",
-                    "ja": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/ を入力してください。",
-                    "zh-hans": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/ \n\nhttps://www.nlp.ecei.tohoku.ac.jp/projects/aio/",
-                    "zh-hant": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/ \n\nhttps://www.nlp.ecei.tohoku.ac.jp/projects/aio/"
+                    "en": "https://sites.google.com/view/project-aio/home",
+                    "ja": "https://sites.google.com/view/project-aio/home",
+                    "zh-hans": "https://sites.google.com/view/project-aio/home",
+                    "zh-hant": "https://sites.google.com/view/project-aio/home"
                 }
             },
             "https://github.com/cl-tohoku/showcase": {

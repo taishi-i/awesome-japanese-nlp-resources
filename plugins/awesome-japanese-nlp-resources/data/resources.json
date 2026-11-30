@@ -3083,8 +3083,8 @@
   },
   {
     "c": "Python library",
-    "d": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/",
-    "d_ja": "https://www.nlp.ecei.tohoku.ac.jp/projects/aio/ を入力してください。",
+    "d": "https://sites.google.com/view/project-aio/home",
+    "d_ja": "https://sites.google.com/view/project-aio/home",
     "id": "gh:cl-tohoku/aio2_dpr_baseline",
     "lc": "2022-01",
     "n": "AIO2_DPR_baseline",
