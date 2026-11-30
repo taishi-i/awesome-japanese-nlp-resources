@@ -1610,6 +1610,18 @@
                     "zh-hant": "日語音素級別BERT的存儲庫"
                 }
             },
+            "https://github.com/shisa-ai/shaberi": {
+                "sub_category": "Tool for pretrained models",
+                "repository_name": "shaberi",
+                "user_name": "shisa-ai",
+                "description": "Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda",
+                "multilingual_descriptions": {
+                    "en": "Lightblue LLM Evaluation Framework: tengu, elyza100, ja-mtbench, rakuda",
+                    "ja": "Lightblue LLM評価フレームワーク：tengu、elyza100、ja-mtbench、rakuda",
+                    "zh-hans": "Lightblue 大语言模型评测框架：tengu、elyza100、ja-mtbench、rakuda",
+                    "zh-hant": "Lightblue LLM 評測框架：tengu、elyza100、ja-mtbench、rakuda"
+                }
+            },
             "https://github.com/rskmoi/namedivider-python": {
                 "sub_category": null,
                 "repository_name": "namedivider-python",

@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [902件の GitHub リポジトリ情報](README.ja.md) を掲載中
-- [513 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
+- [903件の GitHub リポジトリ情報](README.ja.md) を掲載中
+- [549 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 168 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -18,15 +18,11 @@
 
 ## 🎉 The latest additions
 
-**Corpus**
- * [cadel](https://github.com/shigashiyama/cadel) - CADEL：日本語エンティティリンキングのための行政ウェブ文書コーパス（バージョン1.0）
- * [JaFaithSum](https://github.com/SDS-NLP/JaFaithSum) - LLMによる要約の忠実性評価のための日本語データセット
-
 **Python**
- * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Haas向け推論コード：高速かつ高精度な日本語音声認識
  * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
+ * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM評価フレームワーク：tengu、elyza100、ja-mtbench、rakuda
 
-_Updated on Nov 26, 2026_
+_Updated on Dec 01, 2026_
 
 
 ## Claude Code・Codex プラグイン
@@ -453,6 +449,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [swallow-evaluation-instruct](https://github.com/swallow-llm/swallow-evaluation-instruct) - Swallowプロジェクト 事後学習ずみ大規模言語モデル 評価フレームワーク
  * [pretrained_doc2vec_ja](https://github.com/yagays/pretrained_doc2vec_ja) - 日本語のWikipediaに事前学習されたdoc2vecモデル
  * [pl-bert-ja](https://github.com/kyamauchi1023/pl-bert-ja) - 日本語音素レベルBERTのリポジトリ
+ * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM評価フレームワーク：tengu、elyza100、ja-mtbench、rakuda
 
 
 |Name|downloads/week|total downloads|stars|
@@ -488,6 +485,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[swallow-evaluation-instruct](https://github.com/swallow-llm/swallow-evaluation-instruct)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/swallow-llm/swallow-evaluation-instruct?style=social)|
 |[pretrained_doc2vec_ja](https://github.com/yagays/pretrained_doc2vec_ja)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/yagays/pretrained_doc2vec_ja?style=social)|
 |[pl-bert-ja](https://github.com/kyamauchi1023/pl-bert-ja)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/kyamauchi1023/pl-bert-ja?style=social)|
+|[shaberi](https://github.com/shisa-ai/shaberi)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shisa-ai/shaberi?style=social)|
 
 
 ### Others
@@ -2290,3 +2288,4 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
  * [Yuma-Ichikawa](https://github.com/Yuma-Ichikawa) - [github](https://github.com/Yuma-Ichikawa)
  * [theGlenn](https://github.com/theGlenn) - [github](https://github.com/theGlenn)
  * [shimo4228](https://github.com/shimo4228) - [github](https://github.com/shimo4228)
+ * [DameNianch](https://github.com/DameNianch) - [github](https://github.com/DameNianch)
