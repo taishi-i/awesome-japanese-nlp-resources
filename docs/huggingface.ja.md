@@ -8,9 +8,9 @@
 <a href="https://trendshift.io/repositories/112745?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-112745" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/112745/weekly" alt="taishi-i%2Fawesome-japanese-nlp-resources | Trendshift" width="250" height="55"/></a>
 
 日本語向けのNLPに関する、Pythonライブラリ、LLM、辞書、コーパスに特化したリソースを厳選してまとめた一覧です。
-このページでは、Hugging Faceで利用可能な日本語NLP特化のモデルとデータセットを掲載しています。現在、303件のモデルと246件のデータセットが含まれています。
+このページでは、Hugging Faceで利用可能な日本語NLP特化のモデルとデータセットを掲載しています。現在、314件のモデルと246件のデータセットが含まれています。
 
-_2026年11月30日更新_
+_2026年12月1日更新_
 
 [English](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.en.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.zh-hans.md)
 
@@ -22,16 +22,16 @@ _2026年11月30日更新_
    * [text-generation](#text-generation)
    * [automatic-speech-recognition](#automatic-speech-recognition)
    * [fill-mask](#fill-mask)
+   * [translation](#translation)
    * [feature-extraction](#feature-extraction)
    * [sentence-similarity](#sentence-similarity)
    * [text-ranking](#text-ranking)
-   * [translation](#translation)
    * [text-to-speech](#text-to-speech)
    * [image-to-text](#image-to-text)
    * [token-classification](#token-classification)
    * [text-classification](#text-classification)
-   * [audio-to-audio](#audio-to-audio)
    * [image-text-to-text](#image-text-to-text)
+   * [audio-to-audio](#audio-to-audio)
    * [image-segmentation](#image-segmentation)
    * [any-to-any](#any-to-any)
    * [voice-activity-detection](#voice-activity-detection)
@@ -59,12 +59,12 @@ _2026年11月30日更新_
 | 12 | [llm-jp-4.1-8b-thinking](https://huggingface.co/llm-jp/llm-jp-4.1-8b-thinking) | 📥 155k | ⭐ 18 | text-generation |
 | 13 | [ruri-v3-30m](https://huggingface.co/cl-nagoya/ruri-v3-30m) | 📥 138k | ⭐ 12 | sentence-similarity |
 | 14 | [bert-base-japanese-char-v3](https://huggingface.co/tohoku-nlp/bert-base-japanese-char-v3) | 📥 138k | ⭐ 11 | others |
-| 15 | [llm-jp-4-8b-instruct](https://huggingface.co/llm-jp/llm-jp-4-8b-instruct) | 📥 93k | ⭐ 16 | text-generation |
-| 16 | [Drama-3-Japanese-speech-cpp-gguf](https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf) | 📥 84k | ⭐ 104 | text-to-speech |
-| 17 | [ruri-v3-130m](https://huggingface.co/cl-nagoya/ruri-v3-130m) | 📥 84k | ⭐ 9 | sentence-similarity |
-| 18 | [llm-jp-3-150m](https://huggingface.co/llm-jp/llm-jp-3-150m) | 📥 75k | ⭐ 9 | text-generation |
-| 19 | [bert-large-japanese-v2](https://huggingface.co/tohoku-nlp/bert-large-japanese-v2) | 📥 66k | ⭐ 14 | others |
-| 20 | [ruri-v3-reranker-310m](https://huggingface.co/cl-nagoya/ruri-v3-reranker-310m) | 📥 60k | ⭐ 18 | text-ranking |
+| 15 | [plamo-3-translate-0.8b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF) | 📥 119k | ⭐ 53 | translation |
+| 16 | [plamo-3-translate-2b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-2b-GGUF) | 📥 94k | ⭐ 37 | translation |
+| 17 | [llm-jp-4-8b-instruct](https://huggingface.co/llm-jp/llm-jp-4-8b-instruct) | 📥 93k | ⭐ 16 | text-generation |
+| 18 | [Drama-3-Japanese-speech-cpp-gguf](https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf) | 📥 84k | ⭐ 104 | text-to-speech |
+| 19 | [ruri-v3-130m](https://huggingface.co/cl-nagoya/ruri-v3-130m) | 📥 84k | ⭐ 9 | sentence-similarity |
+| 20 | [llm-jp-3-150m](https://huggingface.co/llm-jp/llm-jp-3-150m) | 📥 75k | ⭐ 9 | text-generation |
 
 ### Datasets-ranking
 
@@ -252,6 +252,28 @@ National Institute of Informatics の LLM R&D Center で事前学習・ミドル
  * [roberta-large-japanese-seq512](https://huggingface.co/nlp-waseda/roberta-large-japanese-seq512) - 📥 1k / ⭐ 3 / Wikipedia と CC‑100 で事前学習された日本語 RoBERTa‑large モデル。最大シーケンス長は512、Hugging Face を通じて微調整可能。Juman++/SentencePiece トークナイゼーションを使用し、8 台の A100 GPU で約670k ステップ学習しました。
  * [jmedroberta-base-sentencepiece-vocab50000](https://huggingface.co/alabnii/jmedroberta-base-sentencepiece-vocab50000) - 📥 1k / ⭐ 1 / 約1,000万件の医療論文要旨（JST）で事前学習されたJapanese RoBERTa baseモデル。50k SentencePiece語彙を使用し、CC‑BY‑4.0の下でリリースされ、Hugging Face transformers経由で微調整可能です。
 
+### translation
+ * [plamo-3-translate-0.8b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF) - 📥 119k / ⭐ 53 / PLaMo 3 Translate 0.8B GGUFは、PLaMo 3 NICTモデルを数十億の翻訳トークンで微調整した量子化済み、llama.cpp対応版です。53言語に対しコンテキストと用語集機能、日本語の丁寧／普通体スタイル、最大32,768トークンシーケンスをサポートし、フリー個人使用のPLaMo Community Licenseの下でライセンスされています。
+ * [plamo-3-translate-2b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-2b-GGUF) - 📥 94k / ⭐ 37 / PLaMo 3 Translate 2B GGUFは、GGUF量子化され、llama.cppで利用可能なPFN/NICT PLaMo 3 NICT翻訳モデルのバージョンです。数十億トークンを用いて訓練され、53言語に対応し、文脈と用語集機能、日本語の丁寧／普通体スタイル、および最大32,768トークンまでの長文処理が可能です。コミュニティライセンスで無料かつ非商業利用を許可しています。
+ * [plamo-3-translate-8b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-8b-GGUF) - 📥 74k / ⭐ 28 / PLaMo 3 Translate 8B GGUF は、llama.cpp 対応の量子化版であり、ビリオンズの翻訳トークンで微調整された PLaMo 3 NICT モデルです。53 言語をコンテキスト、用語集、スタイルオプション付きでサポートし、無料の PLaMo Community License の下で最大 32,768 トークンまで長文翻訳が可能です。
+ * [opus-mt-ja-en](https://huggingface.co/Helsinki-NLP/opus-mt-ja-en) - 📥 49k / ⭐ 77 / OpusコーパスからのJapanese‑to‑English Transformer‑Align MT modelは、正規化とSentencePiece前処理を使用して、Tatoebaテストセットで41.7 BLEUと0.589 chr‑Fを達成します。
+ * [plamo-3-translate-31b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-31b-GGUF) - 📥 22k / ⭐ 16 / PLaMo 3 Translate 31B GGUF は 310 億パラメータの量子化された翻訳モデルで、53 言語をサポートし、日本語向けに高度な文脈・用語集・スタイルオプションが備わっています。PLaMo 3 NICT をベースに構築され、無料の PLaMo Community License の下でライセンスされています。
+ * [plamo-2-translate-base](https://huggingface.co/pfnet/plamo-2-translate-base) - 📥 16k / ⭐ 2 / Preferred NetworksのPLaMo Translation Modelは、翻訳タスク向けに設計された大規模言語モデルであり、PLaMoコミュニティライセンスの下で公開されており、事前学習済みベースと評価バリアントが含まれています
+ * [vntl-llama3-8b-v2-gguf](https://huggingface.co/lmg-anon/vntl-llama3-8b-v2-gguf) - 📥 14k / ⭐ 17 / 新しい VNTL データセットに基づく LLaMA 3 Youko qlora ファインチューニング。日本のビジュアルノベルを英語へ正確かつ文字通りに翻訳することに最適化されており、チャットモードは使用せず、デフォルトの LLaMA 3 プロンプトを使用し、ニュートラルサンプリング（温度 0、繰り返しペナルティ無し）を推奨する。
+ * [Sugoi-14B-Ultra-GGUF](https://huggingface.co/sugoitoolkit/Sugoi-14B-Ultra-GGUF) - 📥 10k / ⭐ 19 / Sugoi LLM 14B Ultra (GGUF) は、BLEUスコアが21.38の日本語‑英語翻訳モデルで、以前の13.67のほぼ二倍に近い点数です。RPG‑Makerの括弧付きテキストに優れ、プロンプトに強く従う性質と、インタラクティブチャットUIs用のJSON出力を実現します。
+ * [plamo-3-translate-2b](https://huggingface.co/pfnet/plamo-3-translate-2b) - 📥 6k / ⭐ 17 / PLaMo 3 Translate 2Bは、PLaMo 3 NICTをベースに構築された大規模な日本語中心の翻訳モデルであり、数十億のバイリンガルトークンで微調整されて53言語、コンテキスト、用語集、およびスタイル選択をサポートし、コミュニティライセンスの下で32,768トークンまでの長いシーケンス翻訳を提供します。
+ * [LFM2-350M-ENJP-MT-GGUF](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF) - 📥 5k / ⭐ 45 / Fine‑tuned, GGUF‑quantized LFM2‑350M checkpoint は、短〜中長テキストに対するほぼリアルタイムの bi‑directional Japanese‑English 翻訳に使用でき、llama.cpp で利用可能です。
+ * [plamo-3-translate-0.8b](https://huggingface.co/pfnet/plamo-3-translate-0.8b) - 📥 4k / ⭐ 54 / PLaMo 3 Translate 0.8B は、PFN/NICT の PLaMo 3 をベースに構築された、0.8 billion パラメータの日本語中心翻訳モデルです。数十億の翻訳トークンで訓練され、文脈・用語集・スタイルオプションを備えて53言語をサポートし、PLaMo Community License の下で個人または学術利用が無料でライセンスされています。
+ * [fugumt-ja-en](https://huggingface.co/staka/fugumt-ja-en) - 📥 3k / ⭐ 33 / FuguMT は、日本語→英語の Marian‑NMT 翻訳モデルで、transformers と SentencePiece により構築され、Tatoeba で 39.1 BLEU を記録しました。
+ * [fugumt-en-ja](https://huggingface.co/staka/fugumt-en-ja) - 📥 3k / ⭐ 54 / FuguMTはHugging Face TransformersおよびSentencePieceで構築されたMarian‑NMTベースの英日翻訳モデルで、Tatoebaで32.7のBLEUスコアを達成しています。
+ * [plamo-3-translate-8b](https://huggingface.co/pfnet/plamo-3-translate-8b) - 📥 2k / ⭐ 28 / PLaMo 3 Translate 8B は、数十億のトークンで学習された大規模な日本語中心の翻訳モデルで、53言語をサポートし、コンテキストと用語集に対応した翻訳、日本語向けのスタイル選択、32,768 トークンまでの長文処理が可能です。PLaMo Community License の下で強力な多言語ベンチマークを提供します。
+ * [ja-ko-vn-12b-v2-gguf](https://huggingface.co/hell0ks/ja-ko-vn-12b-v2-gguf) - 📥 2k / ⭐ 2 / ja‑ko‑vn‑12b V2 は、Gemma‑3‑12B をベースにした GGUF モデルで、日本語のビジュアルノベルやゲームテキストを韓国語へ文字通り翻訳するよう訓練されています。CPT、SFT、および DPO で学習され、単一ターン推論が可能な設定が推奨されています。
+ * [plamo-2-translate](https://huggingface.co/pfnet/plamo-2-translate) - 📥 1k / ⭐ 130 / PLaMo Translation Model は Preferred Networks が開発した翻訳タスク向けの大規模言語モデルで、ベース、ポストトレーニング、評価バリアントが用意されています。PLaMo community license の下で公開され、チャットやその他のダウンストリーム用途向けにインストラクションチューンは行われていません。
+ * [plamo-3-translate-31b](https://huggingface.co/pfnet/plamo-3-translate-31b) - 📥 1k / ⭐ 33 / PLaMo 3 Translate 31B は PFN ライセンスを取得した 310億パラメータの翻訳モデルで、数十億のバイリンガルトークンで微調整されており、コンテキスト・用語集・スタイルオプション（最大32,768トークン）付きで53言語をサポートし、非商業利用が無料です。
+ * [Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF](https://huggingface.co/fumetodev/Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF) - 📥 1k / ⭐ 9 / 1.8B Hy‑MT2 日本語→英語漫画翻訳モデル（v5）で、Q4_K_M GGUF と bf16 重みを提供。クリーンアップされた漫画コーパスで訓練され、FumetoReaderPlus などのツールで正確な対話変換が可能です。短い名前や単語には強力ですが、実世界の固有名詞や専門用語では弱みがあります
+ * [sugoi-v4-ja-en-ctranslate2](https://huggingface.co/entai2965/sugoi-v4-ja-en-ctranslate2) - 📥 1k / ⭐ 4 / Sugoi v4 は、MingShiba による日本語から英語への NMT モデルで、Hugging Face からダウンロードでき、バッチ翻訳には CTranslate2 で実行できます。
+ * [LFM2-350M-ENJP-MT](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT) - 📥 761 / ⭐ 99 / LFM2‑350M‑ENJP‑MT は、LFM2‑350M チェックポイントを微調整したモデルで、短〜中程度の入力に対してほぼリアルタイムの双方向日本語/英語翻訳を提供し、10 倍以上大きいモデルに匹敵する品質を実現します。日常・技術・ビジネス・ニュースなどの領域で示され、協働型人間‑AI利用を重視します。
+
 ### feature-extraction
  * [sentence-bert-base-ja-mean-tokens-v2](https://huggingface.co/sonoisa/sentence-bert-base-ja-mean-tokens-v2) - 📥 40k / ⭐ 51 / 日本語 Sentence‑BERT v2 は、cl‑tohoku/bert‑base‑japanese‑whole‑word‑masking を MultipleNegativesRankingLoss でファインチューニングし、v1 に比べて約1.5〜2 % の精度向上を実現。sonoisa/sentence‑bert‑base‑ja‑mean‑tokens‑v2 としてリリースされました。
  * [japanese-clip-vit-b-16](https://huggingface.co/rinna/japanese-clip-vit-b-16) - 📥 39k / ⭐ 25 / rinna/japanese-clip‑vit‑b‑16 は、ViT‑B/16 をベースにした Apache‑2.0 ライセンスの日本語 CLIP モデルで、CC12M のキャプションを日本語に翻訳して訓練され、2022 年 5 月 12 日にリリースされました。
@@ -293,19 +315,6 @@ National Institute of Informatics の LLM R&D Center で事前学習・ミドル
  * [japanese-reranker-cross-encoder-large-v1](https://huggingface.co/hotchpotch/japanese-reranker-cross-encoder-large-v1) - 📥 1k / ⭐ 16 / 日本語向け CrossEncoder リランカー モデル（xsmall から large まで）は、日本語テキストで学習され、sentence_transformers を通じて公開され、JQaRA、JaCWIR、MIRACL、JSQuAD で評価されます。
  * [ruri-reranker-large](https://huggingface.co/cl-nagoya/ruri-reranker-large) - 📥 924 / ⭐ 12 / 小規模から大規模モデル（例：61〜71 ％の精度、90〜94 ％のF1）まで性能を示すベンチマーク付きでロードおよび推論実行可能な、日本語クロスエンコーダリランカー for sentence transformers。
 
-### translation
- * [opus-mt-ja-en](https://huggingface.co/Helsinki-NLP/opus-mt-ja-en) - 📥 49k / ⭐ 77 / OpusコーパスからのJapanese‑to‑English Transformer‑Align MT modelは、正規化とSentencePiece前処理を使用して、Tatoebaテストセットで41.7 BLEUと0.589 chr‑Fを達成します。
- * [vntl-llama3-8b-v2-gguf](https://huggingface.co/lmg-anon/vntl-llama3-8b-v2-gguf) - 📥 14k / ⭐ 17 / 新しい VNTL データセットに基づく LLaMA 3 Youko qlora ファインチューニング。日本のビジュアルノベルを英語へ正確かつ文字通りに翻訳することに最適化されており、チャットモードは使用せず、デフォルトの LLaMA 3 プロンプトを使用し、ニュートラルサンプリング（温度 0、繰り返しペナルティ無し）を推奨する。
- * [Sugoi-14B-Ultra-GGUF](https://huggingface.co/sugoitoolkit/Sugoi-14B-Ultra-GGUF) - 📥 10k / ⭐ 19 / Sugoi LLM 14B Ultra (GGUF) は、BLEUスコアが21.38の日本語‑英語翻訳モデルで、以前の13.67のほぼ二倍に近い点数です。RPG‑Makerの括弧付きテキストに優れ、プロンプトに強く従う性質と、インタラクティブチャットUIs用のJSON出力を実現します。
- * [LFM2-350M-ENJP-MT-GGUF](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF) - 📥 5k / ⭐ 45 / Fine‑tuned, GGUF‑quantized LFM2‑350M checkpoint は、短〜中長テキストに対するほぼリアルタイムの bi‑directional Japanese‑English 翻訳に使用でき、llama.cpp で利用可能です。
- * [fugumt-ja-en](https://huggingface.co/staka/fugumt-ja-en) - 📥 3k / ⭐ 33 / FuguMT は、日本語→英語の Marian‑NMT 翻訳モデルで、transformers と SentencePiece により構築され、Tatoeba で 39.1 BLEU を記録しました。
- * [fugumt-en-ja](https://huggingface.co/staka/fugumt-en-ja) - 📥 3k / ⭐ 54 / FuguMTはHugging Face TransformersおよびSentencePieceで構築されたMarian‑NMTベースの英日翻訳モデルで、Tatoebaで32.7のBLEUスコアを達成しています。
- * [ja-ko-vn-12b-v2-gguf](https://huggingface.co/hell0ks/ja-ko-vn-12b-v2-gguf) - 📥 2k / ⭐ 2 / ja‑ko‑vn‑12b V2 は、Gemma‑3‑12B をベースにした GGUF モデルで、日本語のビジュアルノベルやゲームテキストを韓国語へ文字通り翻訳するよう訓練されています。CPT、SFT、および DPO で学習され、単一ターン推論が可能な設定が推奨されています。
- * [plamo-2-translate](https://huggingface.co/pfnet/plamo-2-translate) - 📥 1k / ⭐ 130 / PLaMo Translation Model は Preferred Networks が開発した翻訳タスク向けの大規模言語モデルで、ベース、ポストトレーニング、評価バリアントが用意されています。PLaMo community license の下で公開され、チャットやその他のダウンストリーム用途向けにインストラクションチューンは行われていません。
- * [Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF](https://huggingface.co/fumetodev/Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF) - 📥 1k / ⭐ 9 / 1.8B Hy‑MT2 日本語→英語漫画翻訳モデル（v5）で、Q4_K_M GGUF と bf16 重みを提供。クリーンアップされた漫画コーパスで訓練され、FumetoReaderPlus などのツールで正確な対話変換が可能です。短い名前や単語には強力ですが、実世界の固有名詞や専門用語では弱みがあります
- * [sugoi-v4-ja-en-ctranslate2](https://huggingface.co/entai2965/sugoi-v4-ja-en-ctranslate2) - 📥 1k / ⭐ 4 / Sugoi v4 は、MingShiba による日本語から英語への NMT モデルで、Hugging Face からダウンロードでき、バッチ翻訳には CTranslate2 で実行できます。
- * [LFM2-350M-ENJP-MT](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT) - 📥 761 / ⭐ 99 / LFM2‑350M‑ENJP‑MT は、LFM2‑350M チェックポイントを微調整したモデルで、短〜中程度の入力に対してほぼリアルタイムの双方向日本語/英語翻訳を提供し、10 倍以上大きいモデルに匹敵する品質を実現します。日常・技術・ビジネス・ニュースなどの領域で示され、協働型人間‑AI利用を重視します。
-
 ### text-to-speech
  * [Drama-3-Japanese-speech-cpp-gguf](https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf) - 📥 84k / ⭐ 104 / 日本語の音声合成モデル（Drama-3-Japanese）は、speech.cpp 用に複数の GGUF 量子化版でリリースされ、35B サイズのバリアントが高速実行と低 VRAM フットプリントを提供し、オーディオサンプルとクイックスタートガイドも付属しています。
  * [Irodori-TTS-v4.1-Small-MF-ONNX-int8](https://huggingface.co/Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8) - 📥 9k / ⭐ 1 / ONNX‑runtime Int8 バージョンの Irodori‑TTS v4.1‑Small は、Android CPU 上で実行されるデバイス内日本語音声合成用です。ファイルサイズを縮小し推論速度を向上させながら、品質維持のためにデコーダは float32 のまま保持されています。UltraAlarm のウェイクアッププロンプトで使用されています。
@@ -338,13 +347,15 @@ National Institute of Informatics の LLM R&D Center で事前学習・ミドル
  * [bert-base-japanese-v2-wrime-fine-tune](https://huggingface.co/patrickramos/bert-base-japanese-v2-wrime-fine-tune) - 📥 2k / ⭐ 6 / 日本語版 BERT BASE を WRIME データセットでファインチューニングしたモデルは、作家と読者の 8 つの感情（喜び、悲しみ、期待、驚き、怒り、不安、嫌悪、信頼）に対して 0〜4 の強度スコアを予測し、コードは公開済みです。K80 GPU 上で 3 時間で訓練し、作家では約 0.6 MSE、読者では約 0.2 MSE を達成しました。
  * [gpr-1-nasubi-massive](https://huggingface.co/openif/gpr-1-nasubi-massive) - 📥 0 / ⭐ 0 / 軽量でCPUのみを使用する日本語意図分類モデル（GPR‑1 Nasubi） は、OpenIFから提供され、ルールベースの特徴と線形ヘッドを用いて、MASSIVEテストセットで85.34％の精度を15.98 MiBのサイズで達成します。
 
+### image-text-to-text
+ * [plamo-2.1-2b-vl](https://huggingface.co/pfnet/plamo-2.1-2b-vl) - 📥 24k / ⭐ 5 / PLaMo 2.1‑2B‑VLは、Preferred Networksが開発した軽量でインストラクションチューニングされたビジョン・ランゲージモデルです。ドローンやロボットなどのエッジデバイス上でも効率的に動作し、英語と日本語のVQA、視覚的グラウンディング（参照表現理解を含む）、およびSambaベースのPLaMo 2とSigLIP2を用いたLLaVAスタイルアーキテクチャによる工場タスク解析をサポートします。
+ * [PaddleOCR-VL-For-Manga](https://huggingface.co/jzhang533/PaddleOCR-VL-For-Manga) - 📥 3k / ⭐ 138 / PaddleOCR‑VL からファインチューニングされた PaddleOCR‑VL‑For‑Manga は、Manga109 の吹き出し切り抜きで 70 % の全文正確性を達成し、27 % のベースラインを 3 倍以上上回ります。多言語データセットを使用し、トレーニングコードと開発者ガイドが含まれます。
+ * [llm-jp-4-vl-9b](https://huggingface.co/llm-jp/llm-jp-4-vl-9b) - 📥 3k / ⭐ 19 / LLM‑jp‑4‑VL 9Bは、LLM‑jpから開発されたビジョン・ランゲージモデルで、llm‑jp‑4‑8b‑thinkingとSigLIP 2‑SO400mをベースにしており、商用利用に適したデータで訓練されました。回答の前に推論トレースを追加し、CharXivやHakushoBenchなどのテキスト・チャートベンチマークでベータ版よりも優れた性能を発揮します。
+ * [plamo-2.1-8b-vl](https://huggingface.co/pfnet/plamo-2.1-8b-vl) - 📥 535 / ⭐ 11 / Preferred Networksによる軽量で指示調整済みのビジョン・ランゲージモデル「PLaMo 2.1‑8B‑VL」は、エッジデバイス上で英語と日本語のVQAおよび視覚的グラウンディングをサポートします。LLaVAスタイルのアーキテクチャを採用し、LLMとしてSambaベースのPLaMo 2を使用し、画像エンコーディングにはSigLIP2を利用しています。PLaMoコミュニティライセンスの下でリリースされています。
+
 ### audio-to-audio
  * [LFM2.5-Audio-1.5B-JP-GGUF](https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-JP-GGUF) - 📥 502k / ⭐ 38 / LiquidAI の LFM 2.5‑Audio 1.5B JP モデルの量子化 GGUF バージョン（言語、オーディオエンコーダー、およびボコーダー重み：F32/F16/Q8_0/Q4_0）と、llama.cpp を使用した ASR と TTS の CLI/Server ランナー。
  * [Anime-XCodec2-44.1kHz-v2](https://huggingface.co/NandemoGHS/Anime-XCodec2-44.1kHz-v2) - 📥 1k / ⭐ 14 / Anime‑XCodec2‑44.1kHz‑v2は、アップサンプリング層とRMS損失を用いて16 kHzの日本語音声を高忠実度44.1 kHzオーディオにアップサンプルする、Anime‑XCodec2のデコーダーのみでファインチューニングされたバージョンです。エンコーダ、コードブック、およびスピーチトークンは元のモデルと同一のまま保持されます。
-
-### image-text-to-text
- * [PaddleOCR-VL-For-Manga](https://huggingface.co/jzhang533/PaddleOCR-VL-For-Manga) - 📥 3k / ⭐ 138 / PaddleOCR‑VL からファインチューニングされた PaddleOCR‑VL‑For‑Manga は、Manga109 の吹き出し切り抜きで 70 % の全文正確性を達成し、27 % のベースラインを 3 倍以上上回ります。多言語データセットを使用し、トレーニングコードと開発者ガイドが含まれます。
- * [llm-jp-4-vl-9b](https://huggingface.co/llm-jp/llm-jp-4-vl-9b) - 📥 3k / ⭐ 19 / LLM‑jp‑4‑VL 9Bは、LLM‑jpから開発されたビジョン・ランゲージモデルで、llm‑jp‑4‑8b‑thinkingとSigLIP 2‑SO400mをベースにしており、商用利用に適したデータで訓練されました。回答の前に推論トレースを追加し、CharXivやHakushoBenchなどのテキスト・チャートベンチマークでベータ版よりも優れた性能を発揮します。
 
 ### image-segmentation
  * [koharu-layout-highres](https://huggingface.co/mayocream/koharu-layout-highres) - 📥 8k / ⭐ 8 / Koharu Layout HighRes An RF-DETR Seg 2XLは、テキスト、ダイアログ、キャプション、タイトル、効果音バブル、スピーチバルーン、パネルなどの境界ボックスとインスタンスマスクを予測する漫画ページレイアウトモデルであり、OCRや読み順機能なしでManga109データセット上で高いCOCO APスコアを達成しています。
@@ -426,11 +437,11 @@ National Institute of Informatics の LLM R&D Center で事前学習・ミドル
  * [NVIDIA-Nemotron-Nano-9B-v2-Japanese-GGUF](https://huggingface.co/mradermacher/NVIDIA-Nemotron-Nano-9B-v2-Japanese-GGUF) - 📥 921 / ⭐ 1 / Quantized GGUFファイル（Q2_K–Q8_0、f16）で NVIDIA‑Nemotron‑Nano‑9B‑v2 日本語モデルが利用可能です。サイズは5.1 GBから17.9 GBまであり、ダウンロードと使用ガイドについては Hugging Face を参照してください。
  * [Llama-3.1-70B-Japanese-Instruct-2407-gguf](https://huggingface.co/mmnga/Llama-3.1-70B-Japanese-Instruct-2407-gguf) - 📥 872 / ⭐ 8 / gguf形式のcyberagentのLlama‑3.1‑70B‑Japanese‑Instruct‑2407版で、TFMC/imatrix‑dataset-for‑japanese‑llmデータを用いて構築され、llama.cppのCLIで実行されます。
  * [Fugaku-LLM-13B-instruct-gguf](https://huggingface.co/mmnga/Fugaku-LLM-13B-instruct-gguf) - 📥 863 / ⭐ 8 / Fugaku‑LLM‑13B‑instruct‑gguf は、Fugaku‑LLM‑13B‑instruct の gguf フォーマット変換であり、TFMC/imatrix-dataset-for-japanese-llm からの imatrix データを使用して構築されており、ユーザーは利用規約に同意する必要があります。
- * [llm-jp-3-7.2b-instruct3-gguf](https://huggingface.co/mmnga/llm-jp-3-7.2b-instruct3-gguf) - 📥 629 / ⭐ 5 / TFMC/imatrix‑dataset からビルドされた llama.cpp 用の llm‑jp‑3‑7.2b‑instruct3 を GGUF に変換したバージョン。カスタムチャットテンプレートはサポートされていないことに注意し、関連モデルリリースへのリンクとサンプル実行コマンドを添付しています。
- * [umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf](https://huggingface.co/mmnga/umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf) - 📥 612 / ⭐ 3 / GGUF変換済みの日本語チャットモデル「Japanese-Chat-Umievo-itr001-7b」は、TFMC/imatrix データセットから構築され、単一ファイルコマンドラインで llama.cpp で使用できます。
- * [tokyotech-llm-Swallow-13b-instruct-v0.1-gguf](https://huggingface.co/mmnga/tokyotech-llm-Swallow-13b-instruct-v0.1-gguf) - 📥 596 / ⭐ 1 / 東京Tech-LLMのGGUF形式で提供される13B命令モデルで、TFMCの日本語データセットでファインチューニングされており、日本語プロンプト用にllama.cppと互換性があります。
- * [Tanuki-8B-dpo-v1.0-GGUF](https://huggingface.co/team-hatakeyama-phase2/Tanuki-8B-dpo-v1.0-GGUF) - 📥 550 / ⭐ 5 / Tanuki‑8B‑dpo‑v1.0‑GGUFはGENIACのTanukiプロジェクトから生まれたGGUF量子化LLMで、weblab‑GENIAC/Tanuki‑8B‑dpo‑v1.0をベースにWikitext‑JAを用いた行列計算が組み込まれています。ユーザーにはAWQ 4bit、GPTQ 4/8bitなど他の量子化フォーマットの使用や、詳細は元モデルを参照するよう推奨されています。
- * [mame-singer-oss](https://huggingface.co/kizuna-intelligence/mame-singer-oss) - 📥 406 / ⭐ 5 / 非商用のニューラル歌唱音声合成器で、短いボーカルクリップを歌譜に変換します。GitHub に推論コードがあり、Hugging Face でウェブデモがあります。複数のオープンソースモデル（ボコーダー、F0、子音持続時間、アコースティックモデル）から構築されており、MIT/CC‑BY ライセンスに準拠しています。
+ * [llm-jp-3-7.2b-instruct3-gguf](https://huggingface.co/mmnga/llm-jp-3-7.2b-instruct3-gguf) - 📥 559 / ⭐ 5 / TFMC/imatrix‑dataset からビルドされた llama.cpp 用の llm‑jp‑3‑7.2b‑instruct3 を GGUF に変換したバージョン。カスタムチャットテンプレートはサポートされていないことに注意し、関連モデルリリースへのリンクとサンプル実行コマンドを添付しています。
+ * [umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf](https://huggingface.co/mmnga/umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf) - 📥 553 / ⭐ 3 / GGUF変換済みの日本語チャットモデル「Japanese-Chat-Umievo-itr001-7b」は、TFMC/imatrix データセットから構築され、単一ファイルコマンドラインで llama.cpp で使用できます。
+ * [Tanuki-8B-dpo-v1.0-GGUF](https://huggingface.co/team-hatakeyama-phase2/Tanuki-8B-dpo-v1.0-GGUF) - 📥 552 / ⭐ 5 / Tanuki‑8B‑dpo‑v1.0‑GGUFはGENIACのTanukiプロジェクトから生まれたGGUF量子化LLMで、weblab‑GENIAC/Tanuki‑8B‑dpo‑v1.0をベースにWikitext‑JAを用いた行列計算が組み込まれています。ユーザーにはAWQ 4bit、GPTQ 4/8bitなど他の量子化フォーマットの使用や、詳細は元モデルを参照するよう推奨されています。
+ * [tokyotech-llm-Swallow-13b-instruct-v0.1-gguf](https://huggingface.co/mmnga/tokyotech-llm-Swallow-13b-instruct-v0.1-gguf) - 📥 540 / ⭐ 1 / 東京Tech-LLMのGGUF形式で提供される13B命令モデルで、TFMCの日本語データセットでファインチューニングされており、日本語プロンプト用にllama.cppと互換性があります。
+ * [mame-singer-oss](https://huggingface.co/kizuna-intelligence/mame-singer-oss) - 📥 375 / ⭐ 5 / 非商用のニューラル歌唱音声合成器で、短いボーカルクリップを歌譜に変換します。GitHub に推論コードがあり、Hugging Face でウェブデモがあります。複数のオープンソースモデル（ボコーダー、F0、子音持続時間、アコースティックモデル）から構築されており、MIT/CC‑BY ライセンスに準拠しています。
 
 ## Datasets
  * [KakologArchives](https://huggingface.co/datasets/KakologArchives/KakologArchives) - 📥 92k / ⭐ 103 / 2009年から2024年までのNicoNico Liveのコメントログ（150GB超）を集約し、転換前・転換後・リアルタイムNX‑Jikkyoのキャプチャも含む、歴史的なTV‑broadcastディスカッションを簡単に取得できるAPIを提供します。
@@ -678,6 +689,6 @@ National Institute of Informatics の LLM R&D Center で事前学習・ミドル
  * [bipia-attacks-ja](https://huggingface.co/datasets/masahiroid/bipia-attacks-ja) - 📥 102 / ⭐ 2 / BIPIA注入攻撃に関する日本語翻訳データセットで、29のテキストアタックカテゴリと20のコードアタックカテゴリ（合計250）を含み、訓練/テスト分割が行われています。さらに10カテゴリに対して50件の新しいネイティブ日本語バリアントも追加されており、すべて元のMIT/Microsoftスクリプトから構築されています
  * [wikipedia-ja-20230101](https://huggingface.co/datasets/range3/wikipedia-ja-20230101) - 📥 101 / ⭐ 5 / 2023年1月1日付の日本語WikipediaデータがParquetファイルに保存され、Pythonスクリプトで生成されています
  * [guanaco_ja](https://huggingface.co/datasets/fn-aka-mur/guanaco_ja) - 📥 100 / ⭐ 6 / Guanaco データセットの日本語サブセット、inu‑ai/alpaca‑guanaco‑japanese‑gpt‑1b に相当します。
- * [oasst2-135k-ja](https://huggingface.co/datasets/kunishou/oasst2-135k-ja) - 📥 94 / ⭐ 13 / OpenAssistantのoаsст2データセットを日本語に翻訳したバージョン。チャット形式の68k例セット（oasst2-chat-68k-ja）として公開され、Instruction/Outputペア変換用コードとファインチューニング使用手順が含まれています
- * [ApolloCorpus-ja](https://huggingface.co/datasets/kunishou/ApolloCorpus-ja) - 📥 89 / ⭐ 4 / 525k エントリの ApolloCorpus 医療データセットを日本語に自動翻訳し、医療向け LLM 用に品質検査済みの指示チューニングセットを提供します（翻訳エラーがある可能性があります）。
- * [en-ja-align](https://huggingface.co/datasets/hpprc/en-ja-align) - 📥 43 / ⭐ 3 / 英語–日本語の平行コーパスをダウンロード、解析、および前処理するためのスクリプトを提供し、制限付きライセンスを尊重しデータを再配布しないようにします。
+ * [oasst2-135k-ja](https://huggingface.co/datasets/kunishou/oasst2-135k-ja) - 📥 93 / ⭐ 13 / OpenAssistantのoаsст2データセットを日本語に翻訳したバージョン。チャット形式の68k例セット（oasst2-chat-68k-ja）として公開され、Instruction/Outputペア変換用コードとファインチューニング使用手順が含まれています
+ * [ApolloCorpus-ja](https://huggingface.co/datasets/kunishou/ApolloCorpus-ja) - 📥 92 / ⭐ 4 / 525k エントリの ApolloCorpus 医療データセットを日本語に自動翻訳し、医療向け LLM 用に品質検査済みの指示チューニングセットを提供します（翻訳エラーがある可能性があります）。
+ * [en-ja-align](https://huggingface.co/datasets/hpprc/en-ja-align) - 📥 44 / ⭐ 3 / 英語–日本語の平行コーパスをダウンロード、解析、および前処理するためのスクリプトを提供し、制限付きライセンスを尊重しデータを再配布しないようにします。

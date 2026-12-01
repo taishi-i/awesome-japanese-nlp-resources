@@ -213,13 +213,13 @@ All data is bundled in the plugin at `data/resources.json` and sourced from the 
 |----------|--------|-------|
 | Python library | GitHub | 354 |
 | Corpus / Dataset | GitHub | 228 |
-| Hugging Face models | Hugging Face | 303 |
+| Hugging Face models | Hugging Face | 314 |
 | Hugging Face datasets | Hugging Face | 246 |
 | JavaScript / Rust / C++ / Go / Java | GitHub | 132 |
 | Dictionary and IME | GitHub | 85 |
 | Pretrained model / ChatGPT | GitHub | 64 |
 | Tutorials / Research summaries | GitHub | 40 |
-| **Total** | | **1,452** |
+| **Total** | | **1,463** |
 <!-- END AUTO-COUNTS -->
 
 ## License

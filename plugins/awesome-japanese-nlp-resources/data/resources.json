@@ -19676,10 +19676,10 @@
   {
     "c": "HuggingFace Model (Others)",
     "d": "A GGUF‑formatted 13B instruction model from TokyoTech‑LLM, fine‑tuned on TFMC’s Japanese dataset and usable with llama.cpp for Japanese-language prompts.",
-    "dl": 596,
+    "dl": 540,
     "id": "hf:mmnga/tokyotech-llm-swallow-13b-instruct-v0.1-gguf",
     "n": "tokyotech-llm-Swallow-13b-instruct-v0.1-gguf",
-    "nd": 3.85,
+    "nd": 3.79,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/mmnga/tokyotech-llm-Swallow-13b-instruct-v0.1-gguf"
@@ -19687,10 +19687,10 @@
   {
     "c": "HuggingFace Model (Others)",
     "d": "A GGUF‑converted Japanese Chat model “Japanese‑Chat‑Umievo‑itr001‑7b” built from the TFMC/imatrix dataset, usable with llama.cpp via a single‑file command line.",
-    "dl": 612,
+    "dl": 553,
     "id": "hf:mmnga/umiyuki-japanese-chat-umievo-itr001-7b-gguf",
     "n": "umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf",
-    "nd": 3.87,
+    "nd": 3.81,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/mmnga/umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf"
@@ -20413,10 +20413,10 @@
   {
     "c": "HuggingFace Dataset (Dataset)",
     "d": "Provides scripts for downloading, parsing, and preprocessing an English‑Japanese parallel corpus while respecting restrictive licenses and not redistributing the data.",
-    "dl": 43,
+    "dl": 44,
     "id": "hf:hpprc/en-ja-align",
     "n": "en-ja-align",
-    "nd": 2.28,
+    "nd": 2.29,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/datasets/hpprc/en-ja-align"
@@ -20611,10 +20611,10 @@
   {
     "c": "HuggingFace Model (Others)",
     "d": "A GGUF‑converted version of llm‑jp‑3‑7.2b‑instruct3 for use with llama.cpp (built from the TFMC/imatrix‑dataset), noting that custom chat templates aren’t supported, along with links to related model releases and a sample run command.",
-    "dl": 629,
+    "dl": 559,
     "id": "hf:mmnga/llm-jp-3-7.2b-instruct3-gguf",
     "n": "llm-jp-3-7.2b-instruct3-gguf",
-    "nd": 3.89,
+    "nd": 3.81,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/mmnga/llm-jp-3-7.2b-instruct3-gguf"
@@ -20666,10 +20666,10 @@
   {
     "c": "HuggingFace Model (Others)",
     "d": "Tanuki‑8B‑dpo‑v1.0‑GGUF is a GGUF‑quantized LLM from GENIAC’s Tanuki project, built on weblab‑GENIAC/Tanuki‑8B‑dpo‑v1.0 with Wikitext‑JA for matrix calculations, and users are advised to use other quantization formats such as AWQ 4bit, GPTQ 4/8bit, or refer to the original model for details.",
-    "dl": 550,
+    "dl": 552,
     "id": "hf:team-hatakeyama-phase2/tanuki-8b-dpo-v1.0-gguf",
     "n": "Tanuki-8B-dpo-v1.0-GGUF",
-    "nd": 3.8,
+    "nd": 3.81,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/team-hatakeyama-phase2/Tanuki-8B-dpo-v1.0-GGUF"
@@ -21601,10 +21601,10 @@
   {
     "c": "HuggingFace Dataset (Dataset)",
     "d": "Japanese automatic translation of the 525k‑entry ApolloCorpus medical dataset, providing a quality‑screened instruction‑tuning set for use in medical LLMs (note potential translation errors).",
-    "dl": 89,
+    "dl": 92,
     "id": "hf:kunishou/apollocorpus-ja",
     "n": "ApolloCorpus-ja",
-    "nd": 2.71,
+    "nd": 2.73,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/datasets/kunishou/ApolloCorpus-ja"
@@ -21865,10 +21865,10 @@
   {
     "c": "HuggingFace Model (Others)",
     "d": "A non‑commercial neural singing‑voice synthesizer that turns short vocal clips into sung scores, with inference code on GitHub and a web demo on Hugging Face, built from multiple open‑source models (vocoder, F0, consonant‑duration, acoustic model) under MIT/CC‑BY licences.",
-    "dl": 406,
+    "dl": 375,
     "id": "hf:kizuna-intelligence/mame-singer-oss",
     "n": "mame-singer-oss",
-    "nd": 3.62,
+    "nd": 3.57,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/kizuna-intelligence/mame-singer-oss"
@@ -21964,10 +21964,10 @@
   {
     "c": "HuggingFace Dataset (Dataset)",
     "d": "Japanese‑translated version of the OpenAssistant oasst2 dataset, released as a chat‑formatted 68k example set (oasst2-chat-68k-ja) with code for converting Instruction/Output pairs and instructions on fine‑tuning usage.",
-    "dl": 94,
+    "dl": 93,
     "id": "hf:kunishou/oasst2-135k-ja",
     "n": "oasst2-135k-ja",
-    "nd": 2.75,
+    "nd": 2.74,
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/datasets/kunishou/oasst2-135k-ja"
@@ -22466,5 +22466,126 @@
     "s": [],
     "sc": 0.0,
     "u": "https://huggingface.co/datasets/range3/wikipedia-ja-20230101"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 0.8B GGUF is a quantized, llama.cpp‑ready version of the PLaMo 3 NICT model fine‑tuned on billions of translation tokens that supports 53 languages with context and glossary handling, Japanese polite/plain styles, up to 32,768‑token sequences, and is licensed under the free‑personal‑use PLaMo Community License.",
+    "dl": 119000,
+    "id": "hf:pfnet/plamo-3-translate-0.8b-gguf",
+    "n": "plamo-3-translate-0.8b-GGUF",
+    "nd": 7.05,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 2B GGUF is a GGUF‑quantized, llama.cpp‑ready version of the PFN/NICT PLaMo 3 NICT translation model trained on billions of tokens, supporting 53 languages with contextual and glossary features, Japanese polite/plain style, long‑passage handling up to 32,768 tokens, and released under a community license for free non‑commercial use.",
+    "dl": 94000,
+    "id": "hf:pfnet/plamo-3-translate-2b-gguf",
+    "n": "plamo-3-translate-2b-GGUF",
+    "nd": 6.9,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-2b-GGUF"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 8B GGUF is a llama.cpp‑compatible, quantized version of the PLaMo 3 NICT model fine‑tuned on billions of translation tokens to support 53 languages with context, glossary, and style options, offering long‑passage translation up to 32,768 tokens under the free PLaMo Community License.",
+    "dl": 74000,
+    "id": "hf:pfnet/plamo-3-translate-8b-gguf",
+    "n": "plamo-3-translate-8b-GGUF",
+    "nd": 6.76,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-8b-GGUF"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 31B GGUF is a 31‑billion‑parameter, quantized translation model supporting 53 languages, including advanced context, glossary, and style options for Japanese, built on PLaMo 3 NICT and licensed under the free PLaMo Community License.",
+    "dl": 22000,
+    "id": "hf:pfnet/plamo-3-translate-31b-gguf",
+    "n": "plamo-3-translate-31b-GGUF",
+    "nd": 6.03,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-31b-GGUF"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "Preferred Networks’ PLaMo Translation Model is a specialized large‑scale language model for translation tasks, released under the PLaMo community license with pre‑trained base and evaluation variants.",
+    "dl": 16000,
+    "id": "hf:pfnet/plamo-2-translate-base",
+    "n": "plamo-2-translate-base",
+    "nd": 5.84,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-2-translate-base"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 2B is a large‑scale Japanese‑centric translation model built on PLaMo 3 NICT, fine‑tuned with billions of bilingual tokens to support 53 languages, context, glossaries and style choices, and offers long‑sequence translation up to 32,768 tokens under a community license.",
+    "dl": 6000,
+    "id": "hf:pfnet/plamo-3-translate-2b",
+    "n": "plamo-3-translate-2b",
+    "nd": 5.24,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-2b"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 0.8B is a 0.8‑billion‑parameter Japanese‑centric translation model built on PFN/NICT’s PLaMo 3, trained on tens of billions of translation tokens to support 53 languages with context, glossary, and style options, and licensed for free personal or academic use under the PLaMo Community License.",
+    "dl": 4000,
+    "id": "hf:pfnet/plamo-3-translate-0.8b",
+    "n": "plamo-3-translate-0.8b",
+    "nd": 5.0,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-0.8b"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 8B is a large‑scale Japanese‑centric translation model trained on tens of billions of tokens that supports 53 languages, contextual and glossary-aware translation, style selection for Japanese, long‑passage handling up to 32,768 tokens, and offers strong multilingual benchmarks under the PLaMo Community License.",
+    "dl": 2000,
+    "id": "hf:pfnet/plamo-3-translate-8b",
+    "n": "plamo-3-translate-8b",
+    "nd": 4.58,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-8b"
+  },
+  {
+    "c": "HuggingFace Model (Translation)",
+    "d": "PLaMo 3 Translate 31B is a PFN‑licensed, 31 billion‑parameter translation model fine‑tuned on billions of bilingual tokens, supporting 53 languages with context, glossary, and style options (up to 32,768 total tokens) and free for non‑commercial use.",
+    "dl": 1000,
+    "id": "hf:pfnet/plamo-3-translate-31b",
+    "n": "plamo-3-translate-31b",
+    "nd": 4.16,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-3-translate-31b"
+  },
+  {
+    "c": "HuggingFace Model (Image Text to Text)",
+    "d": "PLaMo 2.1‑2B‑VL is a lightweight, instruction‑tuned vision‑language model from Preferred Networks that runs efficiently on edge devices such as drones and robots, supporting English and Japanese VQA, visual grounding (including referring expression comprehension), and factory task analysis using a LLaVA‑style architecture with Samba‑based PLaMo 2 and SigLIP2.",
+    "dl": 24000,
+    "id": "hf:pfnet/plamo-2.1-2b-vl",
+    "n": "plamo-2.1-2b-vl",
+    "nd": 6.08,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-2.1-2b-vl"
+  },
+  {
+    "c": "HuggingFace Model (Image Text to Text)",
+    "d": "A lightweight, instruction‑tuned vision‑language model by Preferred Networks—PLaMo 2.1‑8B‑VL—supports English and Japanese VQA and visual grounding on edge devices using a LLaVA‑style architecture with Samba‑based PLaMo 2 as the LLM and SigLIP2 for image encoding, released under the PLaMo community license.",
+    "dl": 535,
+    "id": "hf:pfnet/plamo-2.1-8b-vl",
+    "n": "plamo-2.1-8b-vl",
+    "nd": 3.79,
+    "s": [],
+    "sc": 0.0,
+    "u": "https://huggingface.co/pfnet/plamo-2.1-8b-vl"
   }
 ]

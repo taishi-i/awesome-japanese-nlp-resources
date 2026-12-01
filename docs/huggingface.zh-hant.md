@@ -8,9 +8,9 @@
 <a href="https://trendshift.io/repositories/112745?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-112745" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/112745/weekly" alt="taishi-i%2Fawesome-japanese-nlp-resources | Trendshift" width="250" height="55"/></a>
 
 專門收錄日語NLP相關的Python函式庫、LLM、詞典和語料庫資源的精選列表。
-本頁面列出了Hugging Face上可用的日語NLP專用模型和資料集。目前包含303個模型和246個資料集。
+本頁面列出了Hugging Face上可用的日語NLP專用模型和資料集。目前包含314個模型和246個資料集。
 
-_更新於2026年11月30日_
+_更新於2026年12月1日_
 
 [English](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.en.md) | [日本語 (Japanese) ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.ja.md) | [繁體中文 (Chinese) ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.zh-hant.md) | [简体中文 (Chinese) ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.zh-hans.md)
 
@@ -22,16 +22,16 @@ _更新於2026年11月30日_
    * [text-generation](#text-generation)
    * [automatic-speech-recognition](#automatic-speech-recognition)
    * [fill-mask](#fill-mask)
+   * [translation](#translation)
    * [feature-extraction](#feature-extraction)
    * [sentence-similarity](#sentence-similarity)
    * [text-ranking](#text-ranking)
-   * [translation](#translation)
    * [text-to-speech](#text-to-speech)
    * [image-to-text](#image-to-text)
    * [token-classification](#token-classification)
    * [text-classification](#text-classification)
-   * [audio-to-audio](#audio-to-audio)
    * [image-text-to-text](#image-text-to-text)
+   * [audio-to-audio](#audio-to-audio)
    * [image-segmentation](#image-segmentation)
    * [any-to-any](#any-to-any)
    * [voice-activity-detection](#voice-activity-detection)
@@ -59,12 +59,12 @@ _更新於2026年11月30日_
 | 12 | [llm-jp-4.1-8b-thinking](https://huggingface.co/llm-jp/llm-jp-4.1-8b-thinking) | 📥 155k | ⭐ 18 | text-generation |
 | 13 | [ruri-v3-30m](https://huggingface.co/cl-nagoya/ruri-v3-30m) | 📥 138k | ⭐ 12 | sentence-similarity |
 | 14 | [bert-base-japanese-char-v3](https://huggingface.co/tohoku-nlp/bert-base-japanese-char-v3) | 📥 138k | ⭐ 11 | others |
-| 15 | [llm-jp-4-8b-instruct](https://huggingface.co/llm-jp/llm-jp-4-8b-instruct) | 📥 93k | ⭐ 16 | text-generation |
-| 16 | [Drama-3-Japanese-speech-cpp-gguf](https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf) | 📥 84k | ⭐ 104 | text-to-speech |
-| 17 | [ruri-v3-130m](https://huggingface.co/cl-nagoya/ruri-v3-130m) | 📥 84k | ⭐ 9 | sentence-similarity |
-| 18 | [llm-jp-3-150m](https://huggingface.co/llm-jp/llm-jp-3-150m) | 📥 75k | ⭐ 9 | text-generation |
-| 19 | [bert-large-japanese-v2](https://huggingface.co/tohoku-nlp/bert-large-japanese-v2) | 📥 66k | ⭐ 14 | others |
-| 20 | [ruri-v3-reranker-310m](https://huggingface.co/cl-nagoya/ruri-v3-reranker-310m) | 📥 60k | ⭐ 18 | text-ranking |
+| 15 | [plamo-3-translate-0.8b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF) | 📥 119k | ⭐ 53 | translation |
+| 16 | [plamo-3-translate-2b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-2b-GGUF) | 📥 94k | ⭐ 37 | translation |
+| 17 | [llm-jp-4-8b-instruct](https://huggingface.co/llm-jp/llm-jp-4-8b-instruct) | 📥 93k | ⭐ 16 | text-generation |
+| 18 | [Drama-3-Japanese-speech-cpp-gguf](https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf) | 📥 84k | ⭐ 104 | text-to-speech |
+| 19 | [ruri-v3-130m](https://huggingface.co/cl-nagoya/ruri-v3-130m) | 📥 84k | ⭐ 9 | sentence-similarity |
+| 20 | [llm-jp-3-150m](https://huggingface.co/llm-jp/llm-jp-3-150m) | 📥 75k | ⭐ 9 | text-generation |
 
 ### Datasets-ranking
 
@@ -251,6 +251,28 @@ _更新於2026年11月30日_
  * [roberta-large-japanese-seq512](https://huggingface.co/nlp-waseda/roberta-large-japanese-seq512) - 📥 1k / ⭐ 3 / 一個在維基百科和 CC‑100 上預訓練的日本語 RoBERTa‑large 模型，最大序列長度為512，可透過 Hugging Face 微調，使用 Juman++/SentencePiece 分詞，並於8台 A100 GPU上訓練約670k步。
  * [jmedroberta-base-sentencepiece-vocab50000](https://huggingface.co/alabnii/jmedroberta-base-sentencepiece-vocab50000) - 📥 1k / ⭐ 1 / Japanese RoBERTa base 模型，預訓練於約10 M醫學文章摘要（JST），使用50k SentencePiece 詞彙表，採用 CC‑BY‑4.0 授權並可透過 Hugging Face transformers 進行微調。
 
+### translation
+ * [plamo-3-translate-0.8b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-0.8b-GGUF) - 📥 119k / ⭐ 53 / PLaMo 3 Translate 0.8B GGUF 是一個經過量化、適用於 llama.cpp 的版本，基於 PLaMo 3 NICT 模型，在數十億翻譯 token 上進行微調，支援 53 種語言的上下文與辭彙表處理、日本禮貌/平實風格、長達 32,768 個 token 的序列，並以免費個人使用的 PLaMo Community License 授權。
+ * [plamo-3-translate-2b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-2b-GGUF) - 📥 94k / ⭐ 37 / PLaMo 3 Translate 2B GGUF 是一個 GGUF‑量化、兼容 llama.cpp 的 PFN/NICT PLaMo 3 NICT 翻譯模型版本，訓練於數十億 tokens，支援 53 種語言，具備上下文與詞彙表功能、日本禮貌／平實風格，以及長篇處理（最多 32,768 tokens），並以社群授權方式免費提供非商業使用。
+ * [plamo-3-translate-8b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-8b-GGUF) - 📥 74k / ⭐ 28 / PLaMo 3 Translate 8B GGUF 是一個符合 llama.cpp 的量化版本，基於 PLaMo 3 NICT 模型進行微調，使用數十億翻譯 token，以支援 53 種語言的上下文、術語表和風格選項，在免費的 PLaMo Community License 下提供長篇段落翻譯，最高可達 32,768 個 token。
+ * [opus-mt-ja-en](https://huggingface.co/Helsinki-NLP/opus-mt-ja-en) - 📥 49k / ⭐ 77 / 來自 Opus corpus 的日文-英語 Transformer‑Align MT 模型，使用 normalization 與 SentencePiece 先行處理，在 Tatoeba 測試集上達到 41.7 BLEU 與 0.589 chr‑F。
+ * [plamo-3-translate-31b-GGUF](https://huggingface.co/pfnet/plamo-3-translate-31b-GGUF) - 📥 22k / ⭐ 16 / PLaMo 3 Translate 31B GGUF 是一個 310 億參數的量化翻譯模型，支援 53 種語言，包括對日語的先進上下文、辭彙表和風格選項，建構於 PLaMo 3 NICT 並以免費的 PLaMo Community License 授權。
+ * [plamo-2-translate-base](https://huggingface.co/pfnet/plamo-2-translate-base) - 📥 16k / ⭐ 2 / Preferred Networks 的 PLaMo 翻譯模型是一種專門用於翻譯任務的大規模語言模型，採用 PLaMo 社群授權發布，並提供預訓練基礎版本與評估變體。
+ * [vntl-llama3-8b-v2-gguf](https://huggingface.co/lmg-anon/vntl-llama3-8b-v2-gguf) - 📥 14k / ⭐ 17 / 一個以新 VNTL 數據集為基礎的 LLaMA 3 Youko qlora 微調模型，優化為準確、逐字的日語視覺小說到英文翻譯，不使用聊天模式，使用預設的 LLaMA 3 提示，並建議採用中性取樣（temperature 0，無重複懲罰）。
+ * [Sugoi-14B-Ultra-GGUF](https://huggingface.co/sugoitoolkit/Sugoi-14B-Ultra-GGUF) - 📥 10k / ⭐ 19 / Sugoi LLM 14B Ultra (GGUF) 是一個日語轉英語的翻譯模型，BLEU 分數為 21.38——幾乎是其先前分數 13.67 的兩倍——在 RPG‑Maker 方括號文本上擅長，提示遵從性強，並為交互式聊天 UI 生成 JSON 輸出。
+ * [plamo-3-translate-2b](https://huggingface.co/pfnet/plamo-3-translate-2b) - 📥 6k / ⭐ 17 / PLaMo 3 Translate 2B 是一個以日語為中心的大規模翻譯模型，建立於 PLaMo 3 NICT 上，經過數十億雙語標記微調，可支援 53 種語言、上下文、辭彙表與風格選擇，並在社群授權下提供長序列翻譯（最高可達 32,768 個 token）。
+ * [LFM2-350M-ENJP-MT-GGUF](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF) - 📥 5k / ⭐ 45 / 微調、GGUF‑量化後的 LFM2‑350M checkpoint，適用於近即時雙向日英短至中篇文本翻譯，可透過 llama.cpp 使用。
+ * [plamo-3-translate-0.8b](https://huggingface.co/pfnet/plamo-3-translate-0.8b) - 📥 4k / ⭐ 54 / PLaMo 3 Translate 0.8B 是一個以日語為中心的 0.8‑十億參數翻譯模型，建立於 PFN/NICT 的 PLaMo 3 上，使用數百億個翻譯標記進行訓練，以支援 53 種語言並提供上下文、辭彙表與風格選項，且根據 PLaMo Community License 免費授權給個人或學術用途。
+ * [fugumt-ja-en](https://huggingface.co/staka/fugumt-ja-en) - 📥 3k / ⭐ 33 / FuguMT 是一個由 transformers 與 SentencePiece 建構的日文對英語 Marian‑NMT 翻譯模型，在 Tatoeba 上取得 39.1 BLEU 分數。
+ * [fugumt-en-ja](https://huggingface.co/staka/fugumt-en-ja) - 📥 3k / ⭐ 54 / FuguMT 是一個基於 Marian‑NMT 的英日翻譯模型，使用 Hugging Face Transformers 和 SentencePiece 構建，於 Tatoeba 上達成 32.7 的 BLEU 分數。
+ * [plamo-3-translate-8b](https://huggingface.co/pfnet/plamo-3-translate-8b) - 📥 2k / ⭐ 28 / PLaMo 3 Translate 8B 是一個大規模以日語為中心的翻譯模型，訓練於數百億個 token，可支援 53 種語言、具備上下文與辭彙表感知功能、日本風格選擇、長篇段落處理（最多可達 32,768 個 token），並在 PLaMo Community License 下提供強勁的多語言基準。
+ * [ja-ko-vn-12b-v2-gguf](https://huggingface.co/hell0ks/ja-ko-vn-12b-v2-gguf) - 📥 2k / ⭐ 2 / ja‑ko‑vn‑12b V2 是一個 GGUF 模型，將日本視覺小說和遊戲文字翻譯成韓語，使用 CPT、SFT 和 DPO 進行訓練，以 Gemma‑3‑12B 為基礎，優化為直譯並支援單輪推理，建議的設定已包含。
+ * [plamo-2-translate](https://huggingface.co/pfnet/plamo-2-translate) - 📥 1k / ⭐ 130 / PLaMo Translation Model 是 Preferred Networks 為翻譯任務所創建的大規模語言模型，可供 base、post‑trained 以及 evaluation 版本使用，並以 PLaMo community license 釋出，未對聊天或其他下游用途進行 instruction‑tuned。
+ * [plamo-3-translate-31b](https://huggingface.co/pfnet/plamo-3-translate-31b) - 📥 1k / ⭐ 33 / PLaMo 3 Translate 31B 是一款 PFN 授權的、擁有 310 億參數的翻譯模型，已在數十億雙語 token 上微調，支援 53 種語言，可選擇上下文、詞彙表與風格設定（最多 32,768 個總 token），並對非商業用途免費。
+ * [Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF](https://huggingface.co/fumetodev/Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF) - 📥 1k / ⭐ 9 / 一個微調過的 1.8B Hy‑MT2 日文→英文漫畫翻譯模型（v5），提供 Q4_K_M GGUF 與 bf16 權重，訓練於經清理的漫畫語料庫，以在 FumetoReaderPlus 等工具中準確轉換對話。它在短名稱/單詞方面表現優秀，但對真實世界專有名詞和專業術語的處理較弱。
+ * [sugoi-v4-ja-en-ctranslate2](https://huggingface.co/entai2965/sugoi-v4-ja-en-ctranslate2) - 📥 1k / ⭐ 4 / Sugoi v4 是 MingShiba 開發的日語至英語 NMT 模型，可從 Hugging Face 下載，並使用 CTranslate2 進行批次翻譯。
+ * [LFM2-350M-ENJP-MT](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT) - 📥 761 / ⭐ 99 / LFM2‑350M‑ENJP‑MT 是一個經過微調的 LFM2‑350M checkpoint，能為短到中等長度輸入提供近乎即時、雙向日英翻譯，品質可與大十倍規模的模型媲美，示例涵蓋日常、技術、商業及新聞領域，並強調人工‑AI 協作使用。
+
 ### feature-extraction
  * [sentence-bert-base-ja-mean-tokens-v2](https://huggingface.co/sonoisa/sentence-bert-base-ja-mean-tokens-v2) - 📥 40k / ⭐ 51 / 一個日本語的 Sentence‑BERT v2，經過在 cl‑tohoku/bert‑base‑japanese‑whole‑word‑masking 上微調，並採用 MultipleNegativesRankingLoss，與 v1 相比提升了約 1.5–2 % 的準確率，並以 sonoisa/sentence‑bert‑base‑ja‑mean‑tokens‑v2 形式釋出。
  * [japanese-clip-vit-b-16](https://huggingface.co/rinna/japanese-clip-vit-b-16) - 📥 39k / ⭐ 25 / rinna/japanese-clip‑vit‑b‑16 是一個授權為 Apache‑2.0 的日語 CLIP 模型，基於 ViT‑B/16，訓練於翻譯成日語的 CC12M 標題，並於 2022 年 5 月 12 日發布。
@@ -292,19 +314,6 @@ _更新於2026年11月30日_
  * [japanese-reranker-cross-encoder-large-v1](https://huggingface.co/hotchpotch/japanese-reranker-cross-encoder-large-v1) - 📥 1k / ⭐ 16 / 由 xsmall 到 large 的日文 CrossEncoder 排序模型，使用日語文本訓練，透過 sentence_transformers 提供，並於 JQaRA、JaCWIR、MIRACL 與 JSQuAD 上進行評估。
  * [ruri-reranker-large](https://huggingface.co/cl-nagoya/ruri-reranker-large) - 📥 924 / ⭐ 12 / 一個可載入並執行推論的日語跨編碼器重排序模型，適用於 sentence transformers，並提供從小型到大型模型的基準測試（例如 61–71 % 的準確率，90–94 % 的 F1）。
 
-### translation
- * [opus-mt-ja-en](https://huggingface.co/Helsinki-NLP/opus-mt-ja-en) - 📥 49k / ⭐ 77 / 來自 Opus corpus 的日文-英語 Transformer‑Align MT 模型，使用 normalization 與 SentencePiece 先行處理，在 Tatoeba 測試集上達到 41.7 BLEU 與 0.589 chr‑F。
- * [vntl-llama3-8b-v2-gguf](https://huggingface.co/lmg-anon/vntl-llama3-8b-v2-gguf) - 📥 14k / ⭐ 17 / 一個以新 VNTL 數據集為基礎的 LLaMA 3 Youko qlora 微調模型，優化為準確、逐字的日語視覺小說到英文翻譯，不使用聊天模式，使用預設的 LLaMA 3 提示，並建議採用中性取樣（temperature 0，無重複懲罰）。
- * [Sugoi-14B-Ultra-GGUF](https://huggingface.co/sugoitoolkit/Sugoi-14B-Ultra-GGUF) - 📥 10k / ⭐ 19 / Sugoi LLM 14B Ultra (GGUF) 是一個日語轉英語的翻譯模型，BLEU 分數為 21.38——幾乎是其先前分數 13.67 的兩倍——在 RPG‑Maker 方括號文本上擅長，提示遵從性強，並為交互式聊天 UI 生成 JSON 輸出。
- * [LFM2-350M-ENJP-MT-GGUF](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF) - 📥 5k / ⭐ 45 / 微調、GGUF‑量化後的 LFM2‑350M checkpoint，適用於近即時雙向日英短至中篇文本翻譯，可透過 llama.cpp 使用。
- * [fugumt-ja-en](https://huggingface.co/staka/fugumt-ja-en) - 📥 3k / ⭐ 33 / FuguMT 是一個由 transformers 與 SentencePiece 建構的日文對英語 Marian‑NMT 翻譯模型，在 Tatoeba 上取得 39.1 BLEU 分數。
- * [fugumt-en-ja](https://huggingface.co/staka/fugumt-en-ja) - 📥 3k / ⭐ 54 / FuguMT 是一個基於 Marian‑NMT 的英日翻譯模型，使用 Hugging Face Transformers 和 SentencePiece 構建，於 Tatoeba 上達成 32.7 的 BLEU 分數。
- * [ja-ko-vn-12b-v2-gguf](https://huggingface.co/hell0ks/ja-ko-vn-12b-v2-gguf) - 📥 2k / ⭐ 2 / ja‑ko‑vn‑12b V2 是一個 GGUF 模型，將日本視覺小說和遊戲文字翻譯成韓語，使用 CPT、SFT 和 DPO 進行訓練，以 Gemma‑3‑12B 為基礎，優化為直譯並支援單輪推理，建議的設定已包含。
- * [plamo-2-translate](https://huggingface.co/pfnet/plamo-2-translate) - 📥 1k / ⭐ 130 / PLaMo Translation Model 是 Preferred Networks 為翻譯任務所創建的大規模語言模型，可供 base、post‑trained 以及 evaluation 版本使用，並以 PLaMo community license 釋出，未對聊天或其他下游用途進行 instruction‑tuned。
- * [Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF](https://huggingface.co/fumetodev/Hy-MT2-1.8B-JP-Manga-Finetune-v5-GGUF) - 📥 1k / ⭐ 9 / 一個微調過的 1.8B Hy‑MT2 日文→英文漫畫翻譯模型（v5），提供 Q4_K_M GGUF 與 bf16 權重，訓練於經清理的漫畫語料庫，以在 FumetoReaderPlus 等工具中準確轉換對話。它在短名稱/單詞方面表現優秀，但對真實世界專有名詞和專業術語的處理較弱。
- * [sugoi-v4-ja-en-ctranslate2](https://huggingface.co/entai2965/sugoi-v4-ja-en-ctranslate2) - 📥 1k / ⭐ 4 / Sugoi v4 是 MingShiba 開發的日語至英語 NMT 模型，可從 Hugging Face 下載，並使用 CTranslate2 進行批次翻譯。
- * [LFM2-350M-ENJP-MT](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT) - 📥 761 / ⭐ 99 / LFM2‑350M‑ENJP‑MT 是一個經過微調的 LFM2‑350M checkpoint，能為短到中等長度輸入提供近乎即時、雙向日英翻譯，品質可與大十倍規模的模型媲美，示例涵蓋日常、技術、商業及新聞領域，並強調人工‑AI 協作使用。
-
 ### text-to-speech
  * [Drama-3-Japanese-speech-cpp-gguf](https://huggingface.co/StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf) - 📥 84k / ⭐ 104 / 一款日語語音合成模型（Drama‑3‑Japanese），釋出多種 GGUF 定量化版本供 speech.cpp 使用，提供 35B 大小變體，具備快速執行時間與低 VRAM 用量，同時附帶音訊範例與快速入門指引。
  * [Irodori-TTS-v4.1-Small-MF-ONNX-int8](https://huggingface.co/Ryoppi/Irodori-TTS-v4.1-Small-MF-ONNX-int8) - 📥 9k / ⭐ 1 / ONNX‑runtime Int8 版本的 Irodori‑TTS v4.1‑Small，用於 Android CPU 上的機器裝置日語語音合成，提供較小檔案大小與更快推論速度，同時保持 decoder 為 float32 以維持品質，並被 UltraAlarm 的喚醒提示使用。
@@ -337,13 +346,15 @@ _更新於2026年11月30日_
  * [bert-base-japanese-v2-wrime-fine-tune](https://huggingface.co/patrickramos/bert-base-japanese-v2-wrime-fine-tune) - 📥 2k / ⭐ 6 / 一個針對 WRIME 數據集微調的日本 BERT BASE 模型，為作者和讀者預測八種情感（喜悅、悲傷、期待、驚訝、憤怒、恐懼、厭惡、信任）的 0‑4 強度分數；代碼可用，訓練耗時 3 小時於 K80 上，對作者達到約 0.6 MSE，對讀者達到約 0.2 MSE。
  * [gpr-1-nasubi-massive](https://huggingface.co/openif/gpr-1-nasubi-massive) - 📥 0 / ⭐ 0 / 一款輕量級、僅使用 CPU 的日語意圖分類模型（GPR‑1 Nasubi）來自 OpenIF，採用基於規則的特徵和線性頭部，在 MASSIVE 測試集上達到 85.34% 的準確率，模型大小為 15.98 MiB。
 
+### image-text-to-text
+ * [plamo-2.1-2b-vl](https://huggingface.co/pfnet/plamo-2.1-2b-vl) - 📥 24k / ⭐ 5 / PLaMo 2.1‑2B‑VL 是 Preferred Networks 推出的輕量化、指令調校的視覺語言模型，能在無人機與機器人等邊緣裝置上高效執行。它支援英日雙語 VQA、視覺定位（包括參照表達理解）以及工廠任務分析，採用 LLaVA 風格架構並結合 Samba‑based PLaMo 2 與 SigLIP2。
+ * [PaddleOCR-VL-For-Manga](https://huggingface.co/jzhang533/PaddleOCR-VL-For-Manga) - 📥 3k / ⭐ 138 / PaddleOCR‑VL‑For‑Manga 由 PaddleOCR‑VL 微調，於 Manga109 的對話框裁切圖像上達成 70％完整句子準確率——高於 27％基準的三倍以上——使用多語系資料集，並提供訓練程式碼與開發人員指南。
+ * [llm-jp-4-vl-9b](https://huggingface.co/llm-jp/llm-jp-4-vl-9b) - 📥 3k / ⭐ 19 / LLM‑jp‑4‑VL 9B 是 LLM‑jp 推出的視覺語言模型，基於 llm‑jp‑4‑8b‑thinking 與 SigLIP 2‑SO400m 建構，使用商業友善資料訓練，在答案前加入推理痕跡，並在 CharXiv、HakushoBench 等文字與圖表基準測試中優於其 beta 版本。
+ * [plamo-2.1-8b-vl](https://huggingface.co/pfnet/plamo-2.1-8b-vl) - 📥 535 / ⭐ 11 / 由 Preferred Networks 推出的輕量級、指令調校的視覺語言模型—PLaMo 2.1‑8B‑VL，支援英日雙語 VQA 及在邊緣裝置上的視覺定位。其架構類似 LLaVA，採用 Samba 為基礎的 PLaMo 2 作為大語言模型（LLM），並使用 SigLIP2 進行圖像編碼，並以 PLaMo 社群授權發布。
+
 ### audio-to-audio
  * [LFM2.5-Audio-1.5B-JP-GGUF](https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-JP-GGUF) - 📥 502k / ⭐ 38 / 量化 GGUF 版本的 LiquidAI LFM 2.5‑Audio 1.5B JP 模型，包括語言、音訊編碼器和聲碼器權重（F32/F16/Q8_0/Q4_0），以及使用 llama.cpp 的 ASR 與 TTS CLI/Server 運行器。
  * [Anime-XCodec2-44.1kHz-v2](https://huggingface.co/NandemoGHS/Anime-XCodec2-44.1kHz-v2) - 📥 1k / ⭐ 14 / Anime‑XCodec2‑44.1kHz‑v2 是 Anime‑XCodec2 的僅解碼器微調版，使用上採樣層和 RMS 損失將 16 kHz 日語語音升頻至高保真度的 44.1 kHz 音訊，同時保持編碼器、字典與語音 token 與原始模型相同。
-
-### image-text-to-text
- * [PaddleOCR-VL-For-Manga](https://huggingface.co/jzhang533/PaddleOCR-VL-For-Manga) - 📥 3k / ⭐ 138 / PaddleOCR‑VL‑For‑Manga 由 PaddleOCR‑VL 微調，於 Manga109 的對話框裁切圖像上達成 70％完整句子準確率——高於 27％基準的三倍以上——使用多語系資料集，並提供訓練程式碼與開發人員指南。
- * [llm-jp-4-vl-9b](https://huggingface.co/llm-jp/llm-jp-4-vl-9b) - 📥 3k / ⭐ 19 / LLM‑jp‑4‑VL 9B 是 LLM‑jp 推出的視覺語言模型，基於 llm‑jp‑4‑8b‑thinking 與 SigLIP 2‑SO400m 建構，使用商業友善資料訓練，在答案前加入推理痕跡，並在 CharXiv、HakushoBench 等文字與圖表基準測試中優於其 beta 版本。
 
 ### image-segmentation
  * [koharu-layout-highres](https://huggingface.co/mayocream/koharu-layout-highres) - 📥 8k / ⭐ 8 / Koharu Layout HighRes An RF-DETR Seg 2XL 是一個漫畫頁面佈局模型，能預測文字、對話、說明文字、標題、音效泡泡、語句氣球、格子及面板的邊界框和實例遮罩，在 Manga109 數據集上達到高 COCO AP 分數，但不具備 OCR 或閱讀順序功能。
@@ -425,11 +436,11 @@ _更新於2026年11月30日_
  * [NVIDIA-Nemotron-Nano-9B-v2-Japanese-GGUF](https://huggingface.co/mradermacher/NVIDIA-Nemotron-Nano-9B-v2-Japanese-GGUF) - 📥 921 / ⭐ 1 / NVIDIA‑Nemotron‑Nano‑9B‑v2 日文模型的量化 GGUF 檔案可用（Q2_K–Q8_0, f16），大小從 5.1 GB 到 17.9 GB；請參閱 Hugging Face 以取得下載與使用說明。
  * [Llama-3.1-70B-Japanese-Instruct-2407-gguf](https://huggingface.co/mmnga/Llama-3.1-70B-Japanese-Instruct-2407-gguf) - 📥 872 / ⭐ 8 / 一個 gguf‑格式的 cyberagent’s Llama‑3.1‑70B‑Japanese‑Instruct‑2407，使用 TFMC/imatrix‑dataset‑for‑japanese‑llm 資料構建，並以 llama.cpp 的 CLI 執行。
  * [Fugaku-LLM-13B-instruct-gguf](https://huggingface.co/mmnga/Fugaku-LLM-13B-instruct-gguf) - 📥 863 / ⭐ 8 / Fugaku‑LLM‑13B‑instruct‑gguf 是 Fugaku‑LLM‑13B‑instruct 的 gguf 格式轉換，使用來自 TFMC/imatrix-dataset-for-japanese-llm 的 imatrix 數據構建，用戶需同意其使用條款。
- * [llm-jp-3-7.2b-instruct3-gguf](https://huggingface.co/mmnga/llm-jp-3-7.2b-instruct3-gguf) - 📥 629 / ⭐ 5 / 一個已轉換為 GGUF 的 llm‑jp‑3‑7.2b‑instruct3 版本，用於 llama.cpp（由 TFMC/imatrix‑dataset 構建），注意不支援自訂聊天模板，並附上相關模型發布的連結及範例執行命令。
- * [umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf](https://huggingface.co/mmnga/umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf) - 📥 612 / ⭐ 3 / 一個已轉換為 GGUF 的日本語聊天模型「Japanese-Chat-Umievo-itr001-7b」，由 TFMC/imatrix 數據集構建，可透過 llama.cpp 使用單檔命令列執行。
- * [tokyotech-llm-Swallow-13b-instruct-v0.1-gguf](https://huggingface.co/mmnga/tokyotech-llm-Swallow-13b-instruct-v0.1-gguf) - 📥 596 / ⭐ 1 / 一個由 TokyoTech‑LLM 提供的 GGUF 格式 13B 語言指令模型，已在 TFMC 的日語資料集上進行微調，可使用 llama.cpp 處理日文提示。
- * [Tanuki-8B-dpo-v1.0-GGUF](https://huggingface.co/team-hatakeyama-phase2/Tanuki-8B-dpo-v1.0-GGUF) - 📥 550 / ⭐ 5 / Tanuki‑8B‑dpo‑v1.0‑GGUF 是 GENIAC 的 Tanuki 專案所產出的 GGUF 量化 LLM，基於 weblab‑GENIAC/Tanuki‑8B‑dpo‑v1.0 並使用 Wikitext‑JA 進行矩陣計算，建議使用者改用 AWQ 4bit、GPTQ 4/8bit 等量化格式，或參考原始模型以取得詳細資訊。
- * [mame-singer-oss](https://huggingface.co/kizuna-intelligence/mame-singer-oss) - 📥 406 / ⭐ 5 / 非商業神經歌聲合成器，將短語音片段轉換為演唱譜，包含 GitHub 上的推論程式碼與 Hugging Face 的網頁示範，基於多個開源模型（vocoder、F0、consonant‑duration、acoustic model）並以 MIT/CC‑BY 授權發布。
+ * [llm-jp-3-7.2b-instruct3-gguf](https://huggingface.co/mmnga/llm-jp-3-7.2b-instruct3-gguf) - 📥 559 / ⭐ 5 / 一個已轉換為 GGUF 的 llm‑jp‑3‑7.2b‑instruct3 版本，用於 llama.cpp（由 TFMC/imatrix‑dataset 構建），注意不支援自訂聊天模板，並附上相關模型發布的連結及範例執行命令。
+ * [umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf](https://huggingface.co/mmnga/umiyuki-Japanese-Chat-Umievo-itr001-7b-gguf) - 📥 553 / ⭐ 3 / 一個已轉換為 GGUF 的日本語聊天模型「Japanese-Chat-Umievo-itr001-7b」，由 TFMC/imatrix 數據集構建，可透過 llama.cpp 使用單檔命令列執行。
+ * [Tanuki-8B-dpo-v1.0-GGUF](https://huggingface.co/team-hatakeyama-phase2/Tanuki-8B-dpo-v1.0-GGUF) - 📥 552 / ⭐ 5 / Tanuki‑8B‑dpo‑v1.0‑GGUF 是 GENIAC 的 Tanuki 專案所產出的 GGUF 量化 LLM，基於 weblab‑GENIAC/Tanuki‑8B‑dpo‑v1.0 並使用 Wikitext‑JA 進行矩陣計算，建議使用者改用 AWQ 4bit、GPTQ 4/8bit 等量化格式，或參考原始模型以取得詳細資訊。
+ * [tokyotech-llm-Swallow-13b-instruct-v0.1-gguf](https://huggingface.co/mmnga/tokyotech-llm-Swallow-13b-instruct-v0.1-gguf) - 📥 540 / ⭐ 1 / 一個由 TokyoTech‑LLM 提供的 GGUF 格式 13B 語言指令模型，已在 TFMC 的日語資料集上進行微調，可使用 llama.cpp 處理日文提示。
+ * [mame-singer-oss](https://huggingface.co/kizuna-intelligence/mame-singer-oss) - 📥 375 / ⭐ 5 / 非商業神經歌聲合成器，將短語音片段轉換為演唱譜，包含 GitHub 上的推論程式碼與 Hugging Face 的網頁示範，基於多個開源模型（vocoder、F0、consonant‑duration、acoustic model）並以 MIT/CC‑BY 授權發布。
 
 ## Datasets
  * [KakologArchives](https://huggingface.co/datasets/KakologArchives/KakologArchives) - 📥 92k / ⭐ 103 / 聚合自 2009‑2024 年的 NicoNico Live 評論日誌超過 150 GB，包括轉換前、轉換後及實時 NX‑Jikkyo 捕獲，並提供 API 以方便檢索歷史 TV‑broadcast 討論。
@@ -677,6 +688,6 @@ _更新於2026年11月30日_
  * [bipia-attacks-ja](https://huggingface.co/datasets/masahiroid/bipia-attacks-ja) - 📥 102 / ⭐ 2 / 一個日文翻譯的 BIPIA 注入攻擊資料集，針對大型語言模型提供 29 個文本攻擊與 20 個程式碼攻擊類別（共 250 種），包含訓練/測試分割，以及為 10 個類別新增本地日文變體（50 次攻擊），全部由原始 MIT/Microsoft 腳本構建。
  * [wikipedia-ja-20230101](https://huggingface.co/datasets/range3/wikipedia-ja-20230101) - 📥 101 / ⭐ 5 / 日本語Wikipedia資料，來源於 2023 年 1 月 1 日，以 Parquet 檔案形式儲存，並使用 Python 腳本產生。
  * [guanaco_ja](https://huggingface.co/datasets/fn-aka-mur/guanaco_ja) - 📥 100 / ⭐ 6 / Guanaco 數據集的日語子集，與 inu‑ai/alpaca‑guanaco‑japanese‑gpt‑1b 相當。
- * [oasst2-135k-ja](https://huggingface.co/datasets/kunishou/oasst2-135k-ja) - 📥 94 / ⭐ 13 / 日文翻譯版的 OpenAssistant oasst2 數據集，作為 68k 範例集合（oasst2-chat-68k-ja）發布，包含將 Instruction/Output 對轉換成聊天格式的程式碼，以及關於微調使用的說明。
- * [ApolloCorpus-ja](https://huggingface.co/datasets/kunishou/ApolloCorpus-ja) - 📥 89 / ⭐ 4 / 日語自動翻譯的 525k 項 ApolloCorpus 醫療資料集，提供經品質篩選的指令調校集合，可用於醫療 LLM（請注意可能存在翻譯錯誤）。
- * [en-ja-align](https://huggingface.co/datasets/hpprc/en-ja-align) - 📥 43 / ⭐ 3 / 提供下載、解析與預處理英日平行語料庫的腳本，同時遵守限制性授權並避免重新散布資料。
+ * [oasst2-135k-ja](https://huggingface.co/datasets/kunishou/oasst2-135k-ja) - 📥 93 / ⭐ 13 / 日文翻譯版的 OpenAssistant oasst2 數據集，作為 68k 範例集合（oasst2-chat-68k-ja）發布，包含將 Instruction/Output 對轉換成聊天格式的程式碼，以及關於微調使用的說明。
+ * [ApolloCorpus-ja](https://huggingface.co/datasets/kunishou/ApolloCorpus-ja) - 📥 92 / ⭐ 4 / 日語自動翻譯的 525k 項 ApolloCorpus 醫療資料集，提供經品質篩選的指令調校集合，可用於醫療 LLM（請注意可能存在翻譯錯誤）。
+ * [en-ja-align](https://huggingface.co/datasets/hpprc/en-ja-align) - 📥 44 / ⭐ 3 / 提供下載、解析與預處理英日平行語料庫的腳本，同時遵守限制性授權並避免重新散布資料。
