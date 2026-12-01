@@ -712,6 +712,7 @@ General-purpose tools supporting Japanese language processing
  * [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) - コミュニティ運営の日本語フリガナ辞書 (furigana ライブラリ用)
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Inference code for Haas, fast and accurate Japanese speech recognition
  * [openif](https://github.com/DameNianch/openif) - A Japanese intent classification library combining rule-based linguistic features with a learned linear classifier, without requiring LLMs or neural networks at inference time.
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -935,6 +936,7 @@ General-purpose tools supporting Japanese language processing
 |[ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/RyuuNeko1107/ja-furigana-dict?style=social)|
 |[Haas-ASR](https://github.com/third-intelligence/Haas-ASR)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/third-intelligence/Haas-ASR?style=social)|
 |[openif](https://github.com/DameNianch/openif)|[![Downloads](https://static.pepy.tech/badge/openif/week)](https://pepy.tech/project/openif)|[![Downloads](https://static.pepy.tech/badge/openif)](https://pepy.tech/project/openif)|![GitHub Repo stars](https://img.shields.io/github/stars/DameNianch/openif?style=social)|
+|[Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2/week)](https://pepy.tech/project/style-bert-vits2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2)](https://pepy.tech/project/style-bert-vits2)|![GitHub Repo stars](https://img.shields.io/github/stars/litagin02/Style-Bert-VITS2?style=social)|
 
 
 ## C++
@@ -1136,6 +1138,7 @@ Japanese morphological analysis libraries for browser and Node.js
  * [node-mecab-ya](https://github.com/golbin/node-mecab-ya) - Yet another mecab wrapper for nodejs
  * [juman-bin](https://github.com/thammin/juman-bin) - a User-Extensible Morphological Analyzer for Japanese. 日本語形態素解析システム
  * [node-mecab-async](https://github.com/hecomi/node-mecab-async) - Asynchronous japanese morphological analyser using MeCab.
+ * [kuromojin](https://github.com/textlint/kuromojin) - Japanese morphological analyzer for Node.js and browsers, with a bundled dictionary and built-in cache.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1145,6 +1148,7 @@ Japanese morphological analysis libraries for browser and Node.js
 |[node-mecab-ya](https://github.com/golbin/node-mecab-ya)|![npm](https://img.shields.io/npm/dw/mecab-ya)|![npm](https://img.shields.io/npm/dt/mecab-ya)|![GitHub Repo stars](https://img.shields.io/github/stars/golbin/node-mecab-ya?style=social)|
 |[juman-bin](https://github.com/thammin/juman-bin)|![npm](https://img.shields.io/npm/dw/juman-bin)|![npm](https://img.shields.io/npm/dt/juman-bin)|![GitHub Repo stars](https://img.shields.io/github/stars/thammin/juman-bin?style=social)|
 |[node-mecab-async](https://github.com/hecomi/node-mecab-async)|![npm](https://img.shields.io/npm/dw/mecab-async)|![npm](https://img.shields.io/npm/dt/mecab-async)|![GitHub Repo stars](https://img.shields.io/github/stars/hecomi/node-mecab-async?style=social)|
+|[kuromojin](https://github.com/textlint/kuromojin)|![npm](https://img.shields.io/npm/dw/kuromojin)|![npm](https://img.shields.io/npm/dt/kuromojin)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint/kuromojin?style=social)|
 
 
 ### Converter
@@ -1217,6 +1221,9 @@ Other libraries for Japanese NLP in JavaScript
  * [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) - PII-JA NER Browser Demo
  * [sys1grep](https://github.com/uehaj/sys1grep) - grep by meaning, across languages. TypeSafe Jev scores every line against a meaning; combine meanings with AND/OR/NOT. 意味で探す grep。日本語で英語を、英語で日本語を検索できる
  * [miteiru](https://github.com/hockyy/miteiru) - Free video player for learning Japanese, Mandarin, Cantonese and Vietnamese from what you watch. Click any subtitle word for its reading and offline dictionary meaning. Plays local files and YouTube, with dual subtitles, karaoke lyrics and Anki export.
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - Split {Japanese, English} text into sentences.
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1248,6 +1255,9 @@ Other libraries for Japanese NLP in JavaScript
 |[pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shirokane-suri/pii-ja-ner-onnx-demo?style=social)|
 |[sys1grep](https://github.com/uehaj/sys1grep)|![npm](https://img.shields.io/npm/dw/@uehaj/sys1grep)|![npm](https://img.shields.io/npm/dt/@uehaj/sys1grep)|![GitHub Repo stars](https://img.shields.io/github/stars/uehaj/sys1grep?style=social)|
 |[miteiru](https://github.com/hockyy/miteiru)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/hockyy/miteiru?style=social)|
+|[sentence-splitter](https://github.com/textlint-rule/sentence-splitter)|![npm](https://img.shields.io/npm/dw/sentence-splitter)|![npm](https://img.shields.io/npm/dt/sentence-splitter)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-rule/sentence-splitter?style=social)|
+|[textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-jtf-style)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-jtf-style)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-JTF-style?style=social)|
+|[textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-ja-technical-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ja-technical-writing?style=social)|
 
 
 ## Go
