@@ -578,6 +578,30 @@
                     "zh-hant": "Kanjize(カンジャイズ): 簡單的漢字數字和整數轉換器"
                 }
             },
+            "https://github.com/soimort/python-romkan": {
+                "sub_category": "Converter",
+                "repository_name": "python-romkan",
+                "user_name": "soimort",
+                "description": "A Romaji/Kana conversion library for Python",
+                "multilingual_descriptions": {
+                    "en": "A Romaji/Kana conversion library for Python",
+                    "ja": "Python用のローマ字・かな変換ライブラリ",
+                    "zh-hans": "一个用于 Python 的罗马字/假名转换库",
+                    "zh-hant": "適用於 Python 的羅馬字／假名轉換函式庫"
+                }
+            },
+            "https://github.com/Taka710/normalize-japanese-addresses-py": {
+                "sub_category": "Converter",
+                "repository_name": "normalize-japanese-addresses-py",
+                "user_name": "Taka710",
+                "description": "@geolonia/normalize-japanese-addressesのPython移植版",
+                "multilingual_descriptions": {
+                    "en": "Python port of @geolonia/normalize-japanese-addresses",
+                    "ja": "@geolonia/normalize-japanese-addressesのPython移植版",
+                    "zh-hans": "@geolonia/normalize-japanese-addresses 的 Python 移植版",
+                    "zh-hant": "@geolonia/normalize-japanese-addresses 的 Python 移植版"
+                }
+            },
             "https://github.com/ikegami-yukino/neologdn": {
                 "sub_category": "Preprocessor",
                 "repository_name": "neologdn",
@@ -4249,6 +4273,18 @@
                     "zh-hans": "一个将基于规则的语言特征与学习得到的线性分类器相结合的日语意图分类库，推理时无需 LLM 或神经网络。",
                     "zh-hant": "一個將基於規則的語言特徵與學習得到的線性分類器相結合的日語意圖分類函式庫，推論時無需 LLM 或神經網路。"
                 }
+            },
+            "https://github.com/litagin02/Style-Bert-VITS2": {
+                "sub_category": null,
+                "repository_name": "Style-Bert-VITS2",
+                "user_name": "litagin02",
+                "description": "Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.",
+                "multilingual_descriptions": {
+                    "en": "Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.",
+                    "ja": "Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。",
+                    "zh-hans": "Style-Bert-VITS2：具有更强可控语音风格的 Bert-VITS2。",
+                    "zh-hant": "Style-Bert-VITS2：具備更高可控性聲音風格的 Bert-VITS2。"
+                }
             }
         },
         "C++": {
@@ -5060,6 +5096,18 @@
                     "zh-hant": "使用MeCab的非同步日語形態分析器。"
                 }
             },
+            "https://github.com/textlint/kuromojin": {
+                "sub_category": "Morphology analysis",
+                "repository_name": "kuromojin",
+                "user_name": "textlint",
+                "description": "Japanese morphological analyzer for Node.js and browsers, with a bundled dictionary and built-in cache.",
+                "multilingual_descriptions": {
+                    "en": "Japanese morphological analyzer for Node.js and browsers, with a bundled dictionary and built-in cache.",
+                    "ja": "Node.jsとブラウザ向けの日本語形態素解析器。辞書と組み込みキャッシュを同梱。",
+                    "zh-hans": "适用于 Node.js 和浏览器的日语形态分析器，内置词典和缓存。",
+                    "zh-hant": "適用於 Node.js 和瀏覽器的日文形態分析器，內建詞典與快取功能。"
+                }
+            },
             "https://github.com/hexenq/kuroshiro": {
                 "sub_category": "Converter",
                 "repository_name": "kuroshiro",
@@ -5562,6 +5610,54 @@
                     "ja": "日本語・中国語（標準語／広東語）・ベトナム語の学習に使える無料動画プレーヤー。視聴中の動画に表示された字幕の単語をクリックすると、読み方やオフライン辞書の意味を確認できます。ローカルファイルやYouTubeの再生に対応し、二重字幕、カラオケ歌詞、Ankiへのエクスポートも利用できます。",
                     "zh-hans": "免费的视频播放器，通过观看内容学习日语、普通话、粤语和越南语。点击任意字幕单词即可查看其读音和离线词典释义。支持播放本地文件和 YouTube 视频，并提供双语字幕、卡拉 OK 歌词以及 Anki 导出功能。",
                     "zh-hant": "免費影片播放器，讓你從觀看的內容學習日文、普通話、粵語和越南語。點擊任何字幕中的單詞，即可查看讀音及離線字典釋義。支援播放本機檔案與 YouTube，並提供雙語字幕、卡拉 OK 歌詞及匯出至 Anki 的功能。"
+                }
+            },
+            "https://github.com/textlint-rule/sentence-splitter": {
+                "sub_category": null,
+                "repository_name": "sentence-splitter",
+                "user_name": "textlint-rule",
+                "description": "Split {Japanese, English} text into sentences.",
+                "multilingual_descriptions": {
+                    "en": "Split {Japanese, English} text into sentences.",
+                    "ja": "{日本語、英語}のテキストを文に分割する。",
+                    "zh-hans": "将{日语、英语}文本拆分成句子。",
+                    "zh-hant": "將{日文、英文}文本分割成句子。"
+                }
+            },
+            "https://github.com/textlint-ja/textlint-rule-preset-JTF-style": {
+                "sub_category": null,
+                "repository_name": "textlint-rule-preset-JTF-style",
+                "user_name": "textlint-ja",
+                "description": "JTF日本語標準スタイルガイド for textlint.",
+                "multilingual_descriptions": {
+                    "en": "JTF Japanese Standard Style Guide for textlint.",
+                    "ja": "JTF日本語標準スタイルガイド for textlint.",
+                    "zh-hans": "JTF 日语标准风格指南（适用于 textlint）",
+                    "zh-hant": "JTF 日語標準風格指南（適用於 textlint）"
+                }
+            },
+            "https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing": {
+                "sub_category": null,
+                "repository_name": "textlint-rule-preset-ja-technical-writing",
+                "user_name": "textlint-ja",
+                "description": "技術文書向けのtextlintルールプリセット",
+                "multilingual_descriptions": {
+                    "en": "textlint rule preset for technical documents",
+                    "ja": "技術文書向けのtextlintルールプリセット",
+                    "zh-hans": "面向技术文档的 textlint 规则预设",
+                    "zh-hant": "適用於技術文件的 textlint 規則預設集"
+                }
+            },
+            "https://github.com/textlint-ja/textlint-rule-preset-ai-writing": {
+                "sub_category": null,
+                "repository_name": "textlint-rule-preset-ai-writing",
+                "user_name": "textlint-ja",
+                "description": "textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集",
+                "multilingual_descriptions": {
+                    "en": "textlint preset: A collection of rules that detects AI-like writing patterns and encourages more natural Japanese expressions.",
+                    "ja": "textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集",
+                    "zh-hans": "textlint 预设：检测 AI 风格的写作模式，并倡导使用更自然的日语表达的规则集",
+                    "zh-hant": "textlint 預設：偵測類似 AI 的寫作模式，並促進使用更自然日語表達的規則集"
                 }
             }
         },

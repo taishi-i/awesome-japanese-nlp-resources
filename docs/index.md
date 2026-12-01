@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [903件の GitHub リポジトリ情報](README.ja.md) を掲載中
-- [549 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
+- [911件の GitHub リポジトリ情報](README.ja.md) を掲載中
+- [560 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 168 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -21,6 +21,16 @@
 **Python**
  * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
  * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM評価フレームワーク：tengu、elyza100、ja-mtbench、rakuda
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。
+ * [python-romkan](https://github.com/soimort/python-romkan) - Python用のローマ字・かな変換ライブラリ
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
+
+**JavaScript**
+ * [kuromojin](https://github.com/textlint/kuromojin) - Node.jsとブラウザ向けの日本語形態素解析器。辞書と組み込みキャッシュを同梱。
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - {日本語、英語}のテキストを文に分割する。
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 _Updated on Dec 01, 2026_
 
@@ -227,6 +237,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) - 英語文字列をカタカナに変換するプログラム
  * [kanjiconv](https://github.com/sea-turt1e/kanjiconv) - 漢字変換器へひらがな、カタカナ、ローマ字。
  * [kanjize](https://github.com/nagataaaas/kanjize) - Kanjize(カンジャイズ): 漢字数字と整数の簡単な変換ツール
+ * [python-romkan](https://github.com/soimort/python-romkan) - Python用のローマ字・かな変換ライブラリ
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
 
 
 |Name|downloads/week|total downloads|stars|
@@ -249,6 +261,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/actlaboratory/englishtokanaconverter?style=social)|
 |[kanjiconv](https://github.com/sea-turt1e/kanjiconv)|[![Downloads](https://pepy.tech/badge/kanjiconv/week)](https://pepy.tech/project/kanjiconv)|[![Downloads](https://pepy.tech/badge/kanjiconv)](https://pepy.tech/project/kanjiconv)|![GitHub Repo stars](https://img.shields.io/github/stars/sea-turt1e/kanjiconv?style=social)|
 |[kanjize](https://github.com/nagataaaas/kanjize)|[![Downloads](https://pepy.tech/badge/kanjize/week)](https://pepy.tech/project/kanjize)|[![Downloads](https://pepy.tech/badge/kanjize)](https://pepy.tech/project/kanjize)|![GitHub Repo stars](https://img.shields.io/github/stars/nagataaaas/kanjize?style=social)|
+|[python-romkan](https://github.com/soimort/python-romkan)|[![Downloads](https://static.pepy.tech/badge/romkan/week)](https://pepy.tech/project/romkan)|[![Downloads](https://static.pepy.tech/badge/romkan)](https://pepy.tech/project/romkan)|![GitHub Repo stars](https://img.shields.io/github/stars/soimort/python-romkan?style=social)|
+|[normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py)|[![Downloads](https://static.pepy.tech/badge/normalize-japanese-addresses/week)](https://pepy.tech/project/normalize-japanese-addresses)|[![Downloads](https://static.pepy.tech/badge/normalize-japanese-addresses)](https://pepy.tech/project/normalize-japanese-addresses)|![GitHub Repo stars](https://img.shields.io/github/stars/Taka710/normalize-japanese-addresses-py?style=social)|
 
 
 ### Preprocessor
@@ -711,6 +725,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) - コミュニティ運営の日本語フリガナ辞書 (furigana ライブラリ用)
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Haas向け推論コード：高速かつ高精度な日本語音声認識
  * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -934,6 +949,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/RyuuNeko1107/ja-furigana-dict?style=social)|
 |[Haas-ASR](https://github.com/third-intelligence/Haas-ASR)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/third-intelligence/Haas-ASR?style=social)|
 |[openif](https://github.com/DameNianch/openif)|[![Downloads](https://static.pepy.tech/badge/openif/week)](https://pepy.tech/project/openif)|[![Downloads](https://static.pepy.tech/badge/openif)](https://pepy.tech/project/openif)|![GitHub Repo stars](https://img.shields.io/github/stars/DameNianch/openif?style=social)|
+|[Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2/week)](https://pepy.tech/project/style-bert-vits2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2)](https://pepy.tech/project/style-bert-vits2)|![GitHub Repo stars](https://img.shields.io/github/stars/litagin02/Style-Bert-VITS2?style=social)|
 
 
 ## C++
@@ -1135,6 +1151,7 @@ Rustで実装された日本語形態素解析ライブラリ
  * [node-mecab-ya](https://github.com/golbin/node-mecab-ya) - Nodejs用の別のmecabラッパー
  * [juman-bin](https://github.com/thammin/juman-bin) - 日本語形態素解析システムのユーザー拡張可能な解析器。
  * [node-mecab-async](https://github.com/hecomi/node-mecab-async) - MeCabを使用した非同期日本語形態素解析器。
+ * [kuromojin](https://github.com/textlint/kuromojin) - Node.jsとブラウザ向けの日本語形態素解析器。辞書と組み込みキャッシュを同梱。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1144,6 +1161,7 @@ Rustで実装された日本語形態素解析ライブラリ
 |[node-mecab-ya](https://github.com/golbin/node-mecab-ya)|![npm](https://img.shields.io/npm/dw/mecab-ya)|![npm](https://img.shields.io/npm/dt/mecab-ya)|![GitHub Repo stars](https://img.shields.io/github/stars/golbin/node-mecab-ya?style=social)|
 |[juman-bin](https://github.com/thammin/juman-bin)|![npm](https://img.shields.io/npm/dw/juman-bin)|![npm](https://img.shields.io/npm/dt/juman-bin)|![GitHub Repo stars](https://img.shields.io/github/stars/thammin/juman-bin?style=social)|
 |[node-mecab-async](https://github.com/hecomi/node-mecab-async)|![npm](https://img.shields.io/npm/dw/mecab-async)|![npm](https://img.shields.io/npm/dt/mecab-async)|![GitHub Repo stars](https://img.shields.io/github/stars/hecomi/node-mecab-async?style=social)|
+|[kuromojin](https://github.com/textlint/kuromojin)|![npm](https://img.shields.io/npm/dw/kuromojin)|![npm](https://img.shields.io/npm/dt/kuromojin)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint/kuromojin?style=social)|
 
 
 ### Converter
@@ -1216,6 +1234,10 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
  * [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) - PII-JA NER ブラウザデモ
  * [sys1grep](https://github.com/uehaj/sys1grep) - grepによる意味で、言語を横断して検索します。TypeSafe Jevは、すべての行を意味に対してスコア付けし、AND/OR/NOTで意味を組み合わせます。
  * [miteiru](https://github.com/hockyy/miteiru) - 日本語・中国語（標準語／広東語）・ベトナム語の学習に使える無料動画プレーヤー。視聴中の動画に表示された字幕の単語をクリックすると、読み方やオフライン辞書の意味を確認できます。ローカルファイルやYouTubeの再生に対応し、二重字幕、カラオケ歌詞、Ankiへのエクスポートも利用できます。
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - {日本語、英語}のテキストを文に分割する。
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1247,6 +1269,10 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 |[pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shirokane-suri/pii-ja-ner-onnx-demo?style=social)|
 |[sys1grep](https://github.com/uehaj/sys1grep)|![npm](https://img.shields.io/npm/dw/@uehaj/sys1grep)|![npm](https://img.shields.io/npm/dt/@uehaj/sys1grep)|![GitHub Repo stars](https://img.shields.io/github/stars/uehaj/sys1grep?style=social)|
 |[miteiru](https://github.com/hockyy/miteiru)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/hockyy/miteiru?style=social)|
+|[sentence-splitter](https://github.com/textlint-rule/sentence-splitter)|![npm](https://img.shields.io/npm/dw/sentence-splitter)|![npm](https://img.shields.io/npm/dt/sentence-splitter)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-rule/sentence-splitter?style=social)|
+|[textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-jtf-style)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-jtf-style)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-JTF-style?style=social)|
+|[textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-ja-technical-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ja-technical-writing?style=social)|
+|[textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dw/@textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dt/@textlint-ja/textlint-rule-preset-ai-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ai-writing?style=social)|
 
 
 ## Go

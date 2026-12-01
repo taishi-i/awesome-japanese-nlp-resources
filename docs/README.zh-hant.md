@@ -9,8 +9,8 @@
 
 專用於 Python 庫、預訓練模型、詞典和日語 NLP 語料庫的精選資源列表
 
-- [列出了903個GitHub倉庫的資訊 ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.zh-hant.md)
-- [列出了549個Hugging Face倉庫的資訊（模型和數據集） ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.zh-hant.md)
+- [列出了911個GitHub倉庫的資訊 ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.zh-hant.md)
+- [列出了560個Hugging Face倉庫的資訊（模型和數據集） ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.zh-hant.md)
 - [列出了168個同樣支援日語的多語言函式庫、模型與資料集的資訊](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/multilingual.zh-hant.md)
 - 🎉 我們正式發布了可依用途、熱門程度與新舊瀏覽日語NLP資源的網站 [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/zh-hant)！
 
@@ -21,6 +21,16 @@
 **Python**
  * [openif](https://github.com/DameNianch/openif) - 一個將基於規則的語言特徵與學習得到的線性分類器相結合的日語意圖分類函式庫，推論時無需 LLM 或神經網路。
  * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM 評測框架：tengu、elyza100、ja-mtbench、rakuda
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：具備更高可控性聲音風格的 Bert-VITS2。
+ * [python-romkan](https://github.com/soimort/python-romkan) - 適用於 Python 的羅馬字／假名轉換函式庫
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addresses 的 Python 移植版
+
+**JavaScript**
+ * [kuromojin](https://github.com/textlint/kuromojin) - 適用於 Node.js 和瀏覽器的日文形態分析器，內建詞典與快取功能。
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - 將{日文、英文}文本分割成句子。
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF 日語標準風格指南（適用於 textlint）
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 適用於技術文件的 textlint 規則預設集
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlint 預設：偵測類似 AI 的寫作模式，並促進使用更自然日語表達的規則集
 
 _Updated on Dec 01, 2026_
 
@@ -227,6 +237,8 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
  * [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) - 將英文文字轉換為片假名的程式
  * [kanjiconv](https://github.com/sea-turt1e/kanjiconv) - 漢字轉換器到平假名、片假名、羅馬字母。
  * [kanjize](https://github.com/nagataaaas/kanjize) - Kanjize(カンジャイズ): 簡單的漢字數字和整數轉換器
+ * [python-romkan](https://github.com/soimort/python-romkan) - 適用於 Python 的羅馬字／假名轉換函式庫
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addresses 的 Python 移植版
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -249,6 +261,8 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
 | 🔗 [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) | - | - | ⭐ 4 | 🟡 august|
 | 🔗 [kanjiconv](https://github.com/sea-turt1e/kanjiconv) | 📥 2k | 📦 49k | ⭐ 21 | 🟢 october|
 | 🔗 [kanjize](https://github.com/nagataaaas/kanjize) | 📥 22k | 📦 2M | ⭐ 70 | 🔴 june 2025|
+| 🔗 [python-romkan](https://github.com/soimort/python-romkan) | 📥 478 | 📦 4M | ⭐ 118 | 🔴 october 2013|
+| 🔗 [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) | 📥 2k | 📦 551k | ⭐ 43 | 🔴 march 2024|
 
 
 ### Preprocessor
@@ -493,7 +507,7 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
 
 
 <details markdown="1">
-<summary>顯示 219 個項目</summary>
+<summary>顯示 220 個項目</summary>
 
  * [namedivider-python](https://github.com/rskmoi/namedivider-python) - 一個將日本全名分為姓氏和名字的工具。
  * [asa-python](https://github.com/ikegami-yukino/asa-python) - 一個精選的資源清單，專門為日語自然語言處理的Python庫而設。
@@ -714,6 +728,7 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
  * [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) - 社群運營的日語振假名詞典（供 furigana 函式庫使用）
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Haas 的推論程式碼：快速且準確的日語語音辨識
  * [openif](https://github.com/DameNianch/openif) - 一個將基於規則的語言特徵與學習得到的線性分類器相結合的日語意圖分類函式庫，推論時無需 LLM 或神經網路。
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：具備更高可控性聲音風格的 Bert-VITS2。
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -937,6 +952,7 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
 | 🔗 [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) | - | - | ⭐ 10 | 🟢 november|
 | 🔗 [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) | - | - | ⭐ 51 | 🟢 october|
 | 🔗 [openif](https://github.com/DameNianch/openif) | 📥 429 | 📦 429 | ⭐ 0 | 🟢 last tuesday|
+| 🔗 [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | 📥 1k | 📦 75k | ⭐ 1.4k | 🔴 august 2025|
 
 </details>
 
@@ -1150,6 +1166,7 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
  * [node-mecab-ya](https://github.com/golbin/node-mecab-ya) - 另一個用於 Node.js 的 MeCab 封裝程式
  * [juman-bin](https://github.com/thammin/juman-bin) - 一個可擴展的日本語形態素解析器。日本語形態素解析系統。
  * [node-mecab-async](https://github.com/hecomi/node-mecab-async) - 使用MeCab的非同步日語形態分析器。
+ * [kuromojin](https://github.com/textlint/kuromojin) - 適用於 Node.js 和瀏覽器的日文形態分析器，內建詞典與快取功能。
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -1159,6 +1176,7 @@ codex plugin add awesome-japanese-nlp-resources@awesome-japanese-nlp-resources
 | 🔗 [node-mecab-ya](https://github.com/golbin/node-mecab-ya) | 📥 132/week | 📦 8.5k | ⭐ 110 | 🔴 june 2021|
 | 🔗 [juman-bin](https://github.com/thammin/juman-bin) | 📥 10/week | 📦 524 | ⭐ 3 | 🔴 may 2017|
 | 🔗 [node-mecab-async](https://github.com/hecomi/node-mecab-async) | 📥 2k/week | 📦 297k | ⭐ 104 | 🔴 october 2017|
+| 🔗 [kuromojin](https://github.com/textlint/kuromojin) | 📥 411k/week | 📦 11M | ⭐ 125 | 🟢 november|
 
 
 ### Converter
@@ -1205,7 +1223,7 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 其他與日文NLP相關的JavaScript函式庫
 
 <details markdown="1">
-<summary>顯示 27 個項目</summary>
+<summary>顯示 31 個項目</summary>
 
  * [bangumi-data](https://github.com/bangumi-data/bangumi-data) - 日本動畫的原始數據
  * [yomichan](https://github.com/FooSoft/yomichan) - Chrome和Firefox的日語彈出詞典擴展。
@@ -1234,6 +1252,10 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
  * [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) - PII-JA NER 瀏覽器演示
  * [sys1grep](https://github.com/uehaj/sys1grep) - 通過不同語言的含義進行grep。TypeSafe Jev對每行進行含義評分；使用AND/OR/NOT組合含義。意味で探すgrep。日本語で英語を、英語で日本語を検索できる。
  * [miteiru](https://github.com/hockyy/miteiru) - 免費影片播放器，讓你從觀看的內容學習日文、普通話、粵語和越南語。點擊任何字幕中的單詞，即可查看讀音及離線字典釋義。支援播放本機檔案與 YouTube，並提供雙語字幕、卡拉 OK 歌詞及匯出至 Anki 的功能。
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - 將{日文、英文}文本分割成句子。
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF 日語標準風格指南（適用於 textlint）
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 適用於技術文件的 textlint 規則預設集
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlint 預設：偵測類似 AI 的寫作模式，並促進使用更自然日語表達的規則集
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -1265,6 +1287,10 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 | 🔗 [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) | - | - | ⭐ 0 | 🟡 july|
 | 🔗 [sys1grep](https://github.com/uehaj/sys1grep) | 📥 14/week | 📦 845 | ⭐ 157 | 🟢 november|
 | 🔗 [miteiru](https://github.com/hockyy/miteiru) | - | - | ⭐ 123 | 🟢 november|
+| 🔗 [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) | 📥 380k/week | 📦 11M | ⭐ 138 | 🟢 november|
+| 🔗 [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) | 📥 215k/week | 📦 4.8M | ⭐ 221 | 🟢 november|
+| 🔗 [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) | 📥 193k/week | 📦 3.9M | ⭐ 571 | 🟢 november|
+| 🔗 [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) | 📥 72k/week | 📦 877k | ⭐ 1.2k | 🟢 november|
 
 </details>
 

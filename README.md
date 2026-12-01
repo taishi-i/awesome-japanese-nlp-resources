@@ -9,8 +9,8 @@
 
 A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
 
-- Listed information on [903 GitHub repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.full.md)
-- Listed information on [549 Hugging Face repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.md) (models and datasets)
+- Listed information on [911 GitHub repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.full.md)
+- Listed information on [560 Hugging Face repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.md) (models and datasets)
 - Listed information on [168 multilingual libraries, models, and datasets that also support Japanese](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/multilingual.md)
 - 🎉 We are excited to announce the release of [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/en), a site to explore Japanese NLP resources by task, popularity, and freshness!
 
@@ -21,6 +21,16 @@ A curated list of resources dedicated to Python libraries, llms, dictionaries, a
 **Python**
  * [openif](https://github.com/DameNianch/openif) - A Japanese intent classification library combining rule-based linguistic features with a learned linear classifier, without requiring LLMs or neural networks at inference time.
  * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.
+ * [python-romkan](https://github.com/soimort/python-romkan) - A Romaji/Kana conversion library for Python
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
+
+**JavaScript**
+ * [kuromojin](https://github.com/textlint/kuromojin) - Japanese morphological analyzer for Node.js and browsers, with a bundled dictionary and built-in cache.
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - Split {Japanese, English} text into sentences.
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 _Updated on Dec 01, 2026_
 
@@ -228,6 +238,8 @@ Libraries that convert between character types such as kana, romaji, and full-wi
  * [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) - 英語文字列をカタカナに変換するプログラム
  * [kanjiconv](https://github.com/sea-turt1e/kanjiconv) - Kanji Converter to Hiragana, Katakana, Roman alphabet.
  * [kanjize](https://github.com/nagataaaas/kanjize) - Kanjize(カンジャイズ): Easy converter between Kanji-Number and Integer
+ * [python-romkan](https://github.com/soimort/python-romkan) - A Romaji/Kana conversion library for Python
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -250,6 +262,8 @@ Libraries that convert between character types such as kana, romaji, and full-wi
 | 🔗 [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) | - | - | ⭐ 4 | 🟡 august|
 | 🔗 [kanjiconv](https://github.com/sea-turt1e/kanjiconv) | 📥 2k | 📦 49k | ⭐ 21 | 🟢 october|
 | 🔗 [kanjize](https://github.com/nagataaaas/kanjize) | 📥 22k | 📦 2M | ⭐ 70 | 🔴 june 2025|
+| 🔗 [python-romkan](https://github.com/soimort/python-romkan) | 📥 478 | 📦 4M | ⭐ 118 | 🔴 october 2013|
+| 🔗 [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) | 📥 2k | 📦 551k | ⭐ 43 | 🔴 march 2024|
 
 
 ### Preprocessor
@@ -494,7 +508,7 @@ General-purpose tools supporting Japanese language processing
 
 
 <details markdown="1">
-<summary>Show 219 items</summary>
+<summary>Show 220 items</summary>
 
  * [namedivider-python](https://github.com/rskmoi/namedivider-python) - A tool for dividing the Japanese full name into a family name and a given name.
  * [asa-python](https://github.com/ikegami-yukino/asa-python) - A curated list of resources dedicated to Python libraries of NLP for Japanese
@@ -715,6 +729,7 @@ General-purpose tools supporting Japanese language processing
  * [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) - コミュニティ運営の日本語フリガナ辞書 (furigana ライブラリ用)
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Inference code for Haas, fast and accurate Japanese speech recognition
  * [openif](https://github.com/DameNianch/openif) - A Japanese intent classification library combining rule-based linguistic features with a learned linear classifier, without requiring LLMs or neural networks at inference time.
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -938,6 +953,7 @@ General-purpose tools supporting Japanese language processing
 | 🔗 [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) | - | - | ⭐ 10 | 🟢 november|
 | 🔗 [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) | - | - | ⭐ 51 | 🟢 october|
 | 🔗 [openif](https://github.com/DameNianch/openif) | 📥 429 | 📦 429 | ⭐ 0 | 🟢 last tuesday|
+| 🔗 [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | 📥 1k | 📦 75k | ⭐ 1.4k | 🔴 august 2025|
 
 </details>
 
@@ -1151,6 +1167,7 @@ Japanese morphological analysis libraries for browser and Node.js
  * [node-mecab-ya](https://github.com/golbin/node-mecab-ya) - Yet another mecab wrapper for nodejs
  * [juman-bin](https://github.com/thammin/juman-bin) - a User-Extensible Morphological Analyzer for Japanese. 日本語形態素解析システム
  * [node-mecab-async](https://github.com/hecomi/node-mecab-async) - Asynchronous japanese morphological analyser using MeCab.
+ * [kuromojin](https://github.com/textlint/kuromojin) - Japanese morphological analyzer for Node.js and browsers, with a bundled dictionary and built-in cache.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -1160,6 +1177,7 @@ Japanese morphological analysis libraries for browser and Node.js
 | 🔗 [node-mecab-ya](https://github.com/golbin/node-mecab-ya) | 📥 132/week | 📦 8.5k | ⭐ 110 | 🔴 june 2021|
 | 🔗 [juman-bin](https://github.com/thammin/juman-bin) | 📥 10/week | 📦 524 | ⭐ 3 | 🔴 may 2017|
 | 🔗 [node-mecab-async](https://github.com/hecomi/node-mecab-async) | 📥 2k/week | 📦 297k | ⭐ 104 | 🔴 october 2017|
+| 🔗 [kuromojin](https://github.com/textlint/kuromojin) | 📥 411k/week | 📦 11M | ⭐ 125 | 🟢 november|
 
 
 ### Converter
@@ -1206,7 +1224,7 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 Other libraries for Japanese NLP in JavaScript
 
 <details markdown="1">
-<summary>Show 27 items</summary>
+<summary>Show 31 items</summary>
 
  * [bangumi-data](https://github.com/bangumi-data/bangumi-data) - Raw data for Japanese Anime
  * [yomichan](https://github.com/FooSoft/yomichan) - Japanese pop-up dictionary extension for Chrome and Firefox.
@@ -1235,6 +1253,10 @@ Other libraries for Japanese NLP in JavaScript
  * [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) - PII-JA NER Browser Demo
  * [sys1grep](https://github.com/uehaj/sys1grep) - grep by meaning, across languages. TypeSafe Jev scores every line against a meaning; combine meanings with AND/OR/NOT. 意味で探す grep。日本語で英語を、英語で日本語を検索できる
  * [miteiru](https://github.com/hockyy/miteiru) - Free video player for learning Japanese, Mandarin, Cantonese and Vietnamese from what you watch. Click any subtitle word for its reading and offline dictionary meaning. Plays local files and YouTube, with dual subtitles, karaoke lyrics and Anki export.
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - Split {Japanese, English} text into sentences.
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -1266,6 +1288,10 @@ Other libraries for Japanese NLP in JavaScript
 | 🔗 [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) | - | - | ⭐ 0 | 🟡 july|
 | 🔗 [sys1grep](https://github.com/uehaj/sys1grep) | 📥 14/week | 📦 845 | ⭐ 157 | 🟢 november|
 | 🔗 [miteiru](https://github.com/hockyy/miteiru) | - | - | ⭐ 123 | 🟢 november|
+| 🔗 [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) | 📥 380k/week | 📦 11M | ⭐ 138 | 🟢 november|
+| 🔗 [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) | 📥 215k/week | 📦 4.8M | ⭐ 221 | 🟢 november|
+| 🔗 [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) | 📥 193k/week | 📦 3.9M | ⭐ 571 | 🟢 november|
+| 🔗 [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) | 📥 72k/week | 📦 877k | ⭐ 1.2k | 🟢 november|
 
 </details>
 

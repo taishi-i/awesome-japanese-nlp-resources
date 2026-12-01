@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [903件の GitHub リポジトリ情報](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.ja.md) を掲載中
-- [549 件の Hugging Face リポジトリ情報 ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.ja.md) を掲載中
+- [911件の GitHub リポジトリ情報](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.ja.md) を掲載中
+- [560 件の Hugging Face リポジトリ情報 ](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 168 件の情報](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -21,6 +21,16 @@
 **Python**
  * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
  * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM評価フレームワーク：tengu、elyza100、ja-mtbench、rakuda
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。
+ * [python-romkan](https://github.com/soimort/python-romkan) - Python用のローマ字・かな変換ライブラリ
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
+
+**JavaScript**
+ * [kuromojin](https://github.com/textlint/kuromojin) - Node.jsとブラウザ向けの日本語形態素解析器。辞書と組み込みキャッシュを同梱。
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - {日本語、英語}のテキストを文に分割する。
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 _Updated on Dec 01, 2026_
 
@@ -227,6 +237,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) - 英語文字列をカタカナに変換するプログラム
  * [kanjiconv](https://github.com/sea-turt1e/kanjiconv) - 漢字変換器へひらがな、カタカナ、ローマ字。
  * [kanjize](https://github.com/nagataaaas/kanjize) - Kanjize(カンジャイズ): 漢字数字と整数の簡単な変換ツール
+ * [python-romkan](https://github.com/soimort/python-romkan) - Python用のローマ字・かな変換ライブラリ
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -249,6 +261,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 | 🔗 [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) | - | - | ⭐ 4 | 🟡 august|
 | 🔗 [kanjiconv](https://github.com/sea-turt1e/kanjiconv) | 📥 2k | 📦 49k | ⭐ 21 | 🟢 october|
 | 🔗 [kanjize](https://github.com/nagataaaas/kanjize) | 📥 22k | 📦 2M | ⭐ 70 | 🔴 june 2025|
+| 🔗 [python-romkan](https://github.com/soimort/python-romkan) | 📥 478 | 📦 4M | ⭐ 118 | 🔴 october 2013|
+| 🔗 [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) | 📥 2k | 📦 551k | ⭐ 43 | 🔴 march 2024|
 
 
 ### Preprocessor
@@ -493,7 +507,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 
 
 <details markdown="1">
-<summary>219 件を表示</summary>
+<summary>220 件を表示</summary>
 
  * [namedivider-python](https://github.com/rskmoi/namedivider-python) - 日本のフルネームを姓と名に分けるためのツール。
  * [asa-python](https://github.com/ikegami-yukino/asa-python) - 日本語の自然言語処理のPythonライブラリに特化したリソースの厳選リスト
@@ -714,6 +728,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) - コミュニティ運営の日本語フリガナ辞書 (furigana ライブラリ用)
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Haas向け推論コード：高速かつ高精度な日本語音声認識
  * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
+ * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -937,6 +952,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 | 🔗 [ja-furigana-dict](https://github.com/RyuuNeko1107/ja-furigana-dict) | - | - | ⭐ 10 | 🟢 november|
 | 🔗 [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) | - | - | ⭐ 51 | 🟢 october|
 | 🔗 [openif](https://github.com/DameNianch/openif) | 📥 429 | 📦 429 | ⭐ 0 | 🟢 last tuesday|
+| 🔗 [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) | 📥 1k | 📦 75k | ⭐ 1.4k | 🔴 august 2025|
 
 </details>
 
@@ -1150,6 +1166,7 @@ Rustで実装された日本語形態素解析ライブラリ
  * [node-mecab-ya](https://github.com/golbin/node-mecab-ya) - Nodejs用の別のmecabラッパー
  * [juman-bin](https://github.com/thammin/juman-bin) - 日本語形態素解析システムのユーザー拡張可能な解析器。
  * [node-mecab-async](https://github.com/hecomi/node-mecab-async) - MeCabを使用した非同期日本語形態素解析器。
+ * [kuromojin](https://github.com/textlint/kuromojin) - Node.jsとブラウザ向けの日本語形態素解析器。辞書と組み込みキャッシュを同梱。
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -1159,6 +1176,7 @@ Rustで実装された日本語形態素解析ライブラリ
 | 🔗 [node-mecab-ya](https://github.com/golbin/node-mecab-ya) | 📥 132/week | 📦 8.5k | ⭐ 110 | 🔴 june 2021|
 | 🔗 [juman-bin](https://github.com/thammin/juman-bin) | 📥 10/week | 📦 524 | ⭐ 3 | 🔴 may 2017|
 | 🔗 [node-mecab-async](https://github.com/hecomi/node-mecab-async) | 📥 2k/week | 📦 297k | ⭐ 104 | 🔴 october 2017|
+| 🔗 [kuromojin](https://github.com/textlint/kuromojin) | 📥 411k/week | 📦 11M | ⭐ 125 | 🟢 november|
 
 
 ### Converter
@@ -1205,7 +1223,7 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 日本語NLPを扱うその他のJavaScriptライブラリ
 
 <details markdown="1">
-<summary>27 件を表示</summary>
+<summary>31 件を表示</summary>
 
  * [bangumi-data](https://github.com/bangumi-data/bangumi-data) - 日本のアニメの生データ
  * [yomichan](https://github.com/FooSoft/yomichan) - ChromeとFirefox用の日本語ポップアップ辞書拡張機能。
@@ -1234,6 +1252,10 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
  * [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) - PII-JA NER ブラウザデモ
  * [sys1grep](https://github.com/uehaj/sys1grep) - grepによる意味で、言語を横断して検索します。TypeSafe Jevは、すべての行を意味に対してスコア付けし、AND/OR/NOTで意味を組み合わせます。
  * [miteiru](https://github.com/hockyy/miteiru) - 日本語・中国語（標準語／広東語）・ベトナム語の学習に使える無料動画プレーヤー。視聴中の動画に表示された字幕の単語をクリックすると、読み方やオフライン辞書の意味を確認できます。ローカルファイルやYouTubeの再生に対応し、二重字幕、カラオケ歌詞、Ankiへのエクスポートも利用できます。
+ * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - {日本語、英語}のテキストを文に分割する。
+ * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
+ * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 
 |Name|downloads/week|total downloads|stars|last commit|
@@ -1265,6 +1287,10 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 | 🔗 [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) | - | - | ⭐ 0 | 🟡 july|
 | 🔗 [sys1grep](https://github.com/uehaj/sys1grep) | 📥 14/week | 📦 845 | ⭐ 157 | 🟢 november|
 | 🔗 [miteiru](https://github.com/hockyy/miteiru) | - | - | ⭐ 123 | 🟢 november|
+| 🔗 [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) | 📥 380k/week | 📦 11M | ⭐ 138 | 🟢 november|
+| 🔗 [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) | 📥 215k/week | 📦 4.8M | ⭐ 221 | 🟢 november|
+| 🔗 [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) | 📥 193k/week | 📦 3.9M | ⭐ 571 | 🟢 november|
+| 🔗 [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) | 📥 72k/week | 📦 877k | ⭐ 1.2k | 🟢 november|
 
 </details>
 
