@@ -228,6 +228,8 @@ Libraries that convert between character types such as kana, romaji, and full-wi
  * [englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter) - 英語文字列をカタカナに変換するプログラム
  * [kanjiconv](https://github.com/sea-turt1e/kanjiconv) - Kanji Converter to Hiragana, Katakana, Roman alphabet.
  * [kanjize](https://github.com/nagataaaas/kanjize) - Kanjize(カンジャイズ): Easy converter between Kanji-Number and Integer
+ * [python-romkan](https://github.com/soimort/python-romkan) - A Romaji/Kana conversion library for Python
+ * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
 
 
 |Name|downloads/week|total downloads|stars|
@@ -250,6 +252,8 @@ Libraries that convert between character types such as kana, romaji, and full-wi
 |[englishtokanaconverter](https://github.com/actlaboratory/englishtokanaconverter)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/actlaboratory/englishtokanaconverter?style=social)|
 |[kanjiconv](https://github.com/sea-turt1e/kanjiconv)|[![Downloads](https://pepy.tech/badge/kanjiconv/week)](https://pepy.tech/project/kanjiconv)|[![Downloads](https://pepy.tech/badge/kanjiconv)](https://pepy.tech/project/kanjiconv)|![GitHub Repo stars](https://img.shields.io/github/stars/sea-turt1e/kanjiconv?style=social)|
 |[kanjize](https://github.com/nagataaaas/kanjize)|[![Downloads](https://pepy.tech/badge/kanjize/week)](https://pepy.tech/project/kanjize)|[![Downloads](https://pepy.tech/badge/kanjize)](https://pepy.tech/project/kanjize)|![GitHub Repo stars](https://img.shields.io/github/stars/nagataaaas/kanjize?style=social)|
+|[python-romkan](https://github.com/soimort/python-romkan)|[![Downloads](https://static.pepy.tech/badge/romkan/week)](https://pepy.tech/project/romkan)|[![Downloads](https://static.pepy.tech/badge/romkan)](https://pepy.tech/project/romkan)|![GitHub Repo stars](https://img.shields.io/github/stars/soimort/python-romkan?style=social)|
+|[normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py)|[![Downloads](https://static.pepy.tech/badge/normalize-japanese-addresses/week)](https://pepy.tech/project/normalize-japanese-addresses)|[![Downloads](https://static.pepy.tech/badge/normalize-japanese-addresses)](https://pepy.tech/project/normalize-japanese-addresses)|![GitHub Repo stars](https://img.shields.io/github/stars/Taka710/normalize-japanese-addresses-py?style=social)|
 
 
 ### Preprocessor
@@ -1224,6 +1228,7 @@ Other libraries for Japanese NLP in JavaScript
  * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - Split {Japanese, English} text into sentences.
  * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
  * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
+ * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1258,6 +1263,7 @@ Other libraries for Japanese NLP in JavaScript
 |[sentence-splitter](https://github.com/textlint-rule/sentence-splitter)|![npm](https://img.shields.io/npm/dw/sentence-splitter)|![npm](https://img.shields.io/npm/dt/sentence-splitter)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-rule/sentence-splitter?style=social)|
 |[textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-jtf-style)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-jtf-style)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-JTF-style?style=social)|
 |[textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-ja-technical-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ja-technical-writing?style=social)|
+|[textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dw/@textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dt/@textlint-ja/textlint-rule-preset-ai-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ai-writing?style=social)|
 
 
 ## Go
