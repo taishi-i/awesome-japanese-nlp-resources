@@ -1632,6 +1632,7 @@ Resources for Japanese dictionaries and input method editors (IME)
  * [dvorakjp-roman-table](https://github.com/shinespark/dvorakjp-roman-table) - azooKey, Google 日本語入力用 DvorakJP ローマ字テーブル / DvorakJP Roman Table for azooKey, Google Japanese Input
  * [jmdict-fst](https://github.com/theGlenn/jmdict-fst) - Fast JMdict lookup engine with FST-based exact/prefix/fuzzy/gloss search, deinflection, Rust core, and Swift/Kotlin/Flutter bindings.
  * [mzimeja](https://github.com/katahiromz/mzimeja) - MZ-IME Japanese Input for Windows
+ * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 2,383 JLPT N5–N1 kanji with readings, example words and meanings in 44 languages (JSON/CSV).
  * [japanesekeyboard](https://github.com/kazumaproject/japanesekeyboard) - スミレ - 完全オフラインの日本語キーボードアプリ
  * [Sumibi](https://github.com/kiyoka/Sumibi) - Japanese/Chinese input method powered by ChatGPT API
  * [rakukan](https://github.com/fukuyori/rakukan) - ローカルLLMを利用した、Windows 向け日本語 IMEgit
