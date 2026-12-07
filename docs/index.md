@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [911件の GitHub リポジトリ情報](README.ja.md) を掲載中
-- [560 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
+- [912件の GitHub リポジトリ情報](README.ja.md) を掲載中
+- [611 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 168 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -19,20 +19,9 @@
 ## 🎉 The latest additions
 
 **Python**
- * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
- * [shaberi](https://github.com/shisa-ai/shaberi) - Lightblue LLM評価フレームワーク：tengu、elyza100、ja-mtbench、rakuda
- * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。
- * [python-romkan](https://github.com/soimort/python-romkan) - Python用のローマ字・かな変換ライブラリ
- * [normalize-japanese-addresses-py](https://github.com/Taka710/normalize-japanese-addresses-py) - @geolonia/normalize-japanese-addressesのPython移植版
+ * [mozkey](https://github.com/koyasi777/mozkey) - Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。
 
-**JavaScript**
- * [kuromojin](https://github.com/textlint/kuromojin) - Node.jsとブラウザ向けの日本語形態素解析器。辞書と組み込みキャッシュを同梱。
- * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - {日本語、英語}のテキストを文に分割する。
- * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
- * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
- * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
-
-_Updated on Dec 01, 2026_
+_Updated on Dec 07, 2026_
 
 
 ## Claude Code・Codex プラグイン
@@ -1606,6 +1595,7 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
  * [rakukan](https://github.com/fukuyori/rakukan) - ローカルLLMを利用した、Windows 向け日本語 IME
  * [JMdictSQLite](https://github.com/seanmcbroom/JMdictSQLite) - JMdictとKanjidicのためのSQLiteデータベース、日本語-英語辞書。自動的な毎日の更新。Output: JMdictとKanjidicのためのSQLiteデータベース、日本語-英語辞書。自動的な毎日の更新。
  * [Meltype](https://github.com/yksr-melt/Meltype) - 半角/全角 キーを押さなくても、日本語と英語を打ち分けられるようにする Windows 常駐ツールです。
+ * [mozkey](https://github.com/koyasi777/mozkey) - Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1695,6 +1685,7 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
 |[rakukan](https://github.com/fukuyori/rakukan)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/fukuyori/rakukan?style=social)|
 |[JMdictSQLite](https://github.com/seanmcbroom/JMdictSQLite)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/seanmcbroom/JMdictSQLite?style=social)|
 |[Meltype](https://github.com/yksr-melt/Meltype)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/yksr-melt/Meltype?style=social)|
+|[mozkey](https://github.com/koyasi777/mozkey)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/koyasi777/mozkey?style=social)|
 
 
 ## Corpus
