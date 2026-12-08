@@ -1186,6 +1186,7 @@ Libraries for converting Japanese scripts and readings
  * [japanese-addresses-v2](https://github.com/geolonia/japanese-addresses-v2) - 全国の住所データAPI
  * [jptext-to-emoji](https://github.com/elzup/jptext-to-emoji) - テキストの単語を絵文字に変換する
  * [japanese.js](https://github.com/hakatashi/japanese.js) - Util collection for Japanese text processing. Hiraganize, Katakanize, and Romanize.
+ * [jp-passport-hepburn](https://github.com/ken-fs/jp-passport-hepburn) - Zero-dependency TypeScript/JavaScript converter for Japanese Passport Hepburn (外務省ヘボン式) and Kunrei-shiki romaji with OH long-vowel and batch TSV support.
  * [genshijin](https://github.com/interfacex-co-jp/genshijin) - About
 genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超圧縮コミュニケーションスキル。caveman の日本語版をベースに、日本語特有の冗長表現に最適化。
 
