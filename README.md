@@ -394,6 +394,7 @@ Libraries that recognize and extract text from images
  * [meikiocr](https://github.com/rtr46/meikiocr) - high-speed, high-accuracy, local ocr for japanese video games
  * [meikipop](https://github.com/rtr46/meikipop) - universal japanese ocr popup dictionary for windows, linux and macos
  * [ndlocr-lite](https://github.com/ndl-lab/ndlocr-lite) - NDLOCR-Liteアプリケーションのリポジトリ（ソースコードを含む）NDLOCR‑Lite application repository (including source code)
+ * [cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark) - OCR benchmark of scanned Japanese and Chinese pages, including vertical text and tables, with exact ground truth.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
