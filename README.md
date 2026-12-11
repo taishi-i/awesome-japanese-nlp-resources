@@ -1244,6 +1244,7 @@ Other libraries for Japanese NLP in JavaScript
  * [pii-ja-ner-onnx-demo](https://github.com/shirokane-suri/pii-ja-ner-onnx-demo) - PII-JA NER Browser Demo
  * [sys1grep](https://github.com/uehaj/sys1grep) - grep by meaning, across languages. TypeSafe Jev scores every line against a meaning; combine meanings with AND/OR/NOT. 意味で探す grep。日本語で英語を、英語で日本語を検索できる
  * [miteiru](https://github.com/hockyy/miteiru) - Free video player for learning Japanese, Mandarin, Cantonese and Vietnamese from what you watch. Click any subtitle word for its reading and offline dictionary meaning. Plays local files and YouTube, with dual subtitles, karaoke lyrics and Anki export.
+ * [bubble-translate](https://github.com/Huuuuung/bubble-translate) - Chrome extension that translates Japanese manga pages inside their speech bubbles (vertical text included) with a vision LLM, on any site.
  * [sentence-splitter](https://github.com/textlint-rule/sentence-splitter) - Split {Japanese, English} text into sentences.
  * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
  * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
