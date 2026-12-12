@@ -2019,6 +2019,7 @@ Corpora for tasks such as question answering or entailment recognition
  * [JFinTEB](https://github.com/retarfi/JFinTEB) - Japanese Financial Text Embedding Benchmark
  * [cadel](https://github.com/shigashiyama/cadel) - CADEL: Corpus of Administrative Web Documents for Japanese Entity Linking (Version 1.0)
  * [JaFaithSum](https://github.com/SDS-NLP/JaFaithSum) - A Japanese Faithfulness Evaluation Dataset for LLM Summarization
+ * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - Japanese mojibake (garbled text) paired with the original text, for evaluating mojibake repair tools.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
