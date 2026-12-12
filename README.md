@@ -357,6 +357,7 @@ Libraries that extract names of people, places, and organizations from text
  * [bert-ner-japanese](https://github.com/jurabiinc/bert-ner-japanese) - BERTによる日本語固有表現抽出のファインチューニング用プログラム
  * [huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese) - Examples to finetune encoder-only and encoder-decoder transformers for Japanese language (Hugging Face) Resources
  * [novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner) - BERTのfine-tuningによる固有表現抽出
+ * [ja-pii-masker](https://github.com/shibu003/ja-pii-masker) - 日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
