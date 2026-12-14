@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [912件の GitHub リポジトリ情報](README.ja.md) を掲載中
-- [611 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
+- [919件の GitHub リポジトリ情報](README.ja.md) を掲載中
+- [707 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 168 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -19,9 +19,17 @@
 ## 🎉 The latest additions
 
 **Python**
- * [mozkey](https://github.com/koyasi777/mozkey) - Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。
+ * [sumi](https://github.com/NagaYu/sumi) - 【機能完備】難しい反例にも対応できる日本語PII検出。0.13BパラメータのCPU対応トークン分類器、ルールレイヤー、可逆マスキングを搭載。1行でPresidioに組み込めます。
+ * [ja-pii-masker](https://github.com/shibu003/ja-pii-masker) - 日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.
+ * [cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark) - 日本語および中国語のスキャンページを対象としたOCRベンチマーク。縦書きテキストや表を含み、正確な正解データを備えています。
+ * [jplens](https://github.com/charlie-1206/jplens) - Windows向け画面検索ツール：Altキーを押しながら日本語テキスト（アニメの字幕、縦書き小説、漫画など）の上をドラッグすると、オフラインOCR、単語の読み方、JLPTレベル、文法メモ、語彙リストを利用できます。
 
-_Updated on Dec 07, 2026_
+**Dictionary and IME**
+ * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - 個々の単語にふりがなを付ける日本語辞書リソース
+ * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 読み方、例単語、意味を44言語で収録したJLPT N5〜N1の漢字2,383字（JSON/CSV）。
+ * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - JMdict、KANJIDIC2、Tatoeba（JSON、CC BY-SA 4.0）に基づく、例文、JLPTレベル、使用頻度、ピッチアクセント、同義語、敬語へのリンクを相互参照した36,000語、3,100字の漢字、760の文法項目。
+
+_Updated on Dec 15, 2026_
 
 
 ## Claude Code・Codex プラグイン
@@ -356,6 +364,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [bert-ner-japanese](https://github.com/jurabiinc/bert-ner-japanese) - BERTによる日本語固有表現抽出のファインチューニング用プログラム
  * [huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese) - 日本語の言語（Hugging Face）リソースのためにエンコーダーのみとエンコーダーデコーダーのトランスフォーマーを微調整するための例
  * [novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner) - BERTのファインチューニングによる固有表現抽出
+ * [sumi](https://github.com/NagaYu/sumi) - 【機能完備】難しい反例にも対応できる日本語PII検出。0.13BパラメータのCPU対応トークン分類器、ルールレイヤー、可逆マスキングを搭載。1行でPresidioに組み込めます。
+ * [ja-pii-masker](https://github.com/shibu003/ja-pii-masker) - 日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -369,6 +379,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[bert-ner-japanese](https://github.com/jurabiinc/bert-ner-japanese)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jurabiinc/bert-ner-japanese?style=social)|
 |[huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/tsmatz/huggingface-finetune-japanese?style=social)|
 |[novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/lychee1223/novelanalysisbyner?style=social)|
+|[sumi](https://github.com/NagaYu/sumi)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/NagaYu/sumi?style=social)|
+|[ja-pii-masker](https://github.com/shibu003/ja-pii-masker)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shibu003/ja-pii-masker?style=social)|
 
 
 ### OCR
@@ -393,6 +405,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [meikiocr](https://github.com/rtr46/meikiocr) - 高速、高精度、日本のビデオゲーム向けのローカルOCR
  * [meikipop](https://github.com/rtr46/meikipop) - Windows、Linux、およびmacOS用のユニバーサル日本語OCRポップアップ辞書
  * [ndlocr-lite](https://github.com/ndl-lab/ndlocr-lite) - NDLOCR-Liteアプリケーションのリポジトリ（ソースコードを含む）NDLOCR‑Lite application repository (including source code)
+ * [cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark) - 日本語および中国語のスキャンページを対象としたOCRベンチマーク。縦書きテキストや表を含み、正確な正解データを備えています。
+ * [jplens](https://github.com/charlie-1206/jplens) - Windows向け画面検索ツール：Altキーを押しながら日本語テキスト（アニメの字幕、縦書き小説、漫画など）の上をドラッグすると、オフラインOCR、単語の読み方、JLPTレベル、文法メモ、語彙リストを利用できます。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -416,6 +430,8 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[meikiocr](https://github.com/rtr46/meikiocr)|[![Downloads](https://pepy.tech/badge/meikiocr/week)](https://pepy.tech/project/meikiocr)|[![Downloads](https://pepy.tech/badge/meikiocr)](https://pepy.tech/project/meikiocr)|![GitHub Repo stars](https://img.shields.io/github/stars/rtr46/meikiocr?style=social)|
 |[meikipop](https://github.com/rtr46/meikipop)|[![Downloads](https://static.pepy.tech/badge/meikipop/week)](https://pepy.tech/project/meikipop)|[![Downloads](https://static.pepy.tech/badge/meikipop)](https://pepy.tech/project/meikipop)|![GitHub Repo stars](https://img.shields.io/github/stars/rtr46/meikipop?style=social)|
 |[ndlocr-lite](https://github.com/ndl-lab/ndlocr-lite)|[![Downloads](https://static.pepy.tech/badge/ndlocr-lite/week)](https://pepy.tech/project/ndlocr-lite)|[![Downloads](https://static.pepy.tech/badge/ndlocr-lite)](https://pepy.tech/project/ndlocr-lite)|![GitHub Repo stars](https://img.shields.io/github/stars/ndl-lab/ndlocr-lite?style=social)|
+|[cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/paulexi/cjk-ocr-benchmark?style=social)|
+|[jplens](https://github.com/charlie-1206/jplens)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/charlie-1206/jplens?style=social)|
 
 
 ### Tool for pretrained models
@@ -1596,6 +1612,9 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
  * [JMdictSQLite](https://github.com/seanmcbroom/JMdictSQLite) - JMdictとKanjidicのためのSQLiteデータベース、日本語-英語辞書。自動的な毎日の更新。Output: JMdictとKanjidicのためのSQLiteデータベース、日本語-英語辞書。自動的な毎日の更新。
  * [Meltype](https://github.com/yksr-melt/Meltype) - 半角/全角 キーを押さなくても、日本語と英語を打ち分けられるようにする Windows 常駐ツールです。
  * [mozkey](https://github.com/koyasi777/mozkey) - Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。
+ * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - 個々の単語にふりがなを付ける日本語辞書リソース
+ * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 読み方、例単語、意味を44言語で収録したJLPT N5〜N1の漢字2,383字（JSON/CSV）。
+ * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - JMdict、KANJIDIC2、Tatoeba（JSON、CC BY-SA 4.0）に基づく、例文、JLPTレベル、使用頻度、ピッチアクセント、同義語、敬語へのリンクを相互参照した36,000語、3,100字の漢字、760の文法項目。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1686,6 +1705,9 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
 |[JMdictSQLite](https://github.com/seanmcbroom/JMdictSQLite)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/seanmcbroom/JMdictSQLite?style=social)|
 |[Meltype](https://github.com/yksr-melt/Meltype)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/yksr-melt/Meltype?style=social)|
 |[mozkey](https://github.com/koyasi777/mozkey)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/koyasi777/mozkey?style=social)|
+|[JmdictFurigana](https://github.com/Doublevil/JmdictFurigana)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Doublevil/JmdictFurigana?style=social)|
+|[jlpt-kanji](https://github.com/orme-jp/jlpt-kanji)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/orme-jp/jlpt-kanji?style=social)|
+|[gokan-dataset](https://github.com/gokan-dev/gokan-dataset)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/gokan-dev/gokan-dataset?style=social)|
 
 
 ## Corpus

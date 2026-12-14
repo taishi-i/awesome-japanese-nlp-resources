@@ -1034,6 +1034,30 @@
                     "zh-hant": "透過BERT的微調進行專有名詞提取"
                 }
             },
+            "https://github.com/NagaYu/sumi": {
+                "sub_category": "Named entity recognition",
+                "repository_name": "sumi",
+                "user_name": "NagaYu",
+                "description": "[feature-complete] Japanese PII detection that holds up on hard negatives — a 0.13B CPU token classifier, a rule layer, and reversible masking. Drops into Presidio in one line.",
+                "multilingual_descriptions": {
+                    "en": "[feature-complete] Japanese PII detection that holds up on hard negatives — a 0.13B CPU token classifier, a rule layer, and reversible masking. Drops into Presidio in one line.",
+                    "ja": "【機能完備】難しい反例にも対応できる日本語PII検出。0.13BパラメータのCPU対応トークン分類器、ルールレイヤー、可逆マスキングを搭載。1行でPresidioに組み込めます。",
+                    "zh-hans": "[功能完备] 能够应对困难负样本的日语 PII 检测——一个 1.3 亿参数的 CPU Token 分类器、规则层和可逆脱敏功能。一行代码即可接入 Presidio。",
+                    "zh-hant": "[功能完整] 的日文 PII 偵測，在棘手的負樣本上依然穩健——採用 0.13B 的 CPU Token Classifier、規則層與可逆遮罩。只需一行即可整合至 Presidio。"
+                }
+            },
+            "https://github.com/shibu003/ja-pii-masker": {
+                "sub_category": "Named entity recognition",
+                "repository_name": "ja-pii-masker",
+                "user_name": "shibu003",
+                "description": "日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.",
+                "multilingual_descriptions": {
+                    "en": "A compact model that detects and masks 12 types of personal information in Japanese, including names, addresses, and phone numbers. It runs on CPUs and in browsers and includes replacement and restoration functionality for LLM preprocessing.",
+                    "ja": "日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.",
+                    "zh-hans": "用于检测和脱敏日语个人信息（姓名、地址、电话号码等12种）的小型模型。可在 CPU 和浏览器上运行，并具备用于 LLM 预处理的替换与还原功能。",
+                    "zh-hant": "可偵測並遮蔽日文個人資訊（姓名、地址、電話號碼等 12 種類型）的小型模型。可在 CPU 與瀏覽器上執行，並具備適用於 LLM 前處理的替換與還原功能。"
+                }
+            },
             "https://github.com/kha-white/manga-ocr": {
                 "sub_category": "OCR",
                 "repository_name": "manga-ocr",
@@ -1260,6 +1284,30 @@
                     "ja": "NDLOCR-Liteアプリケーションのリポジトリ（ソースコードを含む）NDLOCR‑Lite application repository (including source code)",
                     "zh-hans": "NDLOCR-Lite 应用程序存储库（包括源代码）",
                     "zh-hant": "NDLOCR-Lite 應用程式的儲存庫（包括原始碼）"
+                }
+            },
+            "https://github.com/paulexi/cjk-ocr-benchmark": {
+                "sub_category": "OCR",
+                "repository_name": "cjk-ocr-benchmark",
+                "user_name": "paulexi",
+                "description": "OCR benchmark of scanned Japanese and Chinese pages, including vertical text and tables, with exact ground truth.",
+                "multilingual_descriptions": {
+                    "en": "OCR benchmark of scanned Japanese and Chinese pages, including vertical text and tables, with exact ground truth.",
+                    "ja": "日本語および中国語のスキャンページを対象としたOCRベンチマーク。縦書きテキストや表を含み、正確な正解データを備えています。",
+                    "zh-hans": "包含日文和中文扫描页面的 OCR 基准数据集，其中包括竖排文本和表格，并提供精确的真实标注。",
+                    "zh-hant": "掃描日文與中文頁面的 OCR 基準資料集，包含直排文字與表格，並附有精確的標準答案。"
+                }
+            },
+            "https://github.com/charlie-1206/jplens": {
+                "sub_category": "OCR",
+                "repository_name": "jplens",
+                "user_name": "charlie-1206",
+                "description": "Windows screen lookup tool: hold Alt and drag over Japanese text (anime subtitles, vertical novels, manga) for offline OCR, word readings, JLPT levels, grammar notes and a vocabulary list.",
+                "multilingual_descriptions": {
+                    "en": "Windows screen lookup tool: hold Alt and drag over Japanese text (anime subtitles, vertical novels, manga) for offline OCR, word readings, JLPT levels, grammar notes and a vocabulary list.",
+                    "ja": "Windows向け画面検索ツール：Altキーを押しながら日本語テキスト（アニメの字幕、縦書き小説、漫画など）の上をドラッグすると、オフラインOCR、単語の読み方、JLPTレベル、文法メモ、語彙リストを利用できます。",
+                    "zh-hans": "Windows 屏幕取词工具：按住 Alt 键并在日文文本（动漫字幕、竖排小说、漫画）上拖动，即可进行离线 OCR、查询单词读音、JLPT 等级、语法注释和词汇列表。",
+                    "zh-hant": "Windows 螢幕查詢工具：按住 Alt 並拖曳選取日文文字（動畫字幕、直排小說、漫畫），即可離線進行 OCR、查詢單字讀音、JLPT 級別、文法註解及詞彙清單。"
                 }
             },
             "https://github.com/yahoojapan/JGLUE": {
@@ -7744,6 +7792,42 @@
                     "ja": "Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。",
                     "zh-hans": "Mozkey 是一个以 Mozc（Google 日语输入法）为基础的本地优先日语输入法分支，整合了带延迟的实时转换、本地 Zenz 修正、外观自定义、句读点单击确认、学习逻辑改进以及基于上下文的转换修正等功能。",
                     "zh-hant": "Mozkey 是一個以 Mozc（Google 日文輸入法）為基礎，整合延遲式即時轉換、本機 Zenz 修正、外觀自訂功能、句讀點單擊確定、學習邏輯改良，以及考量上下文的轉換修正等功能的 local-first 日文輸入法分支版本。"
+                }
+            },
+            "https://github.com/Doublevil/JmdictFurigana": {
+                "sub_category": null,
+                "repository_name": "JmdictFurigana",
+                "user_name": "Doublevil",
+                "description": "A Japanese dictionary resource that attaches furigana to individual words",
+                "multilingual_descriptions": {
+                    "en": "A Japanese dictionary resource that attaches furigana to individual words",
+                    "ja": "個々の単語にふりがなを付ける日本語辞書リソース",
+                    "zh-hans": "一种为单个词语标注振假名的日语词典资源",
+                    "zh-hant": "為個別單詞標註振假名的日語字典資源"
+                }
+            },
+            "https://github.com/orme-jp/jlpt-kanji": {
+                "sub_category": null,
+                "repository_name": "jlpt-kanji",
+                "user_name": "orme-jp",
+                "description": "2,383 JLPT N5–N1 kanji with readings, example words and meanings in 44 languages (JSON/CSV).",
+                "multilingual_descriptions": {
+                    "en": "2,383 JLPT N5–N1 kanji with readings, example words and meanings in 44 languages (JSON/CSV).",
+                    "ja": "読み方、例単語、意味を44言語で収録したJLPT N5〜N1の漢字2,383字（JSON/CSV）。",
+                    "zh-hans": "2,383 个 JLPT N5–N1 汉字，附读音、例词及 44 种语言的释义（JSON/CSV）。",
+                    "zh-hant": "2,383 個 JLPT N5–N1 漢字，附讀音、例詞及以 44 種語言呈現的詞義（JSON/CSV）。"
+                }
+            },
+            "https://github.com/gokan-dev/gokan-dataset": {
+                "sub_category": null,
+                "repository_name": "gokan-dataset",
+                "user_name": "gokan-dev",
+                "description": "36,000 words, 3,100 kanji and 760 grammar points cross-linked with example sentences, JLPT levels, frequency, pitch accent, synonyms and keigo links, from JMdict, KANJIDIC2 and Tatoeba (JSON, CC BY-SA 4.0).",
+                "multilingual_descriptions": {
+                    "en": "36,000 words, 3,100 kanji and 760 grammar points cross-linked with example sentences, JLPT levels, frequency, pitch accent, synonyms and keigo links, from JMdict, KANJIDIC2 and Tatoeba (JSON, CC BY-SA 4.0).",
+                    "ja": "JMdict、KANJIDIC2、Tatoeba（JSON、CC BY-SA 4.0）に基づく、例文、JLPTレベル、使用頻度、ピッチアクセント、同義語、敬語へのリンクを相互参照した36,000語、3,100字の漢字、760の文法項目。",
+                    "zh-hans": "36,000 个单词、3,100 个汉字和 760 个语法点，并通过例句、JLPT 等级、词频、音调重音、同义词及敬语链接进行交叉关联，数据来源于 JMdict、KANJIDIC2 和 Tatoeba（JSON，知识共享署名—相同方式共享 4.0 国际许可协议）。",
+                    "zh-hant": "36,000 個詞彙、3,100 個漢字，以及 760 個文法項目；各項目均與例句、JLPT 級別、使用頻率、音調重音、同義詞和敬語連結交叉關聯。資料來源為 JMdict、KANJIDIC2 與 Tatoeba（JSON，採用 CC BY-SA 4.0 授權）。"
                 }
             }
         },
