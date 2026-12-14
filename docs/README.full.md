@@ -358,6 +358,7 @@ Libraries that extract names of people, places, and organizations from text
  * [huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese) - Examples to finetune encoder-only and encoder-decoder transformers for Japanese language (Hugging Face) Resources
  * [novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner) - BERTのfine-tuningによる固有表現抽出
  * [sumi](https://github.com/NagaYu/sumi) - [feature-complete] Japanese PII detection that holds up on hard negatives — a 0.13B CPU token classifier, a rule layer, and reversible masking. Drops into Presidio in one line.
+ * [ja-pii-masker](https://github.com/shibu003/ja-pii-masker) - 日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -372,6 +373,7 @@ Libraries that extract names of people, places, and organizations from text
 |[huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/tsmatz/huggingface-finetune-japanese?style=social)|
 |[novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/lychee1223/novelanalysisbyner?style=social)|
 |[sumi](https://github.com/NagaYu/sumi)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/NagaYu/sumi?style=social)|
+|[ja-pii-masker](https://github.com/shibu003/ja-pii-masker)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shibu003/ja-pii-masker?style=social)|
 
 
 ### OCR
@@ -396,6 +398,8 @@ Libraries that recognize and extract text from images
  * [meikiocr](https://github.com/rtr46/meikiocr) - high-speed, high-accuracy, local ocr for japanese video games
  * [meikipop](https://github.com/rtr46/meikipop) - universal japanese ocr popup dictionary for windows, linux and macos
  * [ndlocr-lite](https://github.com/ndl-lab/ndlocr-lite) - NDLOCR-Liteアプリケーションのリポジトリ（ソースコードを含む）NDLOCR‑Lite application repository (including source code)
+ * [cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark) - OCR benchmark of scanned Japanese and Chinese pages, including vertical text and tables, with exact ground truth.
+ * [jplens](https://github.com/charlie-1206/jplens) - Windows screen lookup tool: hold Alt and drag over Japanese text (anime subtitles, vertical novels, manga) for offline OCR, word readings, JLPT levels, grammar notes and a vocabulary list.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -419,6 +423,8 @@ Libraries that recognize and extract text from images
 |[meikiocr](https://github.com/rtr46/meikiocr)|[![Downloads](https://pepy.tech/badge/meikiocr/week)](https://pepy.tech/project/meikiocr)|[![Downloads](https://pepy.tech/badge/meikiocr)](https://pepy.tech/project/meikiocr)|![GitHub Repo stars](https://img.shields.io/github/stars/rtr46/meikiocr?style=social)|
 |[meikipop](https://github.com/rtr46/meikipop)|[![Downloads](https://static.pepy.tech/badge/meikipop/week)](https://pepy.tech/project/meikipop)|[![Downloads](https://static.pepy.tech/badge/meikipop)](https://pepy.tech/project/meikipop)|![GitHub Repo stars](https://img.shields.io/github/stars/rtr46/meikipop?style=social)|
 |[ndlocr-lite](https://github.com/ndl-lab/ndlocr-lite)|[![Downloads](https://static.pepy.tech/badge/ndlocr-lite/week)](https://pepy.tech/project/ndlocr-lite)|[![Downloads](https://static.pepy.tech/badge/ndlocr-lite)](https://pepy.tech/project/ndlocr-lite)|![GitHub Repo stars](https://img.shields.io/github/stars/ndl-lab/ndlocr-lite?style=social)|
+|[cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/paulexi/cjk-ocr-benchmark?style=social)|
+|[jplens](https://github.com/charlie-1206/jplens)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/charlie-1206/jplens?style=social)|
 
 
 ### Tool for pretrained models
@@ -1600,6 +1606,8 @@ Resources for Japanese dictionaries and input method editors (IME)
  * [Meltype](https://github.com/yksr-melt/Meltype) - 半角/全角 キーを押さなくても、日本語と英語を打ち分けられるようにする Windows 常駐ツールです。
  * [mozkey](https://github.com/koyasi777/mozkey) - Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。
  * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - A Japanese dictionary resource that attaches furigana to individual words
+ * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 2,383 JLPT N5–N1 kanji with readings, example words and meanings in 44 languages (JSON/CSV).
+ * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - 36,000 words, 3,100 kanji and 760 grammar points cross-linked with example sentences, JLPT levels, frequency, pitch accent, synonyms and keigo links, from JMdict, KANJIDIC2 and Tatoeba (JSON, CC BY-SA 4.0).
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1691,6 +1699,8 @@ Resources for Japanese dictionaries and input method editors (IME)
 |[Meltype](https://github.com/yksr-melt/Meltype)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/yksr-melt/Meltype?style=social)|
 |[mozkey](https://github.com/koyasi777/mozkey)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/koyasi777/mozkey?style=social)|
 |[JmdictFurigana](https://github.com/Doublevil/JmdictFurigana)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Doublevil/JmdictFurigana?style=social)|
+|[jlpt-kanji](https://github.com/orme-jp/jlpt-kanji)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/orme-jp/jlpt-kanji?style=social)|
+|[gokan-dataset](https://github.com/gokan-dev/gokan-dataset)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/gokan-dev/gokan-dataset?style=social)|
 
 
 ## Corpus
