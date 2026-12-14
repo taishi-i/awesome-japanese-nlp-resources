@@ -1599,6 +1599,7 @@ Resources for Japanese dictionaries and input method editors (IME)
  * [JMdictSQLite](https://github.com/seanmcbroom/JMdictSQLite) - SQLite database for JMdict and Kanjidic, a Japanese-English dictionary. Automatic daily updates.
  * [Meltype](https://github.com/yksr-melt/Meltype) - 半角/全角 キーを押さなくても、日本語と英語を打ち分けられるようにする Windows 常駐ツールです。
  * [mozkey](https://github.com/koyasi777/mozkey) - Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。
+ * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - A Japanese dictionary resource that attaches furigana to individual words
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1689,6 +1690,7 @@ Resources for Japanese dictionaries and input method editors (IME)
 |[JMdictSQLite](https://github.com/seanmcbroom/JMdictSQLite)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/seanmcbroom/JMdictSQLite?style=social)|
 |[Meltype](https://github.com/yksr-melt/Meltype)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/yksr-melt/Meltype?style=social)|
 |[mozkey](https://github.com/koyasi777/mozkey)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/koyasi777/mozkey?style=social)|
+|[JmdictFurigana](https://github.com/Doublevil/JmdictFurigana)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Doublevil/JmdictFurigana?style=social)|
 
 
 ## Corpus
