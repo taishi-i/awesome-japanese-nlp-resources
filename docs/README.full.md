@@ -357,6 +357,7 @@ Libraries that extract names of people, places, and organizations from text
  * [bert-ner-japanese](https://github.com/jurabiinc/bert-ner-japanese) - BERTによる日本語固有表現抽出のファインチューニング用プログラム
  * [huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese) - Examples to finetune encoder-only and encoder-decoder transformers for Japanese language (Hugging Face) Resources
  * [novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner) - BERTのfine-tuningによる固有表現抽出
+ * [sumi](https://github.com/NagaYu/sumi) - [feature-complete] Japanese PII detection that holds up on hard negatives — a 0.13B CPU token classifier, a rule layer, and reversible masking. Drops into Presidio in one line.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -370,6 +371,7 @@ Libraries that extract names of people, places, and organizations from text
 |[bert-ner-japanese](https://github.com/jurabiinc/bert-ner-japanese)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/jurabiinc/bert-ner-japanese?style=social)|
 |[huggingface-finetune-japanese](https://github.com/tsmatz/huggingface-finetune-japanese)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/tsmatz/huggingface-finetune-japanese?style=social)|
 |[novelanalysisbyner](https://github.com/lychee1223/novelanalysisbyner)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/lychee1223/novelanalysisbyner?style=social)|
+|[sumi](https://github.com/NagaYu/sumi)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/NagaYu/sumi?style=social)|
 
 
 ### OCR
