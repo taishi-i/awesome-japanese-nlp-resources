@@ -11,7 +11,7 @@
 
 - [919件の GitHub リポジトリ情報](README.ja.md) を掲載中
 - [707 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
-- [日本語にも対応した多言語ライブラリ・モデル・データセット 168 件の情報](multilingual.ja.md) を掲載中
+- [日本語にも対応した多言語ライブラリ・モデル・データセット 176 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
 [English](README.en.md) | [日本語 (Japanese) ](README.ja.md) | [繁體中文 (Chinese) ](README.zh-hant.md) | [简体中文 (Chinese) ](README.zh-hans.md)
