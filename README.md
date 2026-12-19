@@ -1262,7 +1262,7 @@ Other libraries for Japanese NLP in JavaScript
  * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
  * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
  * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
-
+ * [mojisu](https://github.com/mojisu-net/mojisu) - Count Japanese text the way forms do: graphemes, full-width and half-width, Shift_JIS and UTF-8 bytes, and genkō yōshi pages.
 
 |Name|downloads/week|total downloads|stars|last commit|
 -|-|-|-|-
