@@ -12,7 +12,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 34152,
+  "st": 34157,
   "status": "ok",
   "u": "https://github.com/explosion/spaCy"
  },
@@ -29,7 +29,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 7949,
+  "st": 7957,
   "status": "ok",
   "u": "https://github.com/stanfordnlp/stanza"
  },
@@ -46,7 +46,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 36555,
+  "st": 36556,
   "status": "ok",
   "u": "https://github.com/hankcs/HanLP"
  },
@@ -74,13 +74,13 @@
   "id": "gh:ufal/udpipe",
   "lc": "2026-06",
   "n": "udpipe",
-  "ns": 6.85,
+  "ns": 6.86,
   "s": [
    "NLP pipelines",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 426,
+  "st": 428,
   "status": "ok",
   "u": "https://github.com/ufal/udpipe"
  },
@@ -97,7 +97,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 4164,
+  "st": 4166,
   "status": "ok",
   "u": "https://github.com/JohnSnowLabs/spark-nlp"
  },
@@ -108,13 +108,13 @@
   "id": "gh:maziyarpanahi/openmed",
   "lc": "2026-12",
   "n": "openmed",
-  "ns": 9.89,
+  "ns": 9.9,
   "s": [
    "NLP pipelines",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 6257,
+  "st": 6299,
   "status": "ok",
   "u": "https://github.com/maziyarpanahi/openmed"
  },
@@ -131,7 +131,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 169952,
+  "st": 170090,
   "status": "ok",
   "u": "https://github.com/huggingface/transformers"
  },
@@ -148,7 +148,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 14781,
+  "st": 14785,
   "status": "ok",
   "u": "https://github.com/nltk/nltk"
  },
@@ -182,7 +182,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 12217,
+  "st": 12223,
   "status": "ok",
   "u": "https://github.com/google/sentencepiece"
  },
@@ -199,7 +199,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3661,
+  "st": 3662,
   "status": "ok",
   "u": "https://github.com/unicode-org/icu"
  },
@@ -216,7 +216,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1391,
+  "st": 1392,
   "status": "ok",
   "u": "https://github.com/segment-any-text/wtpsplit"
  },
@@ -250,7 +250,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 2855,
+  "st": 2856,
   "status": "ok",
   "u": "https://github.com/go-ego/gse"
  },
@@ -284,7 +284,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 26488,
+  "st": 26489,
   "status": "ok",
   "u": "https://github.com/facebookresearch/fastText"
  },
@@ -318,7 +318,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 833,
+  "st": 835,
   "status": "ok",
   "u": "https://github.com/pemistahl/lingua"
  },
@@ -335,7 +335,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1157,
+  "st": 1158,
   "status": "ok",
   "u": "https://github.com/pemistahl/lingua-rs"
  },
@@ -352,7 +352,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1374,
+  "st": 1373,
   "status": "ok",
   "u": "https://github.com/pemistahl/lingua-go"
  },
@@ -380,13 +380,13 @@
   "id": "gh:cisnlp/glotlid",
   "lc": "2026-12",
   "n": "GlotLID",
-  "ns": 6.15,
+  "ns": 6.16,
   "s": [
    "Language identification",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 228,
+  "st": 230,
   "status": "ok",
   "u": "https://github.com/cisnlp/GlotLID"
  },
@@ -397,13 +397,13 @@
   "id": "gh:greyblake/whatlang-rs",
   "lc": "2025-12",
   "n": "whatlang-rs",
-  "ns": 7.91,
+  "ns": 7.92,
   "s": [
    "Language identification",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1090,
+  "st": 1093,
   "status": "ok",
   "u": "https://github.com/greyblake/whatlang-rs"
  },
@@ -420,7 +420,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 4428,
+  "st": 4430,
   "status": "ok",
   "u": "https://github.com/wooorm/franc"
  },
@@ -454,7 +454,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 11924,
+  "st": 11925,
   "status": "ok",
   "u": "https://github.com/facebookresearch/seamless_communication"
  },
@@ -471,7 +471,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 6734,
+  "st": 6748,
   "status": "ok",
   "u": "https://github.com/argosopentech/argos-translate"
  },
@@ -488,7 +488,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 18047,
+  "st": 18105,
   "status": "ok",
   "u": "https://github.com/LibreTranslate/LibreTranslate"
  },
@@ -556,7 +556,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 853,
+  "st": 855,
   "status": "ok",
   "u": "https://github.com/Tencent-Hunyuan/Hy-MT"
  },
@@ -607,7 +607,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 114974,
+  "st": 115252,
   "status": "ok",
   "u": "https://github.com/openai/whisper"
  },
@@ -624,7 +624,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 56197,
+  "st": 56314,
   "status": "ok",
   "u": "https://github.com/ggml-org/whisper.cpp"
  },
@@ -633,7 +633,7 @@
   "d": "Faster Whisper transcription with CTranslate2.",
   "d_ja": "CTranslate2 による高速な Whisper 文字起こし。",
   "id": "gh:systran/faster-whisper",
-  "lc": "2026-11",
+  "lc": "2026-12",
   "n": "faster-whisper",
   "ns": 10,
   "s": [
@@ -641,7 +641,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 27567,
+  "st": 27677,
   "status": "ok",
   "u": "https://github.com/SYSTRAN/faster-whisper"
  },
@@ -675,7 +675,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 26895,
+  "st": 27022,
   "status": "ok",
   "u": "https://github.com/m-bain/whisperX"
  },
@@ -692,7 +692,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 6495,
+  "st": 6496,
   "status": "ok",
   "u": "https://github.com/argmaxinc/argmax-oss-swift"
  },
@@ -703,13 +703,13 @@
   "id": "gh:qwenlm/qwen3-asr",
   "lc": "2026-06",
   "n": "Qwen3-ASR",
-  "ns": 9.39,
+  "ns": 9.4,
   "s": [
    "Speech recognition",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 4041,
+  "st": 4056,
   "status": "ok",
   "u": "https://github.com/QwenLM/Qwen3-ASR"
  },
@@ -726,7 +726,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 9940,
+  "st": 9973,
   "status": "ok",
   "u": "https://github.com/QwenAudio/SenseVoice"
  },
@@ -743,7 +743,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 21334,
+  "st": 21365,
   "status": "ok",
   "u": "https://github.com/modelscope/FunASR"
  },
@@ -760,7 +760,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3002,
+  "st": 2999,
   "status": "ok",
   "u": "https://github.com/facebookresearch/omnilingual-asr"
  },
@@ -777,7 +777,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 11732,
+  "st": 11759,
   "status": "ok",
   "u": "https://github.com/moonshine-ai/moonshine"
  },
@@ -811,7 +811,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 18851,
+  "st": 18858,
   "status": "ok",
   "u": "https://github.com/NVIDIA-NeMo/Speech"
  },
@@ -828,7 +828,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 10038,
+  "st": 10037,
   "status": "ok",
   "u": "https://github.com/espnet/espnet"
  },
@@ -845,7 +845,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 16690,
+  "st": 16753,
   "status": "ok",
   "u": "https://github.com/k2-fsa/sherpa-onnx"
  },
@@ -862,7 +862,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1542,
+  "st": 1547,
   "status": "ok",
   "u": "https://github.com/k2-fsa/icefall"
  },
@@ -879,7 +879,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 15328,
+  "st": 15335,
   "status": "ok",
   "u": "https://github.com/alphacep/vosk-api"
  },
@@ -896,7 +896,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1934,
+  "st": 1933,
   "status": "ok",
   "u": "https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner"
  },
@@ -907,13 +907,13 @@
   "id": "gh:qwenaudio/fun-asr",
   "lc": "2026-12",
   "n": "Fun-ASR",
-  "ns": 8.37,
+  "ns": 8.38,
   "s": [
    "Speech recognition",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1636,
+  "st": 1641,
   "status": "ok",
   "u": "https://github.com/QwenAudio/Fun-ASR"
  },
@@ -930,7 +930,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3421,
+  "st": 3441,
   "status": "ok",
   "u": "https://github.com/FluidInference/FluidAudio"
  },
@@ -941,13 +941,13 @@
   "id": "gh:crispstrobe/crispasr",
   "lc": "2026-12",
   "n": "CrispASR",
-  "ns": 7.67,
+  "ns": 7.68,
   "s": [
    "Speech recognition",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 880,
+  "st": 890,
   "status": "ok",
   "u": "https://github.com/CrispStrobe/CrispASR"
  },
@@ -958,13 +958,13 @@
   "id": "gh:handy-computer/transcribe.cpp",
   "lc": "2026-12",
   "n": "transcribe.cpp",
-  "ns": 8.76,
+  "ns": 8.77,
   "s": [
    "Speech recognition",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 2308,
+  "st": 2332,
   "status": "ok",
   "u": "https://github.com/handy-computer/transcribe.cpp"
  },
@@ -981,7 +981,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 15523,
+  "st": 15521,
   "status": "ok",
   "u": "https://github.com/kaldi-asr/kaldi"
  },
@@ -998,7 +998,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1942,
+  "st": 1943,
   "status": "ok",
   "u": "https://github.com/julius-speech/julius"
  },
@@ -1015,7 +1015,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1722,
+  "st": 1728,
   "status": "ok",
   "u": "https://github.com/pipecat-ai/smart-turn"
  },
@@ -1032,7 +1032,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 57865,
+  "st": 57887,
   "status": "ok",
   "u": "https://github.com/microsoft/VibeVoice"
  },
@@ -1043,13 +1043,13 @@
   "id": "gh:ibm-granite/granite-speech-models",
   "lc": "2026-12",
   "n": "granite-speech-models",
-  "ns": 4.55,
+  "ns": 4.57,
   "s": [
    "Speech recognition",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 55,
+  "st": 56,
   "status": "ok",
   "u": "https://github.com/ibm-granite/granite-speech-models"
  },
@@ -1083,7 +1083,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 15173,
+  "st": 15289,
   "status": "ok",
   "u": "https://github.com/QwenLM/Qwen3-TTS"
  },
@@ -1100,7 +1100,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 24782,
+  "st": 24830,
   "status": "ok",
   "u": "https://github.com/QwenAudio/CosyVoice"
  },
@@ -1117,7 +1117,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 34200,
+  "st": 34262,
   "status": "ok",
   "u": "https://github.com/fishaudio/fish-speech"
  },
@@ -1134,7 +1134,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 28892,
+  "st": 29068,
   "status": "ok",
   "u": "https://github.com/resemble-ai/chatterbox"
  },
@@ -1151,7 +1151,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 2360,
+  "st": 2362,
   "status": "ok",
   "u": "https://github.com/idiap/coqui-ai-TTS"
  },
@@ -1168,7 +1168,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 7746,
+  "st": 7749,
   "status": "ok",
   "u": "https://github.com/myshell-ai/MeloTTS"
  },
@@ -1185,7 +1185,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 38451,
+  "st": 38461,
   "status": "ok",
   "u": "https://github.com/myshell-ai/OpenVoice"
  },
@@ -1202,7 +1202,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 10864,
+  "st": 10947,
   "status": "ok",
   "u": "https://github.com/hexgrad/kokoro"
  },
@@ -1219,7 +1219,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 39410,
+  "st": 39420,
   "status": "ok",
   "u": "https://github.com/suno-ai/bark"
  },
@@ -1253,7 +1253,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 64657,
+  "st": 65142,
   "status": "ok",
   "u": "https://github.com/bilibili/GPT-SoVITS"
  },
@@ -1270,7 +1270,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 10364,
+  "st": 10365,
   "status": "ok",
   "u": "https://github.com/open-mmlab/Amphion"
  },
@@ -1287,7 +1287,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 25588,
+  "st": 25622,
   "status": "ok",
   "u": "https://github.com/index-tts/index-tts"
  },
@@ -1304,7 +1304,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 44229,
+  "st": 44385,
   "status": "ok",
   "u": "https://github.com/OpenBMB/VoxCPM"
  },
@@ -1372,7 +1372,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 4464,
+  "st": 4475,
   "status": "ok",
   "u": "https://github.com/OpenMOSS/MOSS-TTS"
  },
@@ -1389,7 +1389,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 4814,
+  "st": 4817,
   "status": "ok",
   "u": "https://github.com/OpenMOSS/MOSS-TTS-Nano"
  },
@@ -1406,7 +1406,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 8455,
+  "st": 8482,
   "status": "ok",
   "u": "https://github.com/Neywa-Labs/mlx-audio"
  },
@@ -1423,7 +1423,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1866,
+  "st": 1867,
   "status": "ok",
   "u": "https://github.com/High-Logic/Genie-TTS"
  },
@@ -1434,13 +1434,13 @@
   "id": "gh:openmoss/moss-ttsd",
   "lc": "2026-12",
   "n": "MOSS-TTSD",
-  "ns": 8.22,
+  "ns": 8.23,
   "s": [
    "Speech synthesis",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1436,
+  "st": 1437,
   "status": "ok",
   "u": "https://github.com/OpenMOSS/MOSS-TTSD"
  },
@@ -1457,7 +1457,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 875,
+  "st": 874,
   "status": "ok",
   "u": "https://github.com/netease-youdao/Confucius4-TTS"
  },
@@ -1491,7 +1491,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 18523,
+  "st": 18652,
   "status": "ok",
   "u": "https://github.com/k2-fsa/OmniVoice"
  },
@@ -1519,13 +1519,13 @@
   "id": "gh:0xshug0/audio.cpp",
   "lc": "2026-12",
   "n": "audio.cpp",
-  "ns": 9.61,
+  "ns": 9.62,
   "s": [
    "Speech synthesis",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 4869,
+  "st": 4943,
   "status": "ok",
   "u": "https://github.com/0xShug0/audio.cpp"
  },
@@ -1536,13 +1536,13 @@
   "id": "gh:nyosegawa/speech.cpp",
   "lc": "2026-12",
   "n": "speech.cpp",
-  "ns": 7.57,
+  "ns": 7.65,
   "s": [
    "Speech synthesis",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 806,
+  "st": 867,
   "status": "ok",
   "u": "https://github.com/nyosegawa/speech.cpp"
  },
@@ -1553,13 +1553,13 @@
   "id": "gh:fireredteam/fireredtts3",
   "lc": "2026-09",
   "n": "FireRedTTS3",
-  "ns": 8.41,
+  "ns": 8.4,
   "s": [
    "Speech synthesis",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1693,
+  "st": 1676,
   "status": "ok",
   "u": "https://github.com/FireRedTeam/FireRedTTS3"
  },
@@ -1576,7 +1576,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 2818,
+  "st": 2829,
   "status": "ok",
   "u": "https://github.com/Edge0-AI/Audio8_TTS"
  },
@@ -1604,13 +1604,13 @@
   "id": "gh:herimor/voxtream",
   "lc": "2026-12",
   "n": "voxtream",
-  "ns": 6.52,
+  "ns": 6.53,
   "s": [
    "Speech synthesis",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 317,
+  "st": 320,
   "status": "ok",
   "u": "https://github.com/herimor/voxtream"
  },
@@ -1627,7 +1627,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 94598,
+  "st": 94783,
   "status": "ok",
   "u": "https://github.com/PaddlePaddle/PaddleOCR"
  },
@@ -1644,7 +1644,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 77959,
+  "st": 78022,
   "status": "ok",
   "u": "https://github.com/tesseract-ocr/tesseract"
  },
@@ -1661,7 +1661,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 30227,
+  "st": 30243,
   "status": "ok",
   "u": "https://github.com/JaidedAI/EasyOCR"
  },
@@ -1678,7 +1678,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 21687,
+  "st": 21691,
   "status": "ok",
   "u": "https://github.com/datalab-to/surya"
  },
@@ -1695,7 +1695,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 12880,
+  "st": 12896,
   "status": "ok",
   "u": "https://github.com/datalab-to/chandra"
  },
@@ -1712,7 +1712,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 85337,
+  "st": 85508,
   "status": "ok",
   "u": "https://github.com/opendatalab/MinerU"
  },
@@ -1729,7 +1729,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 8845,
+  "st": 8875,
   "status": "ok",
   "u": "https://github.com/RapidAI/RapidOCR"
  },
@@ -1746,7 +1746,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3304,
+  "st": 3306,
   "status": "ok",
   "u": "https://github.com/breezedeus/Pix2Text"
  },
@@ -1763,7 +1763,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 30470,
+  "st": 30735,
   "status": "ok",
   "u": "https://github.com/opendataloader-project/opendataloader-pdf"
  },
@@ -1780,7 +1780,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1177,
+  "st": 1178,
   "status": "ok",
   "u": "https://github.com/aiptimizer/TurboOCR"
  },
@@ -1797,7 +1797,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 38899,
+  "st": 38910,
   "status": "ok",
   "u": "https://github.com/naptha/tesseract.js"
  },
@@ -1814,7 +1814,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 7064,
+  "st": 7065,
   "status": "ok",
   "u": "https://github.com/pdfminer/pdfminer.six"
  },
@@ -1831,7 +1831,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 11340,
+  "st": 11364,
   "status": "ok",
   "u": "https://github.com/pymupdf/PyMuPDF"
  },
@@ -1848,7 +1848,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 6924,
+  "st": 6926,
   "status": "ok",
   "u": "https://github.com/clovaai/donut"
  },
@@ -1916,7 +1916,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 19398,
+  "st": 19416,
   "status": "ok",
   "u": "https://github.com/huggingface/sentence-transformers"
  },
@@ -1933,7 +1933,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1227,
+  "st": 1228,
   "status": "ok",
   "u": "https://github.com/bheinzerling/bpemb"
  },
@@ -1950,7 +1950,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3630,
+  "st": 3634,
   "status": "ok",
   "u": "https://github.com/apache/lucene"
  },
@@ -1967,7 +1967,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 79554,
+  "st": 79631,
   "status": "ok",
   "u": "https://github.com/elastic/elasticsearch"
  },
@@ -1984,7 +1984,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 14155,
+  "st": 14177,
   "status": "ok",
   "u": "https://github.com/opensearch-project/OpenSearch"
  },
@@ -2001,7 +2001,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1717,
+  "st": 1718,
   "status": "ok",
   "u": "https://github.com/apache/solr"
  },
@@ -2018,7 +2018,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 60236,
+  "st": 60277,
   "status": "ok",
   "u": "https://github.com/meilisearch/meilisearch"
  },
@@ -2035,7 +2035,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 27257,
+  "st": 27277,
   "status": "ok",
   "u": "https://github.com/typesense/typesense"
  },
@@ -2097,13 +2097,13 @@
   "id": "gh:pgbigm/pg_bigm",
   "lc": "2026-11",
   "n": "pg_bigm",
-  "ns": 5.77,
+  "ns": 5.78,
   "s": [
    "Full-text search",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 163,
+  "st": 164,
   "status": "ok",
   "u": "https://github.com/pgbigm/pg_bigm"
  },
@@ -2120,7 +2120,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 9620,
+  "st": 9626,
   "status": "ok",
   "u": "https://github.com/paradedb/paradedb"
  },
@@ -2137,7 +2137,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 16998,
+  "st": 17003,
   "status": "ok",
   "u": "https://github.com/weaviate/weaviate"
  },
@@ -2154,7 +2154,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 46898,
+  "st": 46921,
   "status": "ok",
   "u": "https://github.com/milvus-io/milvus"
  },
@@ -2171,7 +2171,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 36071,
+  "st": 36123,
   "status": "ok",
   "u": "https://github.com/qdrant/qdrant"
  },
@@ -2188,7 +2188,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 13822,
+  "st": 13826,
   "status": "ok",
   "u": "https://github.com/nextapps-de/flexsearch"
  },
@@ -2205,7 +2205,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 21405,
+  "st": 21410,
   "status": "ok",
   "u": "https://github.com/valeriansaliou/sonic"
  },
@@ -2222,7 +2222,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 10634,
+  "st": 10637,
   "status": "ok",
   "u": "https://github.com/oramasearch/orama"
  },
@@ -2239,7 +2239,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 5628,
+  "st": 5636,
   "status": "ok",
   "u": "https://github.com/Pagefind/pagefind"
  },
@@ -2256,7 +2256,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 12095,
+  "st": 12120,
   "status": "ok",
   "u": "https://github.com/lancedb/lancedb"
  },
@@ -2341,7 +2341,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 851,
+  "st": 852,
   "status": "ok",
   "u": "https://github.com/wenet-e2e/WeTextProcessing"
  },
@@ -2375,7 +2375,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 7117,
+  "st": 7126,
   "status": "ok",
   "u": "https://github.com/espeak-ng/espeak-ng"
  },
@@ -2392,7 +2392,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 845,
+  "st": 846,
   "status": "ok",
   "u": "https://github.com/dmort27/epitran"
  },
@@ -2426,7 +2426,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 975,
+  "st": 974,
   "status": "ok",
   "u": "https://github.com/savoirfairelinux/num2words"
  },
@@ -2494,7 +2494,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 5306,
+  "st": 5308,
   "status": "ok",
   "u": "https://github.com/wanasit/chrono"
  },
@@ -2511,7 +2511,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 10162,
+  "st": 10166,
   "status": "ok",
   "u": "https://github.com/BYVoid/OpenCC"
  },
@@ -2528,7 +2528,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 14691,
+  "st": 14717,
   "status": "ok",
   "u": "https://github.com/EleutherAI/lm-evaluation-harness"
  },
@@ -2545,7 +2545,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3545,
+  "st": 3552,
   "status": "ok",
   "u": "https://github.com/embeddings-benchmark/mteb"
  },
@@ -2562,7 +2562,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1268,
+  "st": 1269,
   "status": "ok",
   "u": "https://github.com/mjpost/sacrebleu"
  },
@@ -2607,13 +2607,13 @@
   "id": "gh:project-miracl/miracl",
   "lc": "2024-07",
   "n": "miracl",
-  "ns": 6.08,
+  "ns": 6.09,
   "s": [
    "Evaluation and datasets",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 215,
+  "st": 216,
   "status": "ok",
   "u": "https://github.com/project-miracl/miracl"
  },
@@ -2675,13 +2675,13 @@
   "id": "gh:alexa/massive",
   "lc": "2022-11",
   "n": "massive",
-  "ns": 7.2,
+  "ns": 7.21,
   "s": [
    "Evaluation and datasets",
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 581,
+  "st": 584,
   "status": "ok",
   "u": "https://github.com/alexa/massive"
  },
@@ -2800,7 +2800,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 699,
+  "st": 698,
   "status": "ok",
   "u": "https://github.com/Picovoice/speech-to-text-benchmark"
  },
@@ -2834,7 +2834,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3466,
+  "st": 3470,
   "status": "ok",
   "u": "https://github.com/huggingface/datatrove"
  },
@@ -2868,7 +2868,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1787,
+  "st": 1789,
   "status": "ok",
   "u": "https://github.com/rspeer/wordfreq"
  },
@@ -2902,7 +2902,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 1316,
+  "st": 1318,
   "status": "ok",
   "u": "https://github.com/tatuylonen/wiktextract"
  },
@@ -2936,7 +2936,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3698,
+  "st": 3699,
   "status": "ok",
   "u": "https://github.com/miso-belica/sumy"
  },
@@ -2953,7 +2953,7 @@
    "Multilingual"
   ],
   "sc": 0.0,
-  "st": 3227,
+  "st": 3231,
   "status": "ok",
   "u": "https://github.com/textlint/textlint"
  },
