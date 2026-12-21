@@ -1116,6 +1116,8 @@ Supplementary crates for Japanese text and IME processing
  * [mikke](https://github.com/kimushun1101/mikke) - 日本語 Markdown ノートのローカル検索 CLI 👀 — BM25 全文検索 (SQLite FTS5) + optional なローカル semantic/hybrid。単一バイナリ・外部 API 不使用、AI コーディングエージェント向け。
  * [suiko](https://github.com/nwiizo/suiko) - 日本語文書の自然さと読みやすさを再現可能に診断するRust CLI / Deterministic diagnostics for natural and readable Japanese writing
  * [daac-bpe](https://github.com/vbkaisetsu/daac-bpe) - Fast incremental BPE tokenizer based on daachorse
+ * [kototok](https://github.com/sahenjp/kototok) - AsymScript-BPE: Japanese-optimized, dictionary-free, zero-invalid-UTF-8, worst-case O(N) tokenizer in Rust
+ * [combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer) - Japanese-first Picky-SuperToken + Minimum-Token DP tokenizer (std-only Rust + bit-identical CUDA, 16k/32k/64k)
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1145,6 +1147,8 @@ Supplementary crates for Japanese text and IME processing
 |[mikke](https://github.com/kimushun1101/mikke)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/kimushun1101/mikke?style=social)|
 |[suiko](https://github.com/nwiizo/suiko)|-|![Crates.io](https://img.shields.io/crates/d/suiko)|![GitHub Repo stars](https://img.shields.io/github/stars/nwiizo/suiko?style=social)|
 |[daac-bpe](https://github.com/vbkaisetsu/daac-bpe)|-|![Crates.io](https://img.shields.io/crates/d/daac-bpe)|![GitHub Repo stars](https://img.shields.io/github/stars/vbkaisetsu/daac-bpe?style=social)|
+|[kototok](https://github.com/sahenjp/kototok)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sahenjp/kototok?style=social)|
+|[combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Altena-Works/combu-tokenizer?style=social)|
 
 
 ## JavaScript
@@ -2004,6 +2008,7 @@ Corpora for tasks such as question answering or entailment recognition
  * [JFinTEB](https://github.com/retarfi/JFinTEB) - Japanese Financial Text Embedding Benchmark
  * [cadel](https://github.com/shigashiyama/cadel) - CADEL: Corpus of Administrative Web Documents for Japanese Entity Linking (Version 1.0)
  * [JaFaithSum](https://github.com/SDS-NLP/JaFaithSum) - A Japanese Faithfulness Evaluation Dataset for LLM Summarization
+ * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - Japanese mojibake (garbled text) paired with the original text, for evaluating mojibake repair tools.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -2202,6 +2207,7 @@ Corpora for tasks such as question answering or entailment recognition
 |[JFinTEB](https://github.com/retarfi/JFinTEB)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/retarfi/JFinTEB?style=social)|
 |[cadel](https://github.com/shigashiyama/cadel)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shigashiyama/cadel?style=social)|
 |[JaFaithSum](https://github.com/SDS-NLP/JaFaithSum)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/SDS-NLP/JaFaithSum?style=social)|
+|[japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/xiaohou31549/japanese-mojibake-benchmark?style=social)|
 
 
 ## Tutorial
