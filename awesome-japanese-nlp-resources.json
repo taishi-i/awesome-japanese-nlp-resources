@@ -5081,6 +5081,30 @@
                     "zh-hans": "基于daachorse的快速增量BPE分词器",
                     "zh-hant": "基於daachorse的快速增量BPE分詞器"
                 }
+            },
+            "https://github.com/sahenjp/kototok": {
+                "sub_category": null,
+                "repository_name": "kototok",
+                "user_name": "sahenjp",
+                "description": "AsymScript-BPE: Japanese-optimized, dictionary-free, zero-invalid-UTF-8, worst-case O(N) tokenizer in Rust",
+                "multilingual_descriptions": {
+                    "en": "AsymScript-BPE: Japanese-optimized, dictionary-free, zero-invalid-UTF-8, worst-case O(N) tokenizer in Rust",
+                    "ja": "AsymScript-BPE：日本語に最適化された、辞書不要で無効なUTF-8を一切生成しない、最悪計算量O(N)のRust製トークナイザー",
+                    "zh-hans": "AsymScript-BPE：针对日语优化、无需词典、绝不产生无效 UTF-8、最坏情况为 O(N) 的 Rust 分词器",
+                    "zh-hant": "AsymScript-BPE：針對日文最佳化、不依賴字典、零無效 UTF-8、最壞情況為 O(N) 的 Rust 分詞器"
+                }
+            },
+            "https://github.com/Altena-Works/combu-tokenizer": {
+                "sub_category": null,
+                "repository_name": "combu-tokenizer",
+                "user_name": "Altena-Works",
+                "description": "Japanese-first Picky-SuperToken + Minimum-Token DP tokenizer (std-only Rust + bit-identical CUDA, 16k/32k/64k)",
+                "multilingual_descriptions": {
+                    "en": "Japanese-first Picky-SuperToken + Minimum-Token DP tokenizer (std-only Rust + bit-identical CUDA, 16k/32k/64k)",
+                    "ja": "日本語優先の Picky-SuperToken ＋ 最小トークン数 DP トークナイザ（標準ライブラリのみの Rust ＋ ビット単位で同一の CUDA、16k／32k／64k）",
+                    "zh-hans": "日语优先的 Picky-SuperToken + 最少 Token 动态规划分词器（仅使用标准库的 Rust + 位级完全一致的 CUDA，16k/32k/64k）",
+                    "zh-hant": "以日文為優先的 Picky-SuperToken + 最少 Token 動態規劃分詞器（僅使用標準函式庫的 Rust + 位元級完全一致的 CUDA，16k/32k/64k）"
+                }
             }
         },
         "JavaScript": {
@@ -10566,6 +10590,18 @@
                     "ja": "LLMによる要約の忠実性評価のための日本語データセット",
                     "zh-hans": "用于评估大语言模型摘要忠实性的日语数据集",
                     "zh-hant": "用於評估大型語言模型摘要忠實度的日文資料集"
+                }
+            },
+            "https://github.com/xiaohou31549/japanese-mojibake-benchmark": {
+                "sub_category": null,
+                "repository_name": "japanese-mojibake-benchmark",
+                "user_name": "xiaohou31549",
+                "description": "Japanese mojibake (garbled text) paired with the original text, for evaluating mojibake repair tools.",
+                "multilingual_descriptions": {
+                    "en": "Japanese mojibake (garbled text) paired with the original text, for evaluating mojibake repair tools.",
+                    "ja": "文字化けした日本語テキストと元のテキストのペア（文字化け修復ツールの評価用）。",
+                    "zh-hans": "用于评估乱码修复工具的日文乱码（损坏文本）及其对应的原文。",
+                    "zh-hant": "日文亂碼（顯示錯誤的文字）與原始文字的配對，用於評估亂碼修復工具。"
                 }
             }
         },

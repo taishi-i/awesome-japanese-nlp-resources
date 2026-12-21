@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [919件の GitHub リポジトリ情報](README.ja.md) を掲載中
-- [707 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
+- [922件の GitHub リポジトリ情報](README.ja.md) を掲載中
+- [749 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 176 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -18,18 +18,14 @@
 
 ## 🎉 The latest additions
 
-**Python**
- * [sumi](https://github.com/NagaYu/sumi) - 【機能完備】難しい反例にも対応できる日本語PII検出。0.13BパラメータのCPU対応トークン分類器、ルールレイヤー、可逆マスキングを搭載。1行でPresidioに組み込めます。
- * [ja-pii-masker](https://github.com/shibu003/ja-pii-masker) - 日本語の個人情報（氏名・住所・電話番号など12種類）を検出・マスキングする小型モデル。CPU・ブラウザで動作し、LLM 前処理用の置換・復元機能つき.
- * [cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark) - 日本語および中国語のスキャンページを対象としたOCRベンチマーク。縦書きテキストや表を含み、正確な正解データを備えています。
- * [jplens](https://github.com/charlie-1206/jplens) - Windows向け画面検索ツール：Altキーを押しながら日本語テキスト（アニメの字幕、縦書き小説、漫画など）の上をドラッグすると、オフラインOCR、単語の読み方、JLPTレベル、文法メモ、語彙リストを利用できます。
+**Rust**
+ * [kototok](https://github.com/sahenjp/kototok) - AsymScript-BPE：日本語に最適化された、辞書不要で無効なUTF-8を一切生成しない、最悪計算量O(N)のRust製トークナイザー
+ * [combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer) - 日本語優先の Picky-SuperToken ＋ 最小トークン数 DP トークナイザ（標準ライブラリのみの Rust ＋ ビット単位で同一の CUDA、16k／32k／64k）
 
-**Dictionary and IME**
- * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - 個々の単語にふりがなを付ける日本語辞書リソース
- * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 読み方、例単語、意味を44言語で収録したJLPT N5〜N1の漢字2,383字（JSON/CSV）。
- * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - JMdict、KANJIDIC2、Tatoeba（JSON、CC BY-SA 4.0）に基づく、例文、JLPTレベル、使用頻度、ピッチアクセント、同義語、敬語へのリンクを相互参照した36,000語、3,100字の漢字、760の文法項目。
+**Corpus**
+ * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - 文字化けした日本語テキストと元のテキストのペア（文字化け修復ツールの評価用）。
 
-_Updated on Dec 15, 2026_
+_Updated on Dec 21, 2026_
 
 
 ## Claude Code・Codex プラグイン
@@ -1115,6 +1111,8 @@ Rustで実装された日本語形態素解析ライブラリ
  * [mikke](https://github.com/kimushun1101/mikke) - 日本語 Markdown ノートのローカル検索 CLI 👀 — BM25 全文検索 (SQLite FTS5) + optional なローカル semantic/hybrid。単一バイナリ・外部 API 不使用、AI コーディングエージェント向け。
  * [suiko](https://github.com/nwiizo/suiko) - 日本語文書の自然さと読みやすさを再現可能に診断するRust CLI / 自然で読みやすい日本語文章のための決定論的診断
  * [daac-bpe](https://github.com/vbkaisetsu/daac-bpe) - daachorseに基づいた高速増分BPEトークナイザー
+ * [kototok](https://github.com/sahenjp/kototok) - AsymScript-BPE：日本語に最適化された、辞書不要で無効なUTF-8を一切生成しない、最悪計算量O(N)のRust製トークナイザー
+ * [combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer) - 日本語優先の Picky-SuperToken ＋ 最小トークン数 DP トークナイザ（標準ライブラリのみの Rust ＋ ビット単位で同一の CUDA、16k／32k／64k）
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1144,6 +1142,8 @@ Rustで実装された日本語形態素解析ライブラリ
 |[mikke](https://github.com/kimushun1101/mikke)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/kimushun1101/mikke?style=social)|
 |[suiko](https://github.com/nwiizo/suiko)|-|![Crates.io](https://img.shields.io/crates/d/suiko)|![GitHub Repo stars](https://img.shields.io/github/stars/nwiizo/suiko?style=social)|
 |[daac-bpe](https://github.com/vbkaisetsu/daac-bpe)|-|![Crates.io](https://img.shields.io/crates/d/daac-bpe)|![GitHub Repo stars](https://img.shields.io/github/stars/vbkaisetsu/daac-bpe?style=social)|
+|[kototok](https://github.com/sahenjp/kototok)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sahenjp/kototok?style=social)|
+|[combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Altena-Works/combu-tokenizer?style=social)|
 
 
 ## JavaScript
@@ -2003,6 +2003,7 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
  * [JFinTEB](https://github.com/retarfi/JFinTEB) - 日本語金融テキスト埋め込みベンチマーク
  * [cadel](https://github.com/shigashiyama/cadel) - CADEL：日本語エンティティリンキングのための行政ウェブ文書コーパス（バージョン1.0）
  * [JaFaithSum](https://github.com/SDS-NLP/JaFaithSum) - LLMによる要約の忠実性評価のための日本語データセット
+ * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - 文字化けした日本語テキストと元のテキストのペア（文字化け修復ツールの評価用）。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -2201,6 +2202,7 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
 |[JFinTEB](https://github.com/retarfi/JFinTEB)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/retarfi/JFinTEB?style=social)|
 |[cadel](https://github.com/shigashiyama/cadel)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shigashiyama/cadel?style=social)|
 |[JaFaithSum](https://github.com/SDS-NLP/JaFaithSum)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/SDS-NLP/JaFaithSum?style=social)|
+|[japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/xiaohou31549/japanese-mojibake-benchmark?style=social)|
 
 
 ## Tutorial
