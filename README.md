@@ -1646,6 +1646,7 @@ Resources for Japanese dictionaries and input method editors (IME)
  * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - A Japanese dictionary resource that attaches furigana to individual words
  * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 2,383 JLPT N5–N1 kanji with readings, example words and meanings in 44 languages (JSON/CSV).
  * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - 36,000 words, 3,100 kanji and 760 grammar points cross-linked with example sentences, JLPT levels, frequency, pitch accent, synonyms and keigo links, from JMdict, KANJIDIC2 and Tatoeba (JSON, CC BY-SA 4.0).
+ * [ai-pronunciation-glossary](https://github.com/nasadunadu/ai-pronunciation-glossary) - Open CC-BY-4.0 pronunciation lexicon of 321 AI/ML and developer terms with IPA, US respelling, Japanese katakana readings, and free audio reference pages (https://hhd.mykkai.com/ja/).
 
 
 |Name|downloads/week|total downloads|stars|last commit|
