@@ -728,6 +728,7 @@ General-purpose tools supporting Japanese language processing
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Inference code for Haas, fast and accurate Japanese speech recognition
  * [openif](https://github.com/DameNianch/openif) - A Japanese intent classification library combining rule-based linguistic features with a learned linear classifier, without requiring LLMs or neural networks at inference time.
  * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2: Bert-VITS2 with more controllable voice styles.
+ * [KotoLite](https://github.com/Untitled-Story/KotoLite) - 73.02 MiB single-file, BERT-free, 44.1 kHz Japanese TTS engine derived from Style-Bert-VITS2 (JP-Extra) for offline CPU inference.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -952,6 +953,7 @@ General-purpose tools supporting Japanese language processing
 |[Haas-ASR](https://github.com/third-intelligence/Haas-ASR)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/third-intelligence/Haas-ASR?style=social)|
 |[openif](https://github.com/DameNianch/openif)|[![Downloads](https://static.pepy.tech/badge/openif/week)](https://pepy.tech/project/openif)|[![Downloads](https://static.pepy.tech/badge/openif)](https://pepy.tech/project/openif)|![GitHub Repo stars](https://img.shields.io/github/stars/DameNianch/openif?style=social)|
 |[Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2/week)](https://pepy.tech/project/style-bert-vits2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2)](https://pepy.tech/project/style-bert-vits2)|![GitHub Repo stars](https://img.shields.io/github/stars/litagin02/Style-Bert-VITS2?style=social)|
+|[KotoLite](https://github.com/Untitled-Story/KotoLite)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Untitled-Story/KotoLite?style=social)|
 
 
 ## C++
@@ -963,6 +965,7 @@ High-performance libraries for Japanese morphological analysis
  * [jumanpp](https://github.com/ku-nlp/jumanpp) - Juman++ (a Morphological Analyzer Toolkit)
  * [kytea](https://github.com/neubig/kytea) - The Kyoto Text Analysis Toolkit for word segmentation and pronunciation estimation, etc.
  * [juman](https://github.com/ku-nlp/juman) - Japanese Morphological Analysis System JUMAN
+ * [suzume](https://github.com/libraz/suzume) - Lightweight Japanese tokenizer for browsers and native apps, with POS tags and lemmas.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -971,6 +974,7 @@ High-performance libraries for Japanese morphological analysis
 |[jumanpp](https://github.com/ku-nlp/jumanpp)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ku-nlp/jumanpp?style=social)|
 |[kytea](https://github.com/neubig/kytea)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/neubig/kytea?style=social)|
 |[juman](https://github.com/ku-nlp/juman)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ku-nlp/juman?style=social)|
+|[suzume](https://github.com/libraz/suzume)|![npm](https://img.shields.io/npm/dw/@libraz/suzume)|![npm](https://img.shields.io/npm/dt/@libraz/suzume)|![GitHub Repo stars](https://img.shields.io/github/stars/libraz/suzume?style=social)|
 
 ### Parsing
 Libraries for dependency and syntactic parsing of Japanese sentences
@@ -994,6 +998,7 @@ Other Japanese NLP and text processing libraries
  * [resembla](https://github.com/tuem/resembla) - Resembla: Word-based Japanese similar sentence search library
  * [corvusskk](https://github.com/nathancorvussolis/corvusskk) - ▽▼ SKK-like Japanese Input Method Editor for Windows
  * [mozuku](https://github.com/t3tra-dev/mozuku) - 日本語文章の解析・校正を行う LSP サーバー。
+ * [mecari](https://github.com/google/mecari) - Japanese pronunciation and pitch-accent predictor for TTS, furigana and braille.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1005,6 +1010,7 @@ Other Japanese NLP and text processing libraries
 |[resembla](https://github.com/tuem/resembla)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/tuem/resembla?style=social)|
 |[corvusskk](https://github.com/nathancorvussolis/corvusskk)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/nathancorvussolis/corvusskk?style=social)|
 |[mozuku](https://github.com/t3tra-dev/mozuku)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/t3tra-dev/mozuku?style=social)|
+|[mecari](https://github.com/google/mecari)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/google/mecari?style=social)|
 
 
 ## Rust crate
@@ -1244,6 +1250,7 @@ Other libraries for Japanese NLP in JavaScript
  * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
  * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
  * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
+ * [ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai) - Browser-based Japanese OCR using NDLOCR-Lite, with AI proofreading.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1279,6 +1286,7 @@ Other libraries for Japanese NLP in JavaScript
 |[textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-jtf-style)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-jtf-style)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-JTF-style?style=social)|
 |[textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-ja-technical-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ja-technical-writing?style=social)|
 |[textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dw/@textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dt/@textlint-ja/textlint-rule-preset-ai-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ai-writing?style=social)|
+|[ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ogwata/ndlocr-lite-web-ai?style=social)|
 
 
 ## Go
@@ -1616,6 +1624,7 @@ Resources for Japanese dictionaries and input method editors (IME)
  * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - A Japanese dictionary resource that attaches furigana to individual words
  * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 2,383 JLPT N5–N1 kanji with readings, example words and meanings in 44 languages (JSON/CSV).
  * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - 36,000 words, 3,100 kanji and 760 grammar points cross-linked with example sentences, JLPT levels, frequency, pitch accent, synonyms and keigo links, from JMdict, KANJIDIC2 and Tatoeba (JSON, CC BY-SA 4.0).
+ * [Hajime](https://github.com/KikuchiTomo/Hajime) - Japanese IME for macOS, Windows and Linux, built on azooKey.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1709,6 +1718,7 @@ Resources for Japanese dictionaries and input method editors (IME)
 |[JmdictFurigana](https://github.com/Doublevil/JmdictFurigana)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Doublevil/JmdictFurigana?style=social)|
 |[jlpt-kanji](https://github.com/orme-jp/jlpt-kanji)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/orme-jp/jlpt-kanji?style=social)|
 |[gokan-dataset](https://github.com/gokan-dev/gokan-dataset)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/gokan-dev/gokan-dataset?style=social)|
+|[Hajime](https://github.com/KikuchiTomo/Hajime)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/KikuchiTomo/Hajime?style=social)|
 
 
 ## Corpus
@@ -2005,6 +2015,10 @@ Corpora for tasks such as question answering or entailment recognition
  * [cadel](https://github.com/shigashiyama/cadel) - CADEL: Corpus of Administrative Web Documents for Japanese Entity Linking (Version 1.0)
  * [JaFaithSum](https://github.com/SDS-NLP/JaFaithSum) - A Japanese Faithfulness Evaluation Dataset for LLM Summarization
  * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - Japanese mojibake (garbled text) paired with the original text, for evaluating mojibake repair tools.
+ * [OpenCHJ](https://github.com/togiso/OpenCHJ) - Index of open historical Japanese corpora, including Genji, Aozora and textbooks.
+ * [llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark) - Benchmark of LLMs on Japanese and Chinese input method tasks (LREC 2026).
+ * [YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench) - Kanji reading and rhyme benchmark for Japanese LLMs.
+ * [ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench) - Japanese voice dictation benchmark with 131 synthetic-audio cases.
 
 
 |Name|downloads/week|total downloads|stars|
@@ -2204,6 +2218,10 @@ Corpora for tasks such as question answering or entailment recognition
 |[cadel](https://github.com/shigashiyama/cadel)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shigashiyama/cadel?style=social)|
 |[JaFaithSum](https://github.com/SDS-NLP/JaFaithSum)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/SDS-NLP/JaFaithSum?style=social)|
 |[japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/xiaohou31549/japanese-mojibake-benchmark?style=social)|
+|[OpenCHJ](https://github.com/togiso/OpenCHJ)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/togiso/OpenCHJ?style=social)|
+|[llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/junli-cuny/llm-ime-benchmark?style=social)|
+|[YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/benchmark-release/YOMI-Bench?style=social)|
+|[ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sayonaratype/ja-dictation-bench?style=social)|
 
 
 ## Tutorial
