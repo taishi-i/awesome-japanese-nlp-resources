@@ -9,8 +9,8 @@
 
 A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
 
-- Listed information on [922 GitHub repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.full.md)
-- Listed information on [749 Hugging Face repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.md) (models and datasets)
+- Listed information on [931 GitHub repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/README.full.md)
+- Listed information on [805 Hugging Face repositories](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/huggingface.md) (models and datasets)
 - Listed information on [176 multilingual libraries, models, and datasets that also support Japanese](https://github.com/taishi-i/awesome-japanese-nlp-resources/blob/main/docs/multilingual.md)
 - 🎉 We are excited to announce the release of [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/en), a site to explore Japanese NLP resources by task, popularity, and freshness!
 
@@ -18,14 +18,26 @@ A curated list of resources dedicated to Python libraries, llms, dictionaries, a
 
 ## 🎉 The latest additions
 
-**Rust**
- * [kototok](https://github.com/sahenjp/kototok) - AsymScript-BPE: Japanese-optimized, dictionary-free, zero-invalid-UTF-8, worst-case O(N) tokenizer in Rust
- * [combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer) - Japanese-first Picky-SuperToken + Minimum-Token DP tokenizer (std-only Rust + bit-identical CUDA, 16k/32k/64k)
+**Python**
+ * [KotoLite](https://github.com/Untitled-Story/KotoLite) - 73.02 MiB single-file, BERT-free, 44.1 kHz Japanese TTS engine derived from Style-Bert-VITS2 (JP-Extra) for offline CPU inference.
+
+**C++**
+ * [mecari](https://github.com/google/mecari) - Japanese pronunciation and pitch-accent predictor for TTS, furigana and braille.
+ * [suzume](https://github.com/libraz/suzume) - Lightweight Japanese tokenizer for browsers and native apps, with POS tags and lemmas.
+
+**JavaScript**
+ * [ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai) - Browser-based Japanese OCR using NDLOCR-Lite, with AI proofreading.
+
+**Dictionary and IME**
+ * [Hajime](https://github.com/KikuchiTomo/Hajime) - Japanese IME for macOS, Windows and Linux, built on azooKey.
 
 **Corpus**
- * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - Japanese mojibake (garbled text) paired with the original text, for evaluating mojibake repair tools.
+ * [OpenCHJ](https://github.com/togiso/OpenCHJ) - Index of open historical Japanese corpora, including Genji, Aozora and textbooks.
+ * [llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark) - Benchmark of LLMs on Japanese and Chinese input method tasks (LREC 2026).
+ * [YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench) - Kanji reading and rhyme benchmark for Japanese LLMs.
+ * [ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench) - Japanese voice dictation benchmark with 131 synthetic-audio cases.
 
-_Updated on Dec 21, 2026_
+_Updated on Dec 29, 2026_
 
 
 ## Claude Code & Codex Plugin

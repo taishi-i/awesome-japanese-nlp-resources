@@ -9,8 +9,8 @@
 
 日本語の自然言語処理に関するPythonライブラリ、学習済みモデル、辞書、およびコーパスの厳選リストです。
 
-- [922件の GitHub リポジトリ情報](README.ja.md) を掲載中
-- [749 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
+- [931件の GitHub リポジトリ情報](README.ja.md) を掲載中
+- [805 件の Hugging Face リポジトリ情報 ](huggingface.ja.md) を掲載中
 - [日本語にも対応した多言語ライブラリ・モデル・データセット 176 件の情報](multilingual.ja.md) を掲載中
 - 🎉 日本語NLPリソースを目的・人気・新しさから探せるサイト [awesome-japanese-nlp.org](https://www.awesome-japanese-nlp.org/) をリリースしました！
 
@@ -18,14 +18,26 @@
 
 ## 🎉 The latest additions
 
-**Rust**
- * [kototok](https://github.com/sahenjp/kototok) - AsymScript-BPE：日本語に最適化された、辞書不要で無効なUTF-8を一切生成しない、最悪計算量O(N)のRust製トークナイザー
- * [combu-tokenizer](https://github.com/Altena-Works/combu-tokenizer) - 日本語優先の Picky-SuperToken ＋ 最小トークン数 DP トークナイザ（標準ライブラリのみの Rust ＋ ビット単位で同一の CUDA、16k／32k／64k）
+**Python**
+ * [KotoLite](https://github.com/Untitled-Story/KotoLite) - Style-Bert-VITS2（JP-Extra）派生の、73.02 MiB・単一ファイル・BERT不要・44.1 kHz対応の日本語TTSエンジン。オフラインでのCPU推論向け。
+
+**C++**
+ * [mecari](https://github.com/google/mecari) - TTS・ふりがな・点字向けの、日本語の発音とピッチアクセントの予測器。
+ * [suzume](https://github.com/libraz/suzume) - ブラウザやネイティブアプリ向けの、品詞タグとレンマに対応した軽量な日本語トークナイザー。
+
+**JavaScript**
+ * [ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai) - NDLOCR-Liteを使用したブラウザベースの日本語OCR（AI校正付き）
+
+**Dictionary and IME**
+ * [Hajime](https://github.com/KikuchiTomo/Hajime) - azooKeyを基盤に構築された、macOS・Windows・Linux向けの日本語IME。
 
 **Corpus**
- * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - 文字化けした日本語テキストと元のテキストのペア（文字化け修復ツールの評価用）。
+ * [OpenCHJ](https://github.com/togiso/OpenCHJ) - 源氏物語、青空文庫、教科書などを含む、公開されている歴史的日本語コーパスの索引。
+ * [llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark) - 日本語・中国語入力メソッドタスクにおけるLLMのベンチマーク（LREC 2026）
+ * [YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench) - 日本語LLM向けの漢字読み・韻ベンチマーク。
+ * [ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench) - 合成音声による131件のケースを含む日本語音声ディクテーションベンチマーク
 
-_Updated on Dec 21, 2026_
+_Updated on Dec 29, 2026_
 
 
 ## Claude Code・Codex プラグイン
@@ -727,6 +739,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [Haas-ASR](https://github.com/third-intelligence/Haas-ASR) - Haas向け推論コード：高速かつ高精度な日本語音声認識
  * [openif](https://github.com/DameNianch/openif) - ルールベースの言語特徴と学習済みの線形分類器を組み合わせた日本語意図分類ライブラリ。推論時にLLMやニューラルネットワークを必要としない。
  * [Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) - Style-Bert-VITS2：音声スタイルをより自在に制御できるBert-VITS2。
+ * [KotoLite](https://github.com/Untitled-Story/KotoLite) - Style-Bert-VITS2（JP-Extra）派生の、73.02 MiB・単一ファイル・BERT不要・44.1 kHz対応の日本語TTSエンジン。オフラインでのCPU推論向け。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -951,6 +964,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[Haas-ASR](https://github.com/third-intelligence/Haas-ASR)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/third-intelligence/Haas-ASR?style=social)|
 |[openif](https://github.com/DameNianch/openif)|[![Downloads](https://static.pepy.tech/badge/openif/week)](https://pepy.tech/project/openif)|[![Downloads](https://static.pepy.tech/badge/openif)](https://pepy.tech/project/openif)|![GitHub Repo stars](https://img.shields.io/github/stars/DameNianch/openif?style=social)|
 |[Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2/week)](https://pepy.tech/project/style-bert-vits2)|[![Downloads](https://static.pepy.tech/badge/style-bert-vits2)](https://pepy.tech/project/style-bert-vits2)|![GitHub Repo stars](https://img.shields.io/github/stars/litagin02/Style-Bert-VITS2?style=social)|
+|[KotoLite](https://github.com/Untitled-Story/KotoLite)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Untitled-Story/KotoLite?style=social)|
 
 
 ## C++
@@ -962,6 +976,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [jumanpp](https://github.com/ku-nlp/jumanpp) - Juman++（形態素解析ツールキット）
  * [kytea](https://github.com/neubig/kytea) - 京都テキスト分析ツールキット：単語分割や発音推定などに使用されます。
  * [juman](https://github.com/ku-nlp/juman) - 日本語形態素解析システムJUMAN
+ * [suzume](https://github.com/libraz/suzume) - ブラウザやネイティブアプリ向けの、品詞タグとレンマに対応した軽量な日本語トークナイザー。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -970,6 +985,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[jumanpp](https://github.com/ku-nlp/jumanpp)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ku-nlp/jumanpp?style=social)|
 |[kytea](https://github.com/neubig/kytea)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/neubig/kytea?style=social)|
 |[juman](https://github.com/ku-nlp/juman)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ku-nlp/juman?style=social)|
+|[suzume](https://github.com/libraz/suzume)|![npm](https://img.shields.io/npm/dw/@libraz/suzume)|![npm](https://img.shields.io/npm/dt/@libraz/suzume)|![GitHub Repo stars](https://img.shields.io/github/stars/libraz/suzume?style=social)|
 
 ### Parsing
 日本語の文法構造や係り受けを解析するライブラリ
@@ -993,6 +1009,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
  * [resembla](https://github.com/tuem/resembla) - Resembla：単語ベースの日本語類似文検索ライブラリ
  * [corvusskk](https://github.com/nathancorvussolis/corvusskk) - ▽▼ Windows用のSKK風日本語入力エディタ
  * [mozuku](https://github.com/t3tra-dev/mozuku) - 日本語文章の解析・校正を行う LSP サーバー。
+ * [mecari](https://github.com/google/mecari) - TTS・ふりがな・点字向けの、日本語の発音とピッチアクセントの予測器。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1004,6 +1021,7 @@ Codex では `/` の代わりに `$` を付けて同じスキルを呼び出し�
 |[resembla](https://github.com/tuem/resembla)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/tuem/resembla?style=social)|
 |[corvusskk](https://github.com/nathancorvussolis/corvusskk)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/nathancorvussolis/corvusskk?style=social)|
 |[mozuku](https://github.com/t3tra-dev/mozuku)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/t3tra-dev/mozuku?style=social)|
+|[mecari](https://github.com/google/mecari)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/google/mecari?style=social)|
 
 
 ## Rust crate
@@ -1243,6 +1261,7 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
  * [textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style) - JTF日本語標準スタイルガイド for textlint.
  * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
  * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
+ * [ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai) - NDLOCR-Liteを使用したブラウザベースの日本語OCR（AI校正付き）
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1278,6 +1297,7 @@ genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超�
 |[textlint-rule-preset-JTF-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-jtf-style)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-jtf-style)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-JTF-style?style=social)|
 |[textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dw/textlint-rule-preset-ja-technical-writing)|![npm](https://img.shields.io/npm/dt/textlint-rule-preset-ja-technical-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ja-technical-writing?style=social)|
 |[textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dw/@textlint-ja/textlint-rule-preset-ai-writing)|![npm](https://img.shields.io/npm/dt/@textlint-ja/textlint-rule-preset-ai-writing)|![GitHub Repo stars](https://img.shields.io/github/stars/textlint-ja/textlint-rule-preset-ai-writing?style=social)|
+|[ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/ogwata/ndlocr-lite-web-ai?style=social)|
 
 
 ## Go
@@ -1615,6 +1635,7 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
  * [JmdictFurigana](https://github.com/Doublevil/JmdictFurigana) - 個々の単語にふりがなを付ける日本語辞書リソース
  * [jlpt-kanji](https://github.com/orme-jp/jlpt-kanji) - 読み方、例単語、意味を44言語で収録したJLPT N5〜N1の漢字2,383字（JSON/CSV）。
  * [gokan-dataset](https://github.com/gokan-dev/gokan-dataset) - JMdict、KANJIDIC2、Tatoeba（JSON、CC BY-SA 4.0）に基づく、例文、JLPTレベル、使用頻度、ピッチアクセント、同義語、敬語へのリンクを相互参照した36,000語、3,100字の漢字、760の文法項目。
+ * [Hajime](https://github.com/KikuchiTomo/Hajime) - azooKeyを基盤に構築された、macOS・Windows・Linux向けの日本語IME。
 
 
 |Name|downloads/week|total downloads|stars|
@@ -1708,6 +1729,7 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
 |[JmdictFurigana](https://github.com/Doublevil/JmdictFurigana)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/Doublevil/JmdictFurigana?style=social)|
 |[jlpt-kanji](https://github.com/orme-jp/jlpt-kanji)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/orme-jp/jlpt-kanji?style=social)|
 |[gokan-dataset](https://github.com/gokan-dev/gokan-dataset)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/gokan-dev/gokan-dataset?style=social)|
+|[Hajime](https://github.com/KikuchiTomo/Hajime)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/KikuchiTomo/Hajime?style=social)|
 
 
 ## Corpus
@@ -2004,6 +2026,10 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
  * [cadel](https://github.com/shigashiyama/cadel) - CADEL：日本語エンティティリンキングのための行政ウェブ文書コーパス（バージョン1.0）
  * [JaFaithSum](https://github.com/SDS-NLP/JaFaithSum) - LLMによる要約の忠実性評価のための日本語データセット
  * [japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark) - 文字化けした日本語テキストと元のテキストのペア（文字化け修復ツールの評価用）。
+ * [OpenCHJ](https://github.com/togiso/OpenCHJ) - 源氏物語、青空文庫、教科書などを含む、公開されている歴史的日本語コーパスの索引。
+ * [llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark) - 日本語・中国語入力メソッドタスクにおけるLLMのベンチマーク（LREC 2026）
+ * [YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench) - 日本語LLM向けの漢字読み・韻ベンチマーク。
+ * [ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench) - 合成音声による131件のケースを含む日本語音声ディクテーションベンチマーク
 
 
 |Name|downloads/week|total downloads|stars|
@@ -2203,6 +2229,10 @@ ChatGPTやAPIを用いて日本語の対話やテキスト生成を行うため�
 |[cadel](https://github.com/shigashiyama/cadel)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/shigashiyama/cadel?style=social)|
 |[JaFaithSum](https://github.com/SDS-NLP/JaFaithSum)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/SDS-NLP/JaFaithSum?style=social)|
 |[japanese-mojibake-benchmark](https://github.com/xiaohou31549/japanese-mojibake-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/xiaohou31549/japanese-mojibake-benchmark?style=social)|
+|[OpenCHJ](https://github.com/togiso/OpenCHJ)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/togiso/OpenCHJ?style=social)|
+|[llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/junli-cuny/llm-ime-benchmark?style=social)|
+|[YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/benchmark-release/YOMI-Bench?style=social)|
+|[ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench)|-|-|![GitHub Repo stars](https://img.shields.io/github/stars/sayonaratype/ja-dictation-bench?style=social)|
 
 
 ## Tutorial

@@ -4333,6 +4333,18 @@
                     "zh-hans": "Style-Bert-VITS2：具有更强可控语音风格的 Bert-VITS2。",
                     "zh-hant": "Style-Bert-VITS2：具備更高可控性聲音風格的 Bert-VITS2。"
                 }
+            },
+            "https://github.com/Untitled-Story/KotoLite": {
+                "sub_category": null,
+                "repository_name": "KotoLite",
+                "user_name": "Untitled-Story",
+                "description": "73.02 MiB single-file, BERT-free, 44.1 kHz Japanese TTS engine derived from Style-Bert-VITS2 (JP-Extra) for offline CPU inference.",
+                "multilingual_descriptions": {
+                    "en": "73.02 MiB single-file, BERT-free, 44.1 kHz Japanese TTS engine derived from Style-Bert-VITS2 (JP-Extra) for offline CPU inference.",
+                    "ja": "Style-Bert-VITS2（JP-Extra）派生の、73.02 MiB・単一ファイル・BERT不要・44.1 kHz対応の日本語TTSエンジン。オフラインでのCPU推論向け。",
+                    "zh-hans": "73.02 MiB 的单文件、无需 BERT、44.1 kHz 日语 TTS 引擎，源自 Style-Bert-VITS2（JP-Extra），用于离线 CPU 推理。",
+                    "zh-hant": "73.02 MiB 單一檔案、免 BERT、44.1 kHz 的日語 TTS 引擎，衍生自 Style-Bert-VITS2（JP-Extra），可供離線 CPU 推論。"
+                }
             }
         },
         "C++": {
@@ -4382,6 +4394,18 @@
                     "ja": "日本語形態素解析システムJUMAN",
                     "zh-hans": "日本语形态分析系统JUMAN",
                     "zh-hant": "日本語形態素解析システム JUMAN"
+                }
+            },
+            "https://github.com/libraz/suzume": {
+                "sub_category": "Morphology analysis",
+                "repository_name": "suzume",
+                "user_name": "libraz",
+                "description": "Lightweight Japanese tokenizer for browsers and native apps, with POS tags and lemmas.",
+                "multilingual_descriptions": {
+                    "en": "Lightweight Japanese tokenizer for browsers and native apps, with POS tags and lemmas.",
+                    "ja": "ブラウザやネイティブアプリ向けの、品詞タグとレンマに対応した軽量な日本語トークナイザー。",
+                    "zh-hans": "适用于浏览器和原生应用的轻量级日语分词器，支持词性标签和词元。",
+                    "zh-hant": "適用於瀏覽器和原生應用程式的輕量級日文分詞器，支援詞性標記與詞元。"
                 }
             },
             "https://github.com/taku910/cabocha": {
@@ -4490,6 +4514,18 @@
                     "ja": "日本語文章の解析・校正を行う LSP サーバー。",
                     "zh-hans": "进行日语文章分析和校正的LSP服务器。",
                     "zh-hant": "進行日文文章的分析和校對的LSP伺服器。"
+                }
+            },
+            "https://github.com/google/mecari": {
+                "sub_category": null,
+                "repository_name": "mecari",
+                "user_name": "google",
+                "description": "Japanese pronunciation and pitch-accent predictor for TTS, furigana and braille.",
+                "multilingual_descriptions": {
+                    "en": "Japanese pronunciation and pitch-accent predictor for TTS, furigana and braille.",
+                    "ja": "TTS・ふりがな・点字向けの、日本語の発音とピッチアクセントの予測器。",
+                    "zh-hans": "用于 TTS、振假名和盲文的日语发音与音高重音预测器。",
+                    "zh-hant": "用於 TTS、振假名和盲文的日語發音與音高重音預測器。"
                 }
             }
         },
@@ -5730,6 +5766,18 @@
                     "ja": "textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集",
                     "zh-hans": "textlint 预设：检测 AI 风格的写作模式，并倡导使用更自然的日语表达的规则集",
                     "zh-hant": "textlint 預設：偵測類似 AI 的寫作模式，並促進使用更自然日語表達的規則集"
+                }
+            },
+            "https://github.com/ogwata/ndlocr-lite-web-ai": {
+                "sub_category": null,
+                "repository_name": "ndlocr-lite-web-ai",
+                "user_name": "ogwata",
+                "description": "Browser-based Japanese OCR using NDLOCR-Lite, with AI proofreading.",
+                "multilingual_descriptions": {
+                    "en": "Browser-based Japanese OCR using NDLOCR-Lite, with AI proofreading.",
+                    "ja": "NDLOCR-Liteを使用したブラウザベースの日本語OCR（AI校正付き）",
+                    "zh-hans": "基于浏览器的日语 OCR，使用 NDLOCR-Lite 并结合 AI 校对。",
+                    "zh-hant": "基於瀏覽器的日文 OCR，使用 NDLOCR-Lite，並搭配 AI 校對功能。"
                 }
             }
         },
@@ -7852,6 +7900,18 @@
                     "ja": "JMdict、KANJIDIC2、Tatoeba（JSON、CC BY-SA 4.0）に基づく、例文、JLPTレベル、使用頻度、ピッチアクセント、同義語、敬語へのリンクを相互参照した36,000語、3,100字の漢字、760の文法項目。",
                     "zh-hans": "36,000 个单词、3,100 个汉字和 760 个语法点，并通过例句、JLPT 等级、词频、音调重音、同义词及敬语链接进行交叉关联，数据来源于 JMdict、KANJIDIC2 和 Tatoeba（JSON，知识共享署名—相同方式共享 4.0 国际许可协议）。",
                     "zh-hant": "36,000 個詞彙、3,100 個漢字，以及 760 個文法項目；各項目均與例句、JLPT 級別、使用頻率、音調重音、同義詞和敬語連結交叉關聯。資料來源為 JMdict、KANJIDIC2 與 Tatoeba（JSON，採用 CC BY-SA 4.0 授權）。"
+                }
+            },
+            "https://github.com/KikuchiTomo/Hajime": {
+                "sub_category": null,
+                "repository_name": "Hajime",
+                "user_name": "KikuchiTomo",
+                "description": "Japanese IME for macOS, Windows and Linux, built on azooKey.",
+                "multilingual_descriptions": {
+                    "en": "Japanese IME for macOS, Windows and Linux, built on azooKey.",
+                    "ja": "azooKeyを基盤に構築された、macOS・Windows・Linux向けの日本語IME。",
+                    "zh-hans": "基于 azooKey 构建的适用于 macOS、Windows 和 Linux 的日语输入法。",
+                    "zh-hant": "基於 azooKey 打造的 macOS、Windows 與 Linux 日文輸入法。"
                 }
             }
         },
@@ -10602,6 +10662,54 @@
                     "ja": "文字化けした日本語テキストと元のテキストのペア（文字化け修復ツールの評価用）。",
                     "zh-hans": "用于评估乱码修复工具的日文乱码（损坏文本）及其对应的原文。",
                     "zh-hant": "日文亂碼（顯示錯誤的文字）與原始文字的配對，用於評估亂碼修復工具。"
+                }
+            },
+            "https://github.com/togiso/OpenCHJ": {
+                "sub_category": null,
+                "repository_name": "OpenCHJ",
+                "user_name": "togiso",
+                "description": "Index of open historical Japanese corpora, including Genji, Aozora and textbooks.",
+                "multilingual_descriptions": {
+                    "en": "Index of open historical Japanese corpora, including Genji, Aozora and textbooks.",
+                    "ja": "源氏物語、青空文庫、教科書などを含む、公開されている歴史的日本語コーパスの索引。",
+                    "zh-hans": "日本开放历史语料库索引，包括《源氏物语》、青空文库和教科书。",
+                    "zh-hant": "開放式日本歷史語料庫索引，包括《源氏物語》、青空文庫及教科書。"
+                }
+            },
+            "https://github.com/junli-cuny/llm-ime-benchmark": {
+                "sub_category": null,
+                "repository_name": "llm-ime-benchmark",
+                "user_name": "junli-cuny",
+                "description": "Benchmark of LLMs on Japanese and Chinese input method tasks (LREC 2026).",
+                "multilingual_descriptions": {
+                    "en": "Benchmark of LLMs on Japanese and Chinese input method tasks (LREC 2026).",
+                    "ja": "日本語・中国語入力メソッドタスクにおけるLLMのベンチマーク（LREC 2026）",
+                    "zh-hans": "大型语言模型在日语和中文输入法任务上的基准测试（LREC 2026）",
+                    "zh-hant": "大型語言模型在日文與中文輸入法任務上的基準測試（LREC 2026）"
+                }
+            },
+            "https://github.com/benchmark-release/YOMI-Bench": {
+                "sub_category": null,
+                "repository_name": "YOMI-Bench",
+                "user_name": "benchmark-release",
+                "description": "Kanji reading and rhyme benchmark for Japanese LLMs.",
+                "multilingual_descriptions": {
+                    "en": "Kanji reading and rhyme benchmark for Japanese LLMs.",
+                    "ja": "日本語LLM向けの漢字読み・韻ベンチマーク。",
+                    "zh-hans": "用于日语大语言模型的汉字读音与押韵基准测试",
+                    "zh-hant": "供日語大型語言模型使用的漢字讀音與押韻基準測試。"
+                }
+            },
+            "https://github.com/sayonaratype/ja-dictation-bench": {
+                "sub_category": null,
+                "repository_name": "ja-dictation-bench",
+                "user_name": "sayonaratype",
+                "description": "Japanese voice dictation benchmark with 131 synthetic-audio cases.",
+                "multilingual_descriptions": {
+                    "en": "Japanese voice dictation benchmark with 131 synthetic-audio cases.",
+                    "ja": "合成音声による131件のケースを含む日本語音声ディクテーションベンチマーク",
+                    "zh-hans": "包含131个合成音频案例的日语语音听写基准测试。",
+                    "zh-hant": "包含 131 個合成音訊案例的日語語音聽寫基準測試。"
                 }
             }
         },
