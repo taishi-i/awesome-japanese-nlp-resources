@@ -1279,6 +1279,7 @@ Other libraries for Japanese NLP in JavaScript
  * [textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing) - 技術文書向けのtextlintルールプリセット
  * [textlint-rule-preset-ai-writing](https://github.com/textlint-ja/textlint-rule-preset-ai-writing) - textlintプリセット：AIっぽい記述パターンを検出し、より自然な日本語表現を促すルール集
  * [ndlocr-lite-web-ai](https://github.com/ogwata/ndlocr-lite-web-ai) - Browser-based Japanese OCR using NDLOCR-Lite, with AI proofreading.
+ * [jp-access-parser](https://github.com/takumi-dev/jp-access-parser) - TypeScript library that extracts station names, railway lines, travel modes and durations from Japanese access directions.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
