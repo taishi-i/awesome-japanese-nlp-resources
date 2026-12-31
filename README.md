@@ -414,6 +414,7 @@ Libraries that recognize and extract text from images
  * [cjk-ocr-benchmark](https://github.com/paulexi/cjk-ocr-benchmark) - OCR benchmark of scanned Japanese and Chinese pages, including vertical text and tables, with exact ground truth.
  * [japanese-ocr-benchmark](https://github.com/nullponull/japanese-ocr-benchmark) - 36 images of the same Japanese text (horizontal, vertical, scan-like) with ground truth, raw outputs and character error rates of 12 free OCR tools and VLMs.
  * [jplens](https://github.com/charlie-1206/jplens) - Windows screen lookup tool: hold Alt and drag over Japanese text (anime subtitles, vertical novels, manga) for offline OCR, word readings, JLPT levels, grammar notes and a vocabulary list.
+ * [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Apache-2.0 Python/Rust (ONNX Runtime & OpenVINO) document layout analysis and reading-order detection engine (25 classes, multilingual including Japanese vertical/horizontal layouts) for OCR and PDF pipelines.
 
 
 |Name|downloads/week|total downloads|stars|last commit|
