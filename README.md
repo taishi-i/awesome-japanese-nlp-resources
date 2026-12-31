@@ -33,6 +33,7 @@ A curated list of resources dedicated to Python libraries, llms, dictionaries, a
  * [llm-ime-benchmark](https://github.com/junli-cuny/llm-ime-benchmark) - Benchmark of LLMs on Japanese and Chinese input method tasks (LREC 2026).
  * [YOMI-Bench](https://github.com/benchmark-release/YOMI-Bench) - Kanji reading and rhyme benchmark for Japanese LLMs.
  * [ja-dictation-bench](https://github.com/sayonaratype/ja-dictation-bench) - Japanese voice dictation benchmark with 131 synthetic-audio cases.
+ * [yomi-japanese-reading-open-data](https://github.com/shing19/yomi-japanese-reading-open-data) - 227-sentence benchmark for Japanese jukujikun, counters, dates, and context-dependent readings with a reproducible Lindera/IPADIC baseline, plus 8,113 community JLPT N5-N1 rows and 8,306 Unihan kVietnamese readings.
 
 _Updated on Dec 29, 2026_
 
